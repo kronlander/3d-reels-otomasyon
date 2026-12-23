@@ -175,7 +175,7 @@ JSON Şeması (kesinlikle bu alanları döndür):
 
     // 7. Kapak üret (orta kareden)
     const kelimeler = JSON.parse(fs.readFileSync(path.join(KOK, "src/videolar", ad, "kelimeler.json"), "utf8"));
-    const sonSn = kelimeler.length ? kelimeler[kelimeler.length - 1].end : 20;
+    const sonSn = kelimeler.length ? (kelimeler[kelimeler.length - 1].e ?? kelimeler[kelimeler.length - 1].end ?? 20) : 20;
     const kapakKare = Math.max(30, Math.round((sonSn * 30) / 2));
     calistir("npm", ["run", "kare", "--", ad, String(kapakKare), "1", "sade"], { GL: process.env.GL || "swangle" });
     calistir("npm", ["run", "kapak", "--", ad, String(kapakKare), plan.kapakSatir || "~BUNU BİLİYOR MUYDUN / #İZLE"]);

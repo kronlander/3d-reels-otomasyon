@@ -62,7 +62,7 @@ export const { front, side } = kadro({
 );
 
 // 3. kelimeler.json üzerinden her çekimin başlangıç/bitiş karesini bul
-const totalDurationSec = kelimeler.length ? kelimeler[kelimeler.length - 1].end : 25;
+const totalDurationSec = kelimeler.length ? (kelimeler[kelimeler.length - 1].e ?? kelimeler[kelimeler.length - 1].end ?? 25) : 25;
 const totalFrames = Math.max(90, Math.round(totalDurationSec * 30) + 30);
 
 const cekimler = plan.cekimler || [];
@@ -75,7 +75,8 @@ for (let i = 0; i < n; i++) {
     bitisFrames.push(totalFrames);
   } else {
     const idx = Math.min(kelimeler.length - 1, (i + 1) * wordsPerShot);
-    const f = Math.round((kelimeler[idx]?.start || ((i + 1) * totalDurationSec) / n) * 30);
+    const wStart = kelimeler[idx]?.s ?? kelimeler[idx]?.start ?? ((i + 1) * totalDurationSec) / n;
+    const f = Math.round(wStart * 30);
     const prev = i > 0 ? bitisFrames[i - 1] : 0;
     bitisFrames.push(Math.max(prev + 30, Math.min(totalFrames - (n - i) * 15, f)));
   }
