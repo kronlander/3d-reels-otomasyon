@@ -61,14 +61,16 @@ async function geminiJson(prompt) {
 const bugun = new Date().toISOString().slice(0, 10).replace(/-/g, "");
 
 const gorevListesi =
-  MOD === "tek-test"
-    ? [{ kod: "short1", tip: "short", kategori: "Psikoloji & Para / İnsan Davranışı (ilk 3 sn şok kancalı)" }]
-    : [
-        { kod: "short1", tip: "short", kategori: "Psikoloji, Para ve İnsan Davranışı (merak + şaşırtıcı gerçek)" },
-        { kod: "short2", tip: "short", kategori: "Günlük Hayat, Esnaf & Ofis Absürtlükleri (komik, paylaşılabilir)" },
-        { kod: "short3", tip: "short", kategori: "Ters Köşe Mini Gizem ('Meğer...' ile son saniye sürprizi)" },
-        { kod: "video1", tip: "video", kategori: "Shorts'tan tamamen farklı, uzun soluklu (60-80 sn) sürükleyici 3D hikaye" },
-      ];
+  MOD === "tek-test" || MOD === "tek-short"
+    ? [{ kod: `short-${Date.now().toString().slice(-4)}`, tip: "short", kategori: "Psikoloji & Para / İnsan Davranışı (ilk 3 sn şok kancalı)" }]
+    : MOD === "tek-video"
+      ? [{ kod: `video-${Date.now().toString().slice(-4)}`, tip: "video", kategori: "Shorts'tan tamamen farklı, uzun soluklu (60-80 sn) sürükleyici 3D hikaye" }]
+      : [
+          { kod: "short1", tip: "short", kategori: "Psikoloji, Para ve İnsan Davranışı (merak + şaşırtıcı gerçek)" },
+          { kod: "short2", tip: "short", kategori: "Günlük Hayat, Esnaf & Ofis Absürtlükleri (komik, paylaşılabilir)" },
+          { kod: "short3", tip: "short", kategori: "Ters Köşe Mini Gizem ('Meğer...' ile son saniye sürprizi)" },
+          { kod: "video1", tip: "video", kategori: "Shorts'tan tamamen farklı, uzun soluklu (60-80 sn) sürükleyici 3D hikaye" },
+        ];
 
 for (const gorev of gorevListesi) {
   for (const dil of DILLER) {

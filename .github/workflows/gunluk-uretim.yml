@@ -2,8 +2,14 @@ name: Günlük 3D Video & Shorts Otomasyonu
 
 on:
   schedule:
-    # Her gün Türkiye saatiyle 09:00 (06:00 UTC) çalışır
+    # Sabah 09:00 TR (Short 1)
     - cron: "0 6 * * *"
+    # Öğlen 13:00 TR (Short 2)
+    - cron: "0 10 * * *"
+    # Akşam 19:00 TR (Short 3)
+    - cron: "0 16 * * *"
+    # Akşam Prime 21:00 TR (Uzun Video)
+    - cron: "0 18 * * *"
   workflow_dispatch:
     inputs:
       mod:
@@ -13,6 +19,8 @@ on:
         type: choice
         options:
           - tek-test
+          - tek-short
+          - tek-video
           - gunluk
       diller:
         description: "Diller (tr veya tr,en)"
@@ -52,7 +60,7 @@ jobs:
       - name: Günlük videoları üret ve yükle
         env:
           GL: swangle
-          URETIM_MODU: ${{ inputs.mod || 'gunluk' }}
+          URETIM_MODU: ${{ inputs.mod || (github.event.schedule == '0 18 * * *' && 'tek-video' || 'tek-short') }}
           URETIM_DILLERI: ${{ inputs.diller || 'tr' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
