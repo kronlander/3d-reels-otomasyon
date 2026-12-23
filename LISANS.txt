@@ -1,0 +1,13 @@
+3D REELS PAKETİ - KULLANIM LİSANSI
+
+Bu paketi satın alan kişi ya da işletme:
+ + Paketle sınırsız sayıda video üretebilir.
+ + Videoları kendi hesaplarında, müşterileri için ve ticari amaçla kullanabilir, para kazanabilir.
+ + Paketi kendi kullanımı için değiştirebilir, kendisine ait birden fazla bilgisayara kurabilir.
+
+Yapamaz:
+ - Paketi, rehberleri ya da kaynak dosyaları (değiştirilmiş hali dahil) satamaz, ücretsiz dağıtamaz, herkese açık yükleyemez.
+
+Üretilen videoların içeriğinden (senaryo, kullanılan ses, gösterilen marka ve kişiler) kullanan sorumludur.
+İzlenme, takipçi ya da gelir garantisi verilmez.
+Paketin içindeki üçüncü taraf parçalar kendi lisanslarına tabidir (UCUNCU-TARAF-LISANSLARI.txt); yukarıdaki kısıtlamalar o parçaları kapsamaz.

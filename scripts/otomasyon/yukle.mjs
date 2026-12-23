@@ -1,0 +1,123 @@
+// Üretilen videoyu + meta verisini YouTube'a ve/veya Webhook'a (Instagram/TikTok köprüsü) yükler.
+// Kullanım: node scripts/otomasyon/yukle.mjs <ad> <meta.json>
+import fs from "node:fs";
+import path from "node:path";
+import { KOK, hata } from "../ortak.mjs";
+
+const ad = process.argv[2];
+const metaYol = process.argv[3];
+if (!ad || !metaYol) hata("Kullanım: node scripts/otomasyon/yukle.mjs <ad> <meta.json>");
+
+const meta = JSON.parse(fs.readFileSync(metaYol, "utf8"));
+const videoYol = path.join(KOK, "cikti", `${ad}.mp4`);
+const kapakYol = path.join(KOK, "cikti", `${ad}_kapak.jpg`);
+
+if (!fs.existsSync(videoYol)) hata(`Video bulunamadı: ${videoYol}`);
+
+async function youtubeYukle() {
+  const { YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN } = process.env;
+  if (!YT_CLIENT_ID || !YT_CLIENT_SECRET || !YT_REFRESH_TOKEN) {
+    console.log("[YouTube] API bilgileri (YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN) tanımlı değil, atlanıyor.");
+    return null;
+  }
+
+  // 1. Access token al
+  const tokenRes = await fetch("https://oauth2.googleapis.com/token", {
+    method: "POST",
+    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams({
+      client_id: YT_CLIENT_ID,
+      client_secret: YT_CLIENT_SECRET,
+      refresh_token: YT_REFRESH_TOKEN,
+      grant_type: "refresh_token",
+    }),
+  });
+  if (!tokenRes.ok) throw new Error(`YouTube OAuth hatası: ${await tokenRes.text()}`);
+  const { access_token } = await tokenRes.json();
+
+  // 2. Resumable upload başlat
+  const videoSize = fs.statSync(videoYol).size;
+  const bodyMeta = {
+    snippet: {
+      title: String(meta.baslik || ad).slice(0, 100),
+      description: String(meta.aciklama || ""),
+      tags: Array.isArray(meta.etiketler) ? meta.etiketler.slice(0, 20) : [],
+      categoryId: "24", // Entertainment
+    },
+    status: {
+      privacyStatus: process.env.YT_PRIVACY || "public",
+      selfDeclaredMadeForKids: false,
+    },
+  };
+
+  const initRes = await fetch(
+    "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+    {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${access_token}`,
+        "Content-Type": "application/json; charset=UTF-8",
+        "X-Upload-Content-Length": String(videoSize),
+        "X-Upload-Content-Type": "video/mp4",
+      },
+      body: JSON.stringify(bodyMeta),
+    }
+  );
+  if (!initRes.ok) throw new Error(`YouTube upload init hatası: ${await initRes.text()}`);
+  const uploadUrl = initRes.headers.get("location");
+  if (!uploadUrl) throw new Error("YouTube upload location URL alınamadı.");
+
+  const videoBytes = fs.readFileSync(videoYol);
+  const upRes = await fetch(uploadUrl, {
+    method: "PUT",
+    headers: {
+      "Content-Length": String(videoSize),
+      "Content-Type": "video/mp4",
+    },
+    body: videoBytes,
+  });
+  if (!upRes.ok) throw new Error(`YouTube video upload hatası: ${await upRes.text()}`);
+  const ytData = await upRes.json();
+  console.log(`[YouTube] Yüklendi: https://youtube.com/watch?v=${ytData.id}`);
+
+  // Kapak yükle (yalnızca normal videolarda; Shorts'ta da desteklenir ama hata verirse akışı bozmasın)
+  if (fs.existsSync(kapakYol)) {
+    try {
+      const thumbRes = await fetch(
+        `https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=${ytData.id}`,
+        {
+          method: "POST",
+          headers: {
+            Authorization: `Bearer ${access_token}`,
+            "Content-Type": "image/jpeg",
+          },
+          body: fs.readFileSync(kapakYol),
+        }
+      );
+      if (thumbRes.ok) console.log(`[YouTube] Kapak ayarlandı: ${ytData.id}`);
+    } catch (e) {
+      console.warn(`[YouTube] Kapak yüklenemedi (önemli değil): ${e.message}`);
+    }
+  }
+  return ytData.id;
+}
+
+async function webhookGonder() {
+  const url = process.env.UPLOAD_WEBHOOK_URL;
+  if (!url) {
+    console.log("[Webhook] UPLOAD_WEBHOOK_URL tanımlı değil (Instagram/TikTok köprüsü), atlanıyor.");
+    return;
+  }
+  const form = new FormData();
+  form.append("meta", JSON.stringify(meta));
+  form.append("video", new Blob([fs.readFileSync(videoYol)], { type: "video/mp4" }), `${ad}.mp4`);
+  if (fs.existsSync(kapakYol)) {
+    form.append("kapak", new Blob([fs.readFileSync(kapakYol)], { type: "image/jpeg" }), `${ad}_kapak.jpg`);
+  }
+  const res = await fetch(url, { method: "POST", body: form });
+  if (!res.ok) throw new Error(`Webhook HTTP ${res.status}: ${await res.text()}`);
+  console.log(`[Webhook] IG/TikTok köprüsüne gönderildi (${res.status}).`);
+}
+
+await youtubeYukle();
+await webhookGonder();

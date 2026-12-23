@@ -1,0 +1,86 @@
+name: Günlük 3D Video & Shorts Otomasyonu
+
+on:
+  schedule:
+    # Her gün Türkiye saatiyle 09:00 (06:00 UTC) çalışır
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+    inputs:
+      mod:
+        description: "Üretim modu"
+        required: true
+        default: "tek-test"
+        type: choice
+        options:
+          - tek-test
+          - gunluk
+      diller:
+        description: "Diller (tr veya tr,en)"
+        required: true
+        default: "tr"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  uret-ve-yukle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+
+    steps:
+      - name: Depoyu çek
+        uses: actions/checkout@v4
+
+      - name: Node.js 24 kur
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: "npm"
+
+      - name: uv (Python ses araçları) kur
+        uses: astral-sh/setup-uv@v5
+
+      - name: FFmpeg kur
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Paketleri kur
+        run: npm ci
+
+      - name: Günlük videoları üret ve yükle
+        env:
+          GL: swangle
+          URETIM_MODU: ${{ inputs.mod || 'gunluk' }}
+          URETIM_DILLERI: ${{ inputs.diller || 'tr' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVEN_VOICE_NARRATOR: ${{ secrets.ELEVEN_VOICE_NARRATOR }}
+          ELEVEN_VOICE_CHAR1: ${{ secrets.ELEVEN_VOICE_CHAR1 }}
+          ELEVEN_VOICE_CHAR2: ${{ secrets.ELEVEN_VOICE_CHAR2 }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          UPLOAD_WEBHOOK_URL: ${{ secrets.UPLOAD_WEBHOOK_URL }}
+        run: node scripts/otomasyon/gunluk.mjs
+
+      - name: Üretilen videoları Artifact olarak sakla
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gunluk-videolar-${{ github.run_number }}
+          path: |
+            cikti/*.mp4
+            cikti/*.jpg
+            cikti/*_meta.json
+          retention-days: 14
+
+      - name: Konu geçmişini kaydet
+        if: always()
+        run: |
+          git config user.name "otomasyon-bot"
+          git config user.email "bot@users.noreply.github.com"
+          if [ -f senaryolar/gecmis.json ]; then
+            git add senaryolar/gecmis.json
+            git diff --staged --quiet || git commit -m "chore: günlük konu geçmişi güncellendi"
+            git push
+          fi

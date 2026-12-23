@@ -1,0 +1,10 @@
+{
+  "tempo": 108,
+  "bolumler": [[0, "neseli"], ["bir#2", "sessiz"], ["kalabalığı", "gergin"], ["meğer", "parlak"], ["kuyruk#2", "merak"]],
+  "efektler": [
+    ["hop", 0.05], ["damga", "kapalı"], ["hop", "yoldan-0.1"], ["adim", "yoldan"], ["pat", "kimse+0.2"], ["pat", "bilmiyor-0.1"],
+    ["kepenk_ac", "kepengi-0.1"], ["bozul", "donup"], ["hop", "meğer-0.15"], ["parilti", "otobüs"],
+    ["otobus", "otobüs#2-0.3"], ["adim", "çocuk#2"], ["zil", "biniyor"], ["pat", "orada"]
+  ],
+  "ortam": [["gece", 0, "son"], ["kalabalik", "kalabalığı", "donup+0.4"]]
+}

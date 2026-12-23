@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)", "Bash(npm install)", "Bash(npm.cmd run *)", "Bash(npm.cmd install)", "Bash(node --version)", "Bash(uv --version)", "Bash(npx tsc --noEmit)",
+      "PowerShell(npm run *)", "PowerShell(npm install)", "PowerShell(npm.cmd run *)", "PowerShell(npm.cmd install)", "PowerShell(node --version)", "PowerShell(uv --version)"
+    ]
+  }
+}

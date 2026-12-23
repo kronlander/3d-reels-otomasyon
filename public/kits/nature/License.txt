@@ -1,0 +1,2 @@
+Kenney Nature Kit / Fantasy Town Kit models (www.kenney.nl), License: Creative Commons Zero (CC0) - public domain.
+Copied from public/bridge/kenney/ (the same Kenney CC0 assets used by the bridge engine).

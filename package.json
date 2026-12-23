@@ -1,0 +1,40 @@
+{
+  "name": "3d-reels-paketi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "kontrol": "node scripts/kontrol.mjs",
+    "yeni": "node scripts/yeni.mjs",
+    "ses": "node scripts/py.mjs ses/ses.py",
+    "miks": "node scripts/py.mjs ses/miks.py",
+    "kare": "node scripts/kare.mjs",
+    "video": "node scripts/video.mjs",
+    "incele": "node scripts/py.mjs incele.py",
+    "kapak": "node scripts/py.mjs kapak.py",
+    "tip": "tsc --noEmit",
+    "studyo": "remotion studio"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@react-three/postprocessing": "3.0.4",
+    "@remotion/bundler": "4.0.535",
+    "@remotion/cli": "4.0.535",
+    "@remotion/google-fonts": "4.0.535",
+    "@remotion/renderer": "4.0.535",
+    "@remotion/three": "4.0.535",
+    "postprocessing": "6.39.6",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.535",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "@types/three": "0.187.0",
+    "typescript": "5.8.3"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true
+  }
+}
