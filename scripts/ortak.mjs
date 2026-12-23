@@ -29,7 +29,8 @@ export const videoAdi = (ad) => {
 const calisiyor = (pid) => { try { process.kill(pid, 0); return true; } catch (e) { return e.code === "EPERM"; } };
 /** aynı anda tek 3D üretim: iki üretim ekran kartında çakışır ve karelerde titreme yapar */
 export const hazirla = () => {
-  const gecici = path.join(KOK, ".gecici", String(process.pid)), kilit = path.join(KOK, ".gecici", "kilit");
+  const kokGecici = process.platform === "linux" ? os.tmpdir() : path.join(KOK, ".gecici");
+  const gecici = path.join(kokGecici, `r-${process.pid}`), kilit = path.join(KOK, ".gecici", "kilit");
   fs.mkdirSync(path.join(KOK, ".gecici"), { recursive: true });
   for (;;) {
     try { fs.writeFileSync(kilit, String(process.pid), { flag: "wx" }); break; } catch (e) {
