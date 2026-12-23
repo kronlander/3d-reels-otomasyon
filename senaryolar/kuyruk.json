@@ -5,10 +5,23 @@
     "kullanildi": false,
     "konu": "Boş kafe vs dolu kafe psikolojisi",
     "set": "kafe",
-    "tabelalar": ["KAFE", "KAHVE", "TATLI"],
+    "tabelalar": [
+      "KAFE",
+      "KAHVE",
+      "TATLI"
+    ],
     "karakterler": [
-      { "jacket": "#3a6ad8", "pants": "#2a2a3a", "hat": "cap", "cap": "#e8443a" },
-      { "jacket": "#f08a2c", "pants": "#2a2a3a", "hat": "none" }
+      {
+        "jacket": "#3a6ad8",
+        "pants": "#2a2a3a",
+        "hat": "cap",
+        "cap": "#e8443a"
+      },
+      {
+        "jacket": "#f08a2c",
+        "pants": "#2a2a3a",
+        "hat": "none"
+      }
     ],
     "cekimler": [
       {
@@ -76,7 +89,13 @@
     "meta": {
       "baslik": "Boş Kafeyi 5 Dakikada Dolduran Zekice Psikoloji Hilesi! 🤯",
       "aciklama": "İnsanlar kalabalığı görünce neden sıraya girer? Sosyal kanıt etkisi günlük hayatta böyle işliyor. Sence bu zeka mı hile mi? Yoruma yaz!\n\n#psikoloji #pazarlama #3danimasyon #shorts #keşfet",
-      "etiketler": ["psikoloji", "pazarlama hilesi", "sosyal kanıt", "3d animasyon", "shorts"]
+      "etiketler": [
+        "psikoloji",
+        "pazarlama hilesi",
+        "sosyal kanıt",
+        "3d animasyon",
+        "shorts"
+      ]
     }
   },
   {
@@ -85,10 +104,23 @@
     "kullanildi": false,
     "konu": "Pazarlık yapan müşteri ve iki kat fiyat taktiği",
     "set": "dukkan",
-    "tabelalar": ["BÜFE", "SAATÇİ", "HEDİYE"],
+    "tabelalar": [
+      "BÜFE",
+      "SAATÇİ",
+      "HEDİYE"
+    ],
     "karakterler": [
-      { "jacket": "#2c7a7b", "pants": "#1a202c", "hat": "none" },
-      { "jacket": "#c53030", "pants": "#2d3748", "hat": "cap", "cap": "#ecc94b" }
+      {
+        "jacket": "#2c7a7b",
+        "pants": "#1a202c",
+        "hat": "none"
+      },
+      {
+        "jacket": "#c53030",
+        "pants": "#2d3748",
+        "hat": "cap",
+        "cap": "#ecc94b"
+      }
     ],
     "cekimler": [
       {
@@ -156,7 +188,13 @@
     "meta": {
       "baslik": "Pazarlıkta Kazandım Sanan Müşterinin Başına Gelen! 😂",
       "aciklama": "Esnafın fiyat çıpalama taktiği karşısında kimse duramaz. Senin başına hiç geldi mi? Yoruma yaz!\n\n#esnaf #komik #pazarlık #3danimasyon #keşfet",
-      "etiketler": ["esnaf", "pazarlık", "komik hikaye", "3d animasyon", "shorts"]
+      "etiketler": [
+        "esnaf",
+        "pazarlık",
+        "komik hikaye",
+        "3d animasyon",
+        "shorts"
+      ]
     }
   },
   {
@@ -165,10 +203,23 @@
     "kullanildi": false,
     "konu": "Gece yarısı ışık yanan evin sırrı",
     "set": "ev",
-    "tabelalar": ["EV", "APARTMAN", "SOKAK"],
+    "tabelalar": [
+      "EV",
+      "APARTMAN",
+      "SOKAK"
+    ],
     "karakterler": [
-      { "jacket": "#4a5568", "pants": "#1a202c", "hat": "cap", "cap": "#2b6cb0" },
-      { "jacket": "#805ad5", "pants": "#2d3748", "hat": "none" }
+      {
+        "jacket": "#4a5568",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#2b6cb0"
+      },
+      {
+        "jacket": "#805ad5",
+        "pants": "#2d3748",
+        "hat": "none"
+      }
     ],
     "cekimler": [
       {
@@ -236,7 +287,13 @@
     "meta": {
       "baslik": "Kimsenin Yaşamadığı Evde Her Gece Saat 3'te Işık Yanıyordu! 😱",
       "aciklama": "Bütün mahalle korkudan uyuyamıyordu ama gerçek bambaşka çıktı. Sonunu tahmin edebildin mi?\n\n#gizem #tersköşe #hikaye #3danimasyon #keşfet",
-      "etiketler": ["gizem", "ters köşe", "korku hikayesi", "3d animasyon", "shorts"]
+      "etiketler": [
+        "gizem",
+        "ters köşe",
+        "korku hikayesi",
+        "3d animasyon",
+        "shorts"
+      ]
     }
   },
   {
@@ -245,10 +302,23 @@
     "kullanildi": false,
     "konu": "Tek bir bedava kahveyle değişen mahalle rekabeti",
     "set": "kafe",
-    "tabelalar": ["KAFE", "FIRIN", "BÜFE"],
+    "tabelalar": [
+      "KAFE",
+      "FIRIN",
+      "BÜFE"
+    ],
     "karakterler": [
-      { "jacket": "#2b6cb0", "pants": "#1a202c", "hat": "cap", "cap": "#ed8936" },
-      { "jacket": "#dd6b20", "pants": "#2d3748", "hat": "none" }
+      {
+        "jacket": "#2b6cb0",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#ed8936"
+      },
+      {
+        "jacket": "#dd6b20",
+        "pants": "#2d3748",
+        "hat": "none"
+      }
     ],
     "cekimler": [
       {
@@ -340,7 +410,13 @@
     "meta": {
       "baslik": "Fiyat Kırmadan Dev Rakibini Yenen Küçük Kafenin Sırrı! ☕",
       "aciklama": "Ticarette herkes fiyat düşürerek kazanacağını sanır ama asıl kazanan müşteriye değer verendir. Sence hangisi haklı? Yoruma yaz!\n\n#ticaret #başarıhikayesi #psikoloji #3danimasyon",
-      "etiketler": ["ticaret", "başarı hikayesi", "pazarlama", "3d animasyon", "hikaye"]
+      "etiketler": [
+        "ticaret",
+        "başarı hikayesi",
+        "pazarlama",
+        "3d animasyon",
+        "hikaye"
+      ]
     }
   }
 ]

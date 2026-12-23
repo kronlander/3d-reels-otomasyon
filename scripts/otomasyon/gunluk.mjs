@@ -133,8 +133,6 @@ JSON Şeması (kesinlikle bu alanları döndür):
     const kuyrukIdx = kuyruk.findIndex((item) => !item.kullanildi && (item.tip || "short") === gorev.tip && (item.dil || "tr") === dil);
     if (kuyrukIdx !== -1) {
       plan = kuyruk[kuyrukIdx];
-      kuyruk[kuyrukIdx].kullanildi = true;
-      fs.writeFileSync(kuyrukYol, JSON.stringify(kuyruk, null, 2));
       console.log(`[Kuyruk] Hazır senaryo kullanılıyor: ${plan.konu}`);
     } else if (GEMINI_KEY) {
       plan = await geminiJson(prompt);
@@ -142,6 +140,12 @@ JSON Şeması (kesinlikle bu alanları döndür):
       hata(`Hazır senaryo kuyruğunda (${gorev.tip}/${dil}) için içerik kalmadı ve GEMINI_API_KEY tanımlı değil.`);
     }
     plan.dil = dil;
+
+    // 0. Video klasörünü aç (ornek'ten kopyala)
+    if (!fs.existsSync(path.join(KOK, "src/videolar", ad))) {
+      calistir("npm", ["run", "yeni", "--", ad]);
+    }
+
     const senaryoDir = path.join(KOK, "senaryolar", ad);
     fs.mkdirSync(senaryoDir, { recursive: true });
     const planYol = path.join(senaryoDir, "plan.json");
@@ -191,6 +195,10 @@ JSON Şeması (kesinlikle bu alanları döndür):
     // 9. Sosyal medya yükleme (YouTube + Webhook)
     calistir("node", ["scripts/otomasyon/yukle.mjs", ad, metaYol]);
 
+    if (kuyrukIdx !== -1) {
+      kuyruk[kuyrukIdx].kullanildi = true;
+      fs.writeFileSync(kuyrukYol, JSON.stringify(kuyruk, null, 2));
+    }
     gecmis.push({ tarih: bugun, ad, tip: gorev.tip, dil, konu: plan.konu });
     fs.writeFileSync(gecmisYol, JSON.stringify(gecmis, null, 2));
   }
