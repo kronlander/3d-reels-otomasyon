@@ -38,11 +38,13 @@ jobs:
           node-version: "24"
           cache: "npm"
 
-      - name: uv (Python ses araçları) kur
+      - name: uv (Python ses araçları) ve edge-tts kur
         uses: astral-sh/setup-uv@v5
 
-      - name: FFmpeg kur
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: edge-tts ve FFmpeg kur
+        run: |
+          uv tool install edge-tts
+          sudo apt-get update && sudo apt-get install -y ffmpeg
 
       - name: Paketleri kur
         run: npm ci
@@ -79,8 +81,5 @@ jobs:
         run: |
           git config user.name "otomasyon-bot"
           git config user.email "bot@users.noreply.github.com"
-          if [ -f senaryolar/gecmis.json ]; then
-            git add senaryolar/gecmis.json
-            git diff --staged --quiet || git commit -m "chore: günlük konu geçmişi güncellendi"
-            git push
-          fi
+          git add senaryolar/gecmis.json senaryolar/kuyruk.json 2>/dev/null || true
+          git diff --staged --quiet || (git commit -m "chore: günlük konu geçmişi güncellendi" && git push)

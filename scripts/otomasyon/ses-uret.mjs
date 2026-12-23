@@ -1,4 +1,4 @@
-// 3 kaliteli ses destekli TTS üretici: ElevenLabs API (öncelikli) veya Gemini TTS API.
+// 3 kaliteli ses destekli TTS üretici: ElevenLabs API -> Gemini TTS API -> Ücretsiz Edge Neural TTS (anahtar gerektirmez).
 // Kullanım: node scripts/otomasyon/ses-uret.mjs <ad> <plan.json>
 import fs from "node:fs";
 import path from "node:path";
@@ -10,14 +10,14 @@ const planYol = process.argv[3];
 if (!ad || !planYol) hata("Kullanım: node scripts/otomasyon/ses-uret.mjs <ad> <plan.json>");
 
 const plan = JSON.parse(fs.readFileSync(planYol, "utf8"));
+const dil = (plan.dil || "tr").toLowerCase();
 const senaryoDir = path.join(KOK, "senaryolar", ad);
 fs.mkdirSync(senaryoDir, { recursive: true });
 
-// 3 farklı ses profili: narrator (anlatıcı), char1 (karakter 1), char2 (karakter 2)
 const ELEVEN_VOICES = {
-  narrator: process.env.ELEVEN_VOICE_NARRATOR || "pNInz6obpgDQGcFmaJgB", // Adam
-  char1: process.env.ELEVEN_VOICE_CHAR1 || "EXAVITQu4vr4xnSDxMaL",       // Sarah / Bella
-  char2: process.env.ELEVEN_VOICE_CHAR2 || "TxGEqnHWrfWFTfGW9XjX",       // Josh
+  narrator: process.env.ELEVEN_VOICE_NARRATOR || "pNInz6obpgDQGcFmaJgB",
+  char1: process.env.ELEVEN_VOICE_CHAR1 || "EXAVITQu4vr4xnSDxMaL",
+  char2: process.env.ELEVEN_VOICE_CHAR2 || "TxGEqnHWrfWFTfGW9XjX",
 };
 
 const GEMINI_VOICES = {
@@ -25,6 +25,19 @@ const GEMINI_VOICES = {
   char1: process.env.GEMINI_VOICE_CHAR1 || "Kore",
   char2: process.env.GEMINI_VOICE_CHAR2 || "Charon",
 };
+
+const EDGE_VOICES =
+  dil === "en"
+    ? {
+        narrator: { voice: "en-US-AndrewMultilingualNeural", rate: "+5%", pitch: "+0Hz" },
+        char1: { voice: "en-US-AvaMultilingualNeural", rate: "+5%", pitch: "+0Hz" },
+        char2: { voice: "en-US-BrianMultilingualNeural", rate: "+0%", pitch: "-6Hz" },
+      }
+    : {
+        narrator: { voice: "tr-TR-AhmetNeural", rate: "+6%", pitch: "+0Hz" },
+        char1: { voice: "tr-TR-EmelNeural", rate: "+4%", pitch: "+0Hz" },
+        char2: { voice: "tr-TR-AhmetNeural", rate: "+2%", pitch: "-12Hz" },
+      };
 
 async function elevenTts(text, voiceId, outMp3) {
   const key = process.env.ELEVENLABS_API_KEY;
@@ -83,14 +96,28 @@ async function geminiTts(text, voiceName, outWavOrMp3) {
   }
 }
 
+function edgeTts(text, cfg, outMp3) {
+  const args = [
+    "--voice", cfg.voice,
+    `--rate=${cfg.rate}`,
+    `--pitch=${cfg.pitch}`,
+    "--text", text,
+    "--write-media", outMp3,
+  ];
+  let r = spawnSync("edge-tts", args, { stdio: "pipe" });
+  if (r.status !== 0) {
+    r = spawnSync("uvx", ["edge-tts", ...args], { stdio: "pipe" });
+  }
+  if (r.status !== 0) {
+    throw new Error(`edge-tts hatası: ${r.stderr?.toString() || r.stdout?.toString()}`);
+  }
+}
+
 const parcalarDir = path.join(senaryoDir, "parcalar");
 fs.mkdirSync(parcalarDir, { recursive: true });
 
 const hasEleven = Boolean(process.env.ELEVENLABS_API_KEY);
 const hasGemini = Boolean(process.env.GEMINI_API_KEY);
-if (!hasEleven && !hasGemini) {
-  hata("Ses üretimi için ELEVENLABS_API_KEY veya GEMINI_API_KEY gerekli.");
-}
 
 const parcaYollari = [];
 const temizCumleler = [];
@@ -107,9 +134,13 @@ for (let i = 0; i < plan.cekimler.length; i++) {
   if (hasEleven) {
     console.log(`[TTS ElevenLabs:${rol}] ${metin}`);
     await elevenTts(metin, ELEVEN_VOICES[rol], parcaMp3);
-  } else {
+  } else if (hasGemini) {
     console.log(`[TTS Gemini:${GEMINI_VOICES[rol]}] ${metin}`);
     await geminiTts(metin, GEMINI_VOICES[rol], parcaMp3);
+  } else {
+    const cfg = EDGE_VOICES[rol];
+    console.log(`[TTS Edge:${cfg.voice}] ${metin}`);
+    edgeTts(metin, cfg, parcaMp3);
   }
   parcaYollari.push(parcaMp3);
 }

@@ -1,0 +1,346 @@
+[
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Boş kafe vs dolu kafe psikolojisi",
+    "set": "kafe",
+    "tabelalar": ["KAFE", "KAHVE", "TATLI"],
+    "karakterler": [
+      { "jacket": "#3a6ad8", "pants": "#2a2a3a", "hat": "cap", "cap": "#e8443a" },
+      { "jacket": "#f08a2c", "pants": "#2a2a3a", "hat": "none" }
+    ],
+    "cekimler": [
+      {
+        "metin": "Bu kafenin içi bomboş ama kimse içeri girmiyor.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "genis",
+        "expr1": "nervous",
+        "expr2": "neutral",
+        "prop1": "shrug",
+        "balon": null,
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "İki arkadaş sadece camın önünde oturup sohbet ediyor.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yakin",
+        "expr1": "smile",
+        "expr2": "smile",
+        "prop1": "phone",
+        "balon": null,
+        "efekt": "hop",
+        "hava": "neseli"
+      },
+      {
+        "metin": "İçerideki kahve mükemmel değil mi?",
+        "ses": "char1",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "expr1": "grin",
+        "expr2": "awe",
+        "prop1": null,
+        "balon": "?!",
+        "efekt": "tik",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Yoldan geçenler içeriyi dolu sanıp sıraya giriyor.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "kaydir",
+        "expr1": "shock",
+        "expr2": "smile",
+        "prop1": "dance",
+        "balon": null,
+        "efekt": "parilti",
+        "hava": "dolu"
+      },
+      {
+        "metin": "Meğer kafe sahibi o iki kişiye bedava kahve veriyormuş. Sence bu zeka mı yoksa hile mi?",
+        "ses": "narrator",
+        "isik": "aksam",
+        "kamera": "yukari",
+        "expr1": "grin",
+        "expr2": "shock",
+        "prop1": "shrug",
+        "balon": "!",
+        "efekt": "damga",
+        "hava": "merak"
+      }
+    ],
+    "kapakSatir": "~BOŞ DÜKKANI DOLDURAN / #PSİKOLOJİ HİLESİ",
+    "meta": {
+      "baslik": "Boş Kafeyi 5 Dakikada Dolduran Zekice Psikoloji Hilesi! 🤯",
+      "aciklama": "İnsanlar kalabalığı görünce neden sıraya girer? Sosyal kanıt etkisi günlük hayatta böyle işliyor. Sence bu zeka mı hile mi? Yoruma yaz!\n\n#psikoloji #pazarlama #3danimasyon #shorts #keşfet",
+      "etiketler": ["psikoloji", "pazarlama hilesi", "sosyal kanıt", "3d animasyon", "shorts"]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Pazarlık yapan müşteri ve iki kat fiyat taktiği",
+    "set": "dukkan",
+    "tabelalar": ["BÜFE", "SAATÇİ", "HEDİYE"],
+    "karakterler": [
+      { "jacket": "#2c7a7b", "pants": "#1a202c", "hat": "none" },
+      { "jacket": "#c53030", "pants": "#2d3748", "hat": "cap", "cap": "#ecc94b" }
+    ],
+    "cekimler": [
+      {
+        "metin": "Müşteri dükkana girer girmez yarısını veririm diyor.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "genis",
+        "expr1": "stern",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": null,
+        "efekt": "pat",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Bu saat iki yüz lira ama sana yüz elli olur.",
+        "ses": "char1",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "expr1": "smile",
+        "expr2": "stern",
+        "prop1": "shrug",
+        "balon": null,
+        "efekt": "tik",
+        "hava": "neseli"
+      },
+      {
+        "metin": "Hayır, yüz liradan fazla vermem!",
+        "ses": "char2",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "expr1": "shock",
+        "expr2": "stern",
+        "prop1": "hip",
+        "balon": "100!",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Usta gülümseyip tamam diyor ve saati paketliyor.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "kaydir",
+        "expr1": "grin",
+        "expr2": "smile",
+        "prop1": null,
+        "balon": null,
+        "efekt": "hop",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Meğer saatin gerçek fiyatı zaten yetmiş liraymış. Müşteri kazandım sanarak dükkandan çıkıyor.",
+        "ses": "narrator",
+        "isik": "aksam",
+        "kamera": "yukari",
+        "expr1": "grin",
+        "expr2": "dazed",
+        "prop1": "dance",
+        "balon": "!",
+        "efekt": "damga",
+        "hava": "merak"
+      }
+    ],
+    "kapakSatir": "~PAZARLIK YAPTIM SANIRKEN / #ESNAF TAKTİĞİ",
+    "meta": {
+      "baslik": "Pazarlıkta Kazandım Sanan Müşterinin Başına Gelen! 😂",
+      "aciklama": "Esnafın fiyat çıpalama taktiği karşısında kimse duramaz. Senin başına hiç geldi mi? Yoruma yaz!\n\n#esnaf #komik #pazarlık #3danimasyon #keşfet",
+      "etiketler": ["esnaf", "pazarlık", "komik hikaye", "3d animasyon", "shorts"]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Gece yarısı ışık yanan evin sırrı",
+    "set": "ev",
+    "tabelalar": ["EV", "APARTMAN", "SOKAK"],
+    "karakterler": [
+      { "jacket": "#4a5568", "pants": "#1a202c", "hat": "cap", "cap": "#2b6cb0" },
+      { "jacket": "#805ad5", "pants": "#2d3748", "hat": "none" }
+    ],
+    "cekimler": [
+      {
+        "metin": "Bu evin ışığı her gece tam saat üçte yanıyor.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "genis",
+        "expr1": "nervous",
+        "expr2": "neutral",
+        "prop1": "phone",
+        "balon": null,
+        "efekt": "pat",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Komşular evde kimsenin yaşamadığından emin.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "yakin",
+        "expr1": "shock",
+        "expr2": "nervous",
+        "prop1": "shrug",
+        "balon": "?!",
+        "efekt": "hop",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "Dün gece yine içeriden sesler geldi!",
+        "ses": "char1",
+        "isik": "gece",
+        "kamera": "yakin",
+        "expr1": "shock",
+        "expr2": "dazed",
+        "prop1": null,
+        "balon": null,
+        "efekt": "zil",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Kapıyı açtıklarında içeride kimse yok ama televizyon açık.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "kaydir",
+        "expr1": "dazed",
+        "expr2": "shock",
+        "prop1": null,
+        "balon": null,
+        "efekt": "parilti",
+        "hava": "merak"
+      },
+      {
+        "metin": "Meğer ev sahibi hırsız girmesin diye akıllı priz kurmuş. Bütün mahalle boşuna korkmuş.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yukari",
+        "expr1": "grin",
+        "expr2": "smile",
+        "prop1": "dance",
+        "balon": "HA!",
+        "efekt": "damga",
+        "hava": "parlak"
+      }
+    ],
+    "kapakSatir": "~HER GECE SAAT 03:00'TE / #BOŞ EVİN SIRRI",
+    "meta": {
+      "baslik": "Kimsenin Yaşamadığı Evde Her Gece Saat 3'te Işık Yanıyordu! 😱",
+      "aciklama": "Bütün mahalle korkudan uyuyamıyordu ama gerçek bambaşka çıktı. Sonunu tahmin edebildin mi?\n\n#gizem #tersköşe #hikaye #3danimasyon #keşfet",
+      "etiketler": ["gizem", "ters köşe", "korku hikayesi", "3d animasyon", "shorts"]
+    }
+  },
+  {
+    "tip": "video",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Tek bir bedava kahveyle değişen mahalle rekabeti",
+    "set": "kafe",
+    "tabelalar": ["KAFE", "FIRIN", "BÜFE"],
+    "karakterler": [
+      { "jacket": "#2b6cb0", "pants": "#1a202c", "hat": "cap", "cap": "#ed8936" },
+      { "jacket": "#dd6b20", "pants": "#2d3748", "hat": "none" }
+    ],
+    "cekimler": [
+      {
+        "metin": "Aynı sokakta iki rakip kafe yan yana açıldı ve ikisi de bomboştu.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "genis",
+        "expr1": "nervous",
+        "expr2": "stern",
+        "prop1": "shrug",
+        "balon": null,
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Büyük kafenin sahibi hemen fiyatını yarıya indirdi.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "kaydir",
+        "expr1": "grin",
+        "expr2": "nervous",
+        "prop1": null,
+        "balon": "%50",
+        "efekt": "damga",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Fiyatı düşürürsem herkes bana gelir!",
+        "ses": "char2",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "expr1": "nervous",
+        "expr2": "grin",
+        "prop1": "hip",
+        "balon": null,
+        "efekt": "hop",
+        "hava": "dolu"
+      },
+      {
+        "metin": "Ama küçük kafenin sahibi hiç indirim yapmadı, sadece kapının önüne bir zil koydu.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yakin",
+        "expr1": "smile",
+        "expr2": "neutral",
+        "prop1": null,
+        "balon": null,
+        "efekt": "zil",
+        "hava": "parlak"
+      },
+      {
+        "metin": "İlk gün içeri giren her müşteriye gülümseyip küçük bir kurabiye ikram etti.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "kaydir",
+        "expr1": "grin",
+        "expr2": "awe",
+        "prop1": null,
+        "balon": null,
+        "efekt": "parilti",
+        "hava": "neseli"
+      },
+      {
+        "metin": "İnsanlar ucuz kahveyi değil, kendilerini özel hissettikleri yeri seçti.",
+        "ses": "narrator",
+        "isik": "aksam",
+        "kamera": "genis",
+        "expr1": "smile",
+        "expr2": "dazed",
+        "prop1": "phone",
+        "balon": null,
+        "efekt": "hop",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Bir ay sonra büyük kafe kapandı, küçük kafenin önü ise hiç boş kalmadı.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yukari",
+        "expr1": "grin",
+        "expr2": "dazed",
+        "prop1": "dance",
+        "balon": "!",
+        "efekt": "damga",
+        "hava": "dolu"
+      }
+    ],
+    "kapakSatir": "~FİYAT KIRMADAN / #RAKİBİNİ NASIL YENDİ?",
+    "meta": {
+      "baslik": "Fiyat Kırmadan Dev Rakibini Yenen Küçük Kafenin Sırrı! ☕",
+      "aciklama": "Ticarette herkes fiyat düşürerek kazanacağını sanır ama asıl kazanan müşteriye değer verendir. Sence hangisi haklı? Yoruma yaz!\n\n#ticaret #başarıhikayesi #psikoloji #3danimasyon",
+      "etiketler": ["ticaret", "başarı hikayesi", "pazarlama", "3d animasyon", "hikaye"]
+    }
+  }
+]

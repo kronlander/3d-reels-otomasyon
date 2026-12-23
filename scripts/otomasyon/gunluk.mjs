@@ -19,7 +19,8 @@ const DILLER = (args.diller || process.env.URETIM_DILLERI || "tr")
   .filter(Boolean);
 
 const GEMINI_KEY = process.env.GEMINI_API_KEY;
-if (!GEMINI_KEY) hata("GEMINI_API_KEY ortam değişkeni gerekli.");
+const kuyrukYol = path.join(KOK, "senaryolar", "kuyruk.json");
+const kuyruk = fs.existsSync(kuyrukYol) ? JSON.parse(fs.readFileSync(kuyrukYol, "utf8")) : [];
 
 const gecmisYol = path.join(KOK, "senaryolar", "gecmis.json");
 const gecmis = fs.existsSync(gecmisYol) ? JSON.parse(fs.readFileSync(gecmisYol, "utf8")) : [];
@@ -126,7 +127,19 @@ JSON Şeması (kesinlikle bu alanları döndür):
     console.log(`ÜRETİLİYOR: ${ad} (${gorev.tip} / ${dil})`);
     console.log(`==============================`);
 
-    const plan = await geminiJson(prompt);
+    let plan;
+    const kuyrukIdx = kuyruk.findIndex((item) => !item.kullanildi && (item.tip || "short") === gorev.tip && (item.dil || "tr") === dil);
+    if (kuyrukIdx !== -1) {
+      plan = kuyruk[kuyrukIdx];
+      kuyruk[kuyrukIdx].kullanildi = true;
+      fs.writeFileSync(kuyrukYol, JSON.stringify(kuyruk, null, 2));
+      console.log(`[Kuyruk] Hazır senaryo kullanılıyor: ${plan.konu}`);
+    } else if (GEMINI_KEY) {
+      plan = await geminiJson(prompt);
+    } else {
+      hata(`Hazır senaryo kuyruğunda (${gorev.tip}/${dil}) için içerik kalmadı ve GEMINI_API_KEY tanımlı değil.`);
+    }
+    plan.dil = dil;
     const senaryoDir = path.join(KOK, "senaryolar", ad);
     fs.mkdirSync(senaryoDir, { recursive: true });
     const planYol = path.join(senaryoDir, "plan.json");
