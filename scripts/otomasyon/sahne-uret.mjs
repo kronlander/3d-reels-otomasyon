@@ -84,7 +84,8 @@ for (let i = 0; i < n; i++) {
 
 const isikMap = {};
 cekimler.forEach((c, i) => {
-  const gecerli = ["gunduz", "gece", "ic_sicak", "ic_soguk", "aksam"].includes(c.isik) ? c.isik : "gunduz";
+  const val = c.isik === "aksam" ? "gunbatimi" : c.isik;
+  const gecerli = ["gunduz", "gunbatimi", "gece", "gece_gec", "ic_sicak", "ic_soguk", "alarm"].includes(val) ? val : "gunduz";
   isikMap[i + 1] = gecerli;
 });
 
@@ -129,9 +130,9 @@ const setlerConfig =
   setTipi === "dukkan"
     ? `{ orta: "dukkan", tabelalar: ${JSON.stringify(tabelalar)} }`
     : setTipi === "kafe"
-      ? `{ sag: "kafe" }`
+      ? `{ kafe: true }`
       : setTipi === "ev"
-        ? `{ sol: "ev" }`
+        ? `{ orta: "ev" }`
         : `{ orta: "dukkan", tabelalar: ${JSON.stringify(tabelalar)} }`;
 
 fs.writeFileSync(
