@@ -109,6 +109,11 @@ async function webhookGonder() {
     return;
   }
   const form = new FormData();
+  form.append("baslik", String(meta.baslik || ad));
+  form.append("aciklama", String(meta.aciklama || ""));
+  form.append("etiketler", Array.isArray(meta.etiketler) ? meta.etiketler.join(", ") : "");
+  form.append("tip", String(meta.tip || "short"));
+  form.append("dil", String(meta.dil || "tr"));
   form.append("meta", JSON.stringify(meta));
   form.append("video", new Blob([fs.readFileSync(videoYol)], { type: "video/mp4" }), `${ad}.mp4`);
   if (fs.existsSync(kapakYol)) {
