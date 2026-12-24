@@ -132,8 +132,14 @@ for (let i = 0; i < plan.cekimler.length; i++) {
   const parcaMp3 = path.join(parcalarDir, `p_${String(i).padStart(2, "0")}.mp3`);
 
   if (hasEleven) {
-    console.log(`[TTS ElevenLabs:${rol}] ${metin}`);
-    await elevenTts(metin, ELEVEN_VOICES[rol], parcaMp3);
+    try {
+      console.log(`[TTS ElevenLabs:${rol}] ${metin}`);
+      await elevenTts(metin, ELEVEN_VOICES[rol], parcaMp3);
+    } catch (err) {
+      console.warn(`[TTS ElevenLabs uyarısı -> Edge TTS'e geçiliyor]: ${err.message}`);
+      const cfg = EDGE_VOICES[rol];
+      edgeTts(metin, cfg, parcaMp3);
+    }
   } else if (hasGemini) {
     console.log(`[TTS Gemini:${GEMINI_VOICES[rol]}] ${metin}`);
     await geminiTts(metin, GEMINI_VOICES[rol], parcaMp3);
