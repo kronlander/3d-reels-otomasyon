@@ -175,9 +175,25 @@ async function webhookGonder() {
 }
 
 async function tiktokYukle() {
-  const token = process.env.TT_ACCESS_TOKEN;
+  let token = process.env.TT_ACCESS_TOKEN;
+  const { TT_CLIENT_KEY, TT_CLIENT_SECRET, TT_REFRESH_TOKEN } = process.env;
+  if (!token && TT_CLIENT_KEY && TT_CLIENT_SECRET && TT_REFRESH_TOKEN) {
+    const tRes = await fetch("https://open.tiktokapis.com/v2/oauth/token/", {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: new URLSearchParams({
+        client_key: TT_CLIENT_KEY,
+        client_secret: TT_CLIENT_SECRET,
+        grant_type: "refresh_token",
+        refresh_token: TT_REFRESH_TOKEN,
+      }),
+    });
+    if (!tRes.ok) throw new Error(`TikTok OAuth hatası: ${await tRes.text()}`);
+    const tData = await tRes.json();
+    token = tData.access_token;
+  }
   if (!token) {
-    console.log("[TikTok] TT_ACCESS_TOKEN tanımlı değil, atlanıyor.");
+    console.log("[TikTok] TT_ACCESS_TOKEN veya TT_REFRESH_TOKEN tanımlı değil, atlanıyor.");
     return;
   }
   const videoBytes = fs.readFileSync(videoYol);
