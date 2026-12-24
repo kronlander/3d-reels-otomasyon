@@ -34,7 +34,7 @@ permissions:
 jobs:
   uret-ve-yukle:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
 
     steps:
       - name: Depoyu çek
@@ -60,6 +60,7 @@ jobs:
       - name: Günlük videoları üret ve yükle
         env:
           GL: swangle
+          FAST_CLOUD: "1"
           URETIM_MODU: ${{ inputs.mod || (github.event.schedule == '0 18 * * *' && 'tek-video' || 'tek-short') }}
           URETIM_DILLERI: ${{ inputs.diller || 'tr' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -70,6 +71,7 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          TT_ACCESS_TOKEN: ${{ secrets.TT_ACCESS_TOKEN }}
           UPLOAD_WEBHOOK_URL: ${{ secrets.UPLOAD_WEBHOOK_URL }}
         run: node scripts/otomasyon/gunluk.mjs
 
