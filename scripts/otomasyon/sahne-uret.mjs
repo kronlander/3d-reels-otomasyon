@@ -1,4 +1,4 @@
-// AI senaryo planını (plan.json) + kelimeler.json'u geçerli Remotion/Three.js sahne koduna derler.
+// AI senaryo planını (plan.json) + kelimeler.json'u 9:16 Shorts'a uygun, dinamik kameralı ve hareketli Remotion/Three.js sahne koduna derler.
 // Kullanım: node scripts/otomasyon/sahne-uret.mjs <ad> <plan.json>
 import fs from "node:fs";
 import path from "node:path";
@@ -63,7 +63,7 @@ export const { front, side } = kadro({
 
 // 3. kelimeler.json üzerinden her çekimin başlangıç/bitiş karesini bul
 const totalDurationSec = kelimeler.length ? (kelimeler[kelimeler.length - 1].e ?? kelimeler[kelimeler.length - 1].end ?? 25) : 25;
-const totalFrames = Math.max(90, Math.round(totalDurationSec * 30) + 30);
+const totalFrames = Math.max(120, Math.round(totalDurationSec * 30) + 30);
 
 const cekimler = plan.cekimler || [];
 const n = cekimler.length;
@@ -101,12 +101,14 @@ export const KELIME_SAYISI = kelimeler.length;
 `
 );
 
-// 4. hikaye.ts (set + kamera açıları)
+// 4. hikaye.ts — 9:16 dikey Shorts kadrajına uygun, duvar arkası kesmeyen güvenli kaldırım/dış mekan koordinatları
 const setTipi = ["dukkan", "kafe", "ev", "sokak"].includes(plan.set) ? plan.set : "dukkan";
 const tabelalar = Array.isArray(plan.tabelalar) && plan.tabelalar.length === 3 ? plan.tabelalar : ["KAFE", "MARKET", "FIRIN"];
 
-// Sete göre temel koordinatlar
-const sahneMerkez = setTipi === "kafe" ? { x: 8.0, y: 1.6, z: -3.5 } : setTipi === "ev" ? { x: -0.6, y: 1.5, z: -2.2 } : { x: -0.8, y: 1.6, z: 1.5 };
+// Tüm setlerde karakterler z = 1.75 (ön kaldırım) üzerinde konumlanır; kamera z = 6.2..8.2 arası bakar.
+// Böylece 9:16 dikey kadrajda karakterler asla kesilmez ve duvar içinde kalmaz!
+const mx = setTipi === "kafe" ? 7.8 : -0.8;
+const mz = 1.75;
 
 const kameraSatirlari = cekimler
   .map((c, i) => {
@@ -114,15 +116,19 @@ const kameraSatirlari = cekimler
     const kam = c.kamera || "genis";
     const startF = idx === 1 ? "0" : `B(${idx})`;
     if (kam === "yakin") {
-      return `  ${idx}: [{ f: ${startF}, s: (f) => push(at(${sahneMerkez.x + 0.8}, ${sahneMerkez.y}, ${sahneMerkez.z + 3.2}), at(${sahneMerkez.x}, ${sahneMerkez.y - 0.1}, ${sahneMerkez.z}), f, ${startF}, 0.005, { fov: 40, roll: 0.004 }) }],`;
+      // Yakın tepki: karakterin yüzü ve üst gövdesi tam ortada, alt yazı altında kalır
+      return `  ${idx}: [{ f: ${startF}, s: (f) => push(at(${mx - 0.55}, 1.55, ${mz + 3.2}), at(${mx - 0.55}, 1.32, ${mz}), f, ${startF}, 0.004, { fov: 44, roll: 0.004 }) }],`;
     }
     if (kam === "kaydir") {
-      return `  ${idx}: [{ f: ${startF}, s: (f) => move({ pos: at(${sahneMerkez.x + 2.8}, ${sahneMerkez.y + 0.2}, ${sahneMerkez.z + 4.8}), look: at(${sahneMerkez.x + 1.2}, ${sahneMerkez.y - 0.1}, ${sahneMerkez.z}), fov: 48 }, { pos: at(${sahneMerkez.x - 1.6}, ${sahneMerkez.y + 0.2}, ${sahneMerkez.z + 4.8}), look: at(${sahneMerkez.x - 0.2}, ${sahneMerkez.y - 0.1}, ${sahneMerkez.z}), fov: 50 }, f, ${startF}, BITIS[${i}]) }],`;
+      // Sağdan sola dinamik takip
+      return `  ${idx}: [{ f: ${startF}, s: (f) => move({ pos: at(${mx + 2.4}, 1.65, ${mz + 4.8}), look: at(${mx + 1.0}, 1.25, ${mz}), fov: 50 }, { pos: at(${mx - 1.8}, 1.65, ${mz + 4.8}), look: at(${mx - 0.4}, 1.25, ${mz}), fov: 50 }, f, ${startF}, BITIS[${i}]) }],`;
     }
     if (kam === "yukari") {
-      return `  ${idx}: [{ f: ${startF}, s: (f) => { const k = glide((f - ${startF}) / 75); return { pos: at(lerp(${sahneMerkez.x}, ${sahneMerkez.x + 1.2}, k), lerp(2.5, 4.8, k), lerp(${sahneMerkez.z + 5.2}, ${sahneMerkez.z + 7.5}, k)), look: at(${sahneMerkez.x}, 1.4, ${sahneMerkez.z}), fov: 54 }; } }],`;
+      // Final açılışı: hafif yukarı ve geriye doğru
+      return `  ${idx}: [{ f: ${startF}, s: (f) => { const k = glide((f - ${startF}) / 65); return { pos: at(lerp(${mx}, ${mx + 0.8}, k), lerp(1.9, 3.6, k), lerp(${mz + 4.8}, ${mz + 7.2}, k)), look: at(${mx}, 1.25, ${mz - 0.2}), fov: 54 }; } }],`;
     }
-    return `  ${idx}: [{ f: ${startF}, s: (f) => push(at(${sahneMerkez.x - 1.2}, ${sahneMerkez.y + 0.25}, ${sahneMerkez.z + 5.2}), at(${sahneMerkez.x}, ${sahneMerkez.y - 0.15}, ${sahneMerkez.z}), f, ${startF}, 0.003, { fov: 50, roll: -0.004 }) }],`;
+    // Geniş orta plan (iki karakter + arka dükkan/kafe/ev tam kadraj)
+    return `  ${idx}: [{ f: ${startF}, s: (f) => push(at(${mx - 0.2}, 1.68, ${mz + 5.1}), at(${mx}, 1.25, ${mz - 0.4}), f, ${startF}, 0.003, { fov: 52, roll: -0.003 }) }],`;
   })
   .join("\n");
 
@@ -155,28 +161,60 @@ export const VIDEO: Video = {
   cekimler: cekimListesi(BITIS.map((b, i): [number, number] => [b, i === 0 ? 0 : 4])),
   isik: ISIK,
   kameralar: K,
-  odak: () => ({ cInf: 8, focus: [${sahneMerkez.x}, 1.4, ${sahneMerkez.z}] }),
-  golge: () => ({ target: [${sahneMerkez.x}, 0, ${sahneMerkez.z}], half: 9 }),
-  altyaziY: () => 0.74,
+  odak: () => ({ cInf: 10, focus: [${mx}, 1.35, ${mz}] }),
+  golge: () => ({ target: [${mx}, 0, ${mz}], half: 10 }),
+  altyaziY: () => 0.80,
   setler: ${setlerConfig},
   sahne,
 };
 `
 );
 
-// 5. sahne.ts
+// 5. sahne.ts — her çekimde hareketli aksiyonlar (yürüme, kalabalık, ter damlası, konuşma balonu, parıltı)
 const sahneCases = cekimler
   .map((c, i) => {
     const idx = i + 1;
+    const startF = idx === 1 ? "0" : `B(${idx})`;
     const expr1 = ["smile", "shock", "dazed", "nervous", "stern", "awe", "grin", "neutral"].includes(c.expr1) ? c.expr1 : "smile";
     const expr2 = ["smile", "shock", "dazed", "nervous", "stern", "awe", "grin", "neutral"].includes(c.expr2) ? c.expr2 : "neutral";
     const prop1 = ["phone", "shrug", "hip", "dance"].includes(c.prop1) ? JSON.stringify(c.prop1) : "null";
+    const aksiyon = c.aksiyon || "karsilikli";
+
     const balonLine = c.balon
-      ? `balon(out, f, B(${idx}) + 6, BITIS[${i}] - 4, ${JSON.stringify(String(c.balon).slice(0, 12))}, ${sahneMerkez.x - 0.5}, SW + 2.0, ${sahneMerkez.z}, 0.5);`
+      ? `balon(out, f, ${startF} + 6, BITIS[${i}] - 4, ${JSON.stringify(String(c.balon).slice(0, 12))}, ${mx - 0.55}, SW + 1.98, ${mz}, 0.5);`
       : "";
+    const terLine =
+      expr1 === "shock" || expr1 === "nervous"
+        ? `sweat(out, f, ${startF} + 8, ${mx - 0.35}, SW + 1.62, ${mz + 0.1}, 0.12);`
+        : "";
+
+    if (aksiyon === "yuru") {
+      return `    case ${idx}: {
+      const t = clamp01((f - ${startF}) / 36);
+      const ax = lerp(${mx + 3.2}, ${mx - 0.65}, easeOut(t));
+      front(out, cam, "ana", f, ax, SW, ${mz}, { mode: t < 1 ? "stroll" : "stand", phase: yuru(ax, 0.9), ...bak(cam, ax, ${mz}, ${mx + 0.65}, ${mz}), expr: ${JSON.stringify(expr1)} });
+      front(out, cam, "yan", f, ${mx + 0.65}, SW, ${mz}, { mode: "stand", ...bak(cam, ${mx + 0.65}, ${mz}, ax, ${mz}), expr: ${JSON.stringify(expr2)} });
+      ${balonLine}
+      break;
+    }`;
+    }
+
+    if (aksiyon === "kalabalik") {
+      return `    case ${idx}:
+      front(out, cam, "ana", f, ${mx - 0.75}, SW, ${mz}, { mode: "stand", prop: ${prop1}, ...bak(cam, ${mx - 0.75}, ${mz}, ${mx + 0.55}, ${mz}), expr: ${JSON.stringify(expr1)} });
+      front(out, cam, "yan", f, ${mx + 0.55}, SW, ${mz}, { mode: "stand", ...bak(cam, ${mx + 0.55}, ${mz}, ${mx - 0.75}, ${mz}), expr: ${JSON.stringify(expr2)} });
+      [0, 1, 2, 3].forEach((j) => {
+        const kx = ${mx + 1.35} + j * 0.75;
+        front(out, cam, \`k\${j}\`, f, kx, SW, ${mz} + (j % 2 ? 0.15 : -0.1), { mode: "stand", prop: j % 2 ? "phone" : null, ...bak(cam, kx, ${mz}, ${mx - 0.75}, ${mz}), expr: "awe" });
+      });
+      ${balonLine}
+      break;`;
+    }
+
     return `    case ${idx}:
-      front(out, cam, "ana", f, ${sahneMerkez.x - 0.65}, SW, ${sahneMerkez.z}, { mode: "stand", prop: ${prop1}, ...bak(cam, ${sahneMerkez.x - 0.65}, ${sahneMerkez.z}, ${sahneMerkez.x + 0.65}, ${sahneMerkez.z}), expr: ${JSON.stringify(expr1)} });
-      front(out, cam, "yan", f, ${sahneMerkez.x + 0.65}, SW, ${sahneMerkez.z}, { mode: "stand", ...bak(cam, ${sahneMerkez.x + 0.65}, ${sahneMerkez.z}, ${sahneMerkez.x - 0.65}, ${sahneMerkez.z}), expr: ${JSON.stringify(expr2)} });
+      front(out, cam, "ana", f, ${mx - 0.65}, SW, ${mz}, { mode: "stand", prop: ${prop1}, ...bak(cam, ${mx - 0.65}, ${mz}, ${mx + 0.65}, ${mz}), expr: ${JSON.stringify(expr1)} });
+      front(out, cam, "yan", f, ${mx + 0.65}, SW, ${mz}, { mode: "stand", ...bak(cam, ${mx + 0.65}, ${mz}, ${mx - 0.65}, ${mz}), expr: ${JSON.stringify(expr2)} });
+      ${terLine}
       ${balonLine}
       break;`;
   })
@@ -184,8 +222,9 @@ const sahneCases = cekimler
 
 fs.writeFileSync(
   path.join(videoDir, "sahne.ts"),
-  `import { Stage, CamInfo } from "../../motor/kart";
-import { bosSahne, bak, balon } from "../../motor/yardim";
+  `import { Stage, CamInfo, sweat } from "../../motor/kart";
+import { bosSahne, bak, balon, yuru } from "../../motor/yardim";
+import { easeOut, lerp, clamp01 } from "../../motor/core";
 import { SW } from "../../setler/olculer";
 import { front } from "./karakterler";
 import { BITIS, ISIK } from "./zaman";
@@ -197,7 +236,7 @@ export const sahne = (c: number, f: number, cam: CamInfo): Stage => {
   switch (c) {
 ${sahneCases}
     default:
-      front(out, cam, "ana", f, ${sahneMerkez.x - 0.65}, SW, ${sahneMerkez.z}, { mode: "stand", expr: "smile" });
+      front(out, cam, "ana", f, ${mx - 0.65}, SW, ${mz}, { mode: "stand", expr: "smile" });
       break;
   }
   return out;
@@ -205,7 +244,7 @@ ${sahneCases}
 `
 );
 
-// 6. liste.ts güncelle (yoksa ekle)
+// 6. liste.ts güncelle
 const listeYol = path.join(KOK, "src/videolar/liste.ts");
 let liste = fs.readFileSync(listeYol, "utf8");
 const varAdi = "v_" + ad.replace(/[^a-z0-9]/g, "_");
@@ -216,7 +255,7 @@ if (!liste.includes(`"${ad}":`)) {
   fs.writeFileSync(listeYol, liste);
 }
 
-// 7. senaryolar/<ad>/miks.json yaz
+// 7. senaryolar/<ad>/miks.json
 const bolumler = cekimler.map((c, i) => {
   const hava = ["neseli", "gergin", "sessiz", "parlak", "dolu", "merak", "yok"].includes(c.hava) ? c.hava : "neseli";
   const t = i === 0 ? 0 : Number((bitisFrames[i - 1] / 30).toFixed(2));
@@ -237,7 +276,7 @@ fs.writeFileSync(
   miksYol,
   JSON.stringify(
     {
-      tempo: 112,
+      tempo: 116,
       bolumler,
       efektler,
       ortam: [[ortamTipi, 0, "son"]],
