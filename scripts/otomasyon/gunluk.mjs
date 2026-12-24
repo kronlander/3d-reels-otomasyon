@@ -80,7 +80,7 @@ for (const gorev of gorevListesi) {
 
     const sonGecmis = gecmis.slice(-15).map((g) => g.konu).join(" | ") || "yok";
 
-    const prompt = `Sen viral 3D çizgi film Shorts/Reels/TikTok senaristi ve yönetmenisin.
+    const prompt = `Sen viral 3D çizgi film Shorts/Reels/TikTok senaristi ve yönetmenisin ("Alternatif Evren / Sen Hikayesi" formatı).
 Aşağıdaki kurallara göre TEK BİR JSON üret:
 - Tip: ${gorev.tip}
 - Kategori: ${gorev.kategori}
@@ -88,11 +88,13 @@ Aşağıdaki kurallara göre TEK BİR JSON üret:
 - Uzunluk: ${hedefKelime}
 - Daha önce işlenen konular (TEKRAR ETME): ${sonGecmis}
 
-Kurallar:
-1. İlk cümle (Hook) ilk 3 saniyede merak uyandırsın, izleyiciyi sonuna kadar tutsun.
-2. Her çekimde 3 farklı ses rolünden biri kullanılabilir: "narrator" (anlatıcı), "char1" (1. karakter), "char2" (2. karakter). Diyaloglarda char1/char2 kullan, anlatımda narrator kullan.
-3. Sayıları okunuşuyla yaz (ör: "yetmiş beş lira" / "seventy five dollars").
-4. Set olarak yalnızca şunlardan birini seç: "dukkan", "kafe", "ev".
+Viral Yapı Kuralları:
+1. "Sen" diliyle başla: garip bir dünya/şehir kuralı koy (ör: "Herkesin kafasının üstünde şans puanı yazan bir şehirde doğuyorsun...").
+2. Ana karakter (sen) en düşük/en garip/en işe yaramaz görünen özelliği seçsin ya da kuralın kurbanı olsun; etraftakiler gülsün.
+3. Tam sonunda o "işe yaramaz" özelliğin aslında en güçlü şey olduğu ortaya çıksın (ters köşe!).
+4. Son cümlede yorum attıran tek soru sor ("Sen olsan hangisini seçerdin?").
+5. Her çekimde 3 farklı ses rolünden biri kullanılabilir: "narrator" (anlatıcı), "char1" (ana karakter), "char2" (rakip/kalabalık).
+6. Sayıları okunuşuyla yaz (ör: "yüz kelime", "sıfır puan"). Set: "dukkan", "kafe", veya "ev".
 
 JSON Şeması (kesinlikle bu alanları döndür):
 {

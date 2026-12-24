@@ -3,377 +3,405 @@
     "tip": "short",
     "dil": "tr",
     "kullanildi": false,
-    "konu": "Her gün aynı mağazaya girip sadece fiyat sorup çıkan adam",
+    "konu": "Günde sadece elli kelime konuşabildiğin bir şehirde doğuyorsun",
     "set": "dukkan",
-    "tabelalar": [
-      "BÜFE",
-      "SAATÇİ",
-      "TELEFON"
-    ],
+    "tabelalar": ["SÖZ", "KAFE", "PAZAR"],
     "karakterler": [
-      {
-        "jacket": "#2b6cb0",
-        "pants": "#1a202c",
-        "hat": "cap",
-        "cap": "#e53e3e"
-      },
-      {
-        "jacket": "#d69e2e",
-        "pants": "#2d3748",
-        "hat": "none"
-      }
+      { "jacket": "#3182ce", "pants": "#1a202c", "hat": "cap", "cap": "#e53e3e" },
+      { "jacket": "#dd6b20", "pants": "#2d3748", "hat": "none" }
     ],
     "cekimler": [
       {
-        "metin": "Bu adam her sabah aynı dükkanın önüne geliyor ama hiçbir şey almıyor.",
+        "metin": "Günde sadece elli kelime konuşabildiğin bir şehirde doğuyorsun.",
         "ses": "narrator",
         "isik": "gunduz",
         "kamera": "genis",
-        "aksiyon": "yuru",
-        "expr1": "neutral",
-        "expr2": "stern",
+        "aksiyon": "kalabalik",
+        "expr1": "shock",
+        "expr2": "neutral",
         "prop1": null,
-        "balon": null,
+        "balon": "50 KELİME",
         "efekt": "pat",
         "hava": "merak"
       },
       {
-        "metin": "Sadece vitrine bakıp saati soruyor ve hızlıca uzaklaşıyor.",
+        "metin": "Herkes kelimelerini boşa harcamamak için sokakta fısıldayarak yürüyor.",
         "ses": "narrator",
         "isik": "gunduz",
         "kamera": "kaydir",
-        "aksiyon": "karsilikli",
-        "expr1": "smile",
-        "expr2": "nervous",
+        "aksiyon": "yuru",
+        "expr1": "nervous",
+        "expr2": "stern",
         "prop1": "phone",
-        "balon": "?!",
+        "balon": null,
         "efekt": "hop",
         "hava": "gergin"
       },
       {
-        "metin": "Yine neye bakıyorsun kardeşim, almayacaksan oyalama!",
+        "metin": "Ama bir gün senin puanın sıfıra düşüyor ve herkes sana gülüyor.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yakin",
+        "aksiyon": "kalabalik",
+        "expr1": "dazed",
+        "expr2": "grin",
+        "prop1": "shrug",
+        "balon": "0 KALDI",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Konuşamayan biri bu şehirde hiçbir iş bulamaz!",
+        "ses": "char2",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "nervous",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": "HA HA!",
+        "efekt": "tik",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "Sen ise hiç konuşmadan dükkanın camına sadece üç kelimelik bir kağıt asıyorsun.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "kaydir",
+        "aksiyon": "karsilikli",
+        "expr1": "smile",
+        "expr2": "shock",
+        "prop1": null,
+        "balon": "SESSİZ KAFE",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Bir hafta içinde konuşma hakkı biten bütün şehir senin dükkanına doluşuyor.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "awe",
+        "prop1": "dance",
+        "balon": "!",
+        "efekt": "damga",
+        "hava": "dolu"
+      },
+      {
+        "metin": "Peki sen günde elli kelimen olsa ilk kime ne söylerdin? Yoruma yaz!",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "genis",
+        "aksiyon": "karsilikli",
+        "expr1": "grin",
+        "expr2": "smile",
+        "prop1": null,
+        "balon": "?",
+        "efekt": "hop",
+        "hava": "neseli"
+      }
+    ],
+    "kapakSatir": "~GÜNDE SADECE 50 KELİME / #KONUŞMA HAKKIN BİTERSE?",
+    "meta": {
+      "baslik": "Günde Sadece 50 Kelime Konuşabildiğin Bir Şehirde Doğuyorsun! 🤐 #shorts",
+      "aciklama": "Kelimelerin bittiğinde herkes seninle dalga geçti ama bulduğun fikir bütün şehri değiştirdi! Sen 50 kelimen olsa ilk ne söylerdin? Yoruma yaz!\n\n#tersevren #hikaye #3danimasyon #shorts #keşfet",
+      "etiketler": ["ters evren", "alternatif evren", "3d animasyon", "shorts", "keşfet"]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Herkesin şans puanının kafasının üstünde yazdığı bir sokaktasın",
+    "set": "kafe",
+    "tabelalar": ["ŞANS", "KAFE", "BAHT"],
+    "karakterler": [
+      { "jacket": "#805ad5", "pants": "#1a202c", "hat": "cap", "cap": "#ecc94b" },
+      { "jacket": "#e53e3e", "pants": "#2d3748", "hat": "none" }
+    ],
+    "cekimler": [
+      {
+        "metin": "Herkesin şans puanının kafasının üstünde yazdığı bir şehirde doğuyorsun.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "genis",
+        "aksiyon": "kalabalik",
+        "expr1": "neutral",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": "ŞANS %99",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Doksan dokuz şanslı olanlar en lüks yerlere bedava girerken senin puanın yüzde bir.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "nervous",
+        "expr2": "grin",
+        "prop1": "shrug",
+        "balon": "%1 ŞANS",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Yüzde bir şansla sakın yanıma yaklaşma, uğursuzluk bulaşır!",
         "ses": "char2",
         "isik": "gunduz",
         "kamera": "yakin",
         "aksiyon": "karsilikli",
-        "expr1": "grin",
+        "expr1": "dazed",
         "expr2": "stern",
-        "prop1": "shrug",
-        "balon": null,
+        "prop1": null,
+        "balon": "UZAK DUR!",
         "efekt": "tik",
         "hava": "gergin"
       },
       {
-        "metin": "Merak etme usta, sadece saat kaçta kapattığını kontrol ediyorum.",
+        "metin": "Ama kimsenin bilmediği bir kural var: şans puanı başkasına dokununca yer değiştiriyor.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "kaydir",
+        "aksiyon": "yuru",
+        "expr1": "smile",
+        "expr2": "shock",
+        "prop1": null,
+        "balon": "?!",
+        "efekt": "parilti",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "Sen yanlışlıkla şehrin en kibirli zenginini omuzundan tutuyorsun ve puanlar sıfırlanıyor.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "grin",
+        "expr2": "shock",
+        "prop1": null,
+        "balon": "%99 -> %1",
+        "efekt": "damga",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Bir anda bütün şehir senin peşinden koşmaya başlıyor. Sen olsan kimin şansını alırdın?",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "dazed",
+        "prop1": "dance",
+        "balon": "%99",
+        "efekt": "parilti",
+        "hava": "dolu"
+      }
+    ],
+    "kapakSatir": "~ŞANS PUANIN SADECE %1 / #HERKES SENİNLE DALGA GEÇERSE?",
+    "meta": {
+      "baslik": "Şans Puanının Kafanda Yazdığı Bir Şehirde Doğuyorsun! 🍀 #shorts",
+      "aciklama": "Yüzde 1 şansla doğdun diye herkes seni dışladı ama kimsenin bilmediği gizli kuralı keşfettin! Sen olsan kimin şansını alırdın?\n\n#tersevren #şans #3danimasyon #shorts #keşfet",
+      "etiketler": ["ters evren", "şans puanı", "3d animasyon", "shorts", "keşfet"]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Yalan söyleyince yüzünün kıpkırmızı olduğu bir dünyada yaşıyorsun",
+    "set": "ev",
+    "tabelalar": ["EV", "DOĞRU", "SOKAK"],
+    "karakterler": [
+      { "jacket": "#2c7a7b", "pants": "#1a202c", "hat": "none" },
+      { "jacket": "#c53030", "pants": "#2d3748", "hat": "cap", "cap": "#ecc94b" }
+    ],
+    "cekimler": [
+      {
+        "metin": "Yalan söylediğin an herkesin bunu anladığı bir şehirde yaşıyorsun.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "genis",
+        "aksiyon": "kalabalik",
+        "expr1": "nervous",
+        "expr2": "stern",
+        "prop1": null,
+        "balon": "YALAN!",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Bu yüzden kimse kimseye iltifat edemiyor, herkes yüzüne gerçeği söylüyor.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "kaydir",
+        "aksiyon": "karsilikli",
+        "expr1": "dazed",
+        "expr2": "stern",
+        "prop1": "shrug",
+        "balon": null,
+        "efekt": "hop",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Ama bir sabah garip bir şey oluyor: senin yalanların asla belli olmuyor!",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "yuru",
+        "expr1": "shock",
+        "expr2": "neutral",
+        "prop1": "phone",
+        "balon": "?!",
+        "efekt": "parilti",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "Bu işten milyonlar kazanabilirim, kimse anlamaz!",
         "ses": "char1",
         "isik": "gunbatimi",
         "kamera": "yakin",
         "aksiyon": "karsilikli",
         "expr1": "grin",
-        "expr2": "shock",
-        "prop1": null,
-        "balon": "!",
-        "efekt": "damga",
-        "hava": "sessiz"
-      },
-      {
-        "metin": "Ertesi gün dükkanın önünde dev bir kalabalık toplanıyor.",
-        "ses": "narrator",
-        "isik": "gunduz",
-        "kamera": "kaydir",
-        "aksiyon": "kalabalik",
-        "expr1": "shock",
         "expr2": "awe",
-        "prop1": null,
-        "balon": null,
-        "efekt": "parilti",
-        "hava": "dolu"
-      },
-      {
-        "metin": "Meğer adam karşı sokağa yeni dükkan açmış ve müşteri saatlerini ölçüyormuş.",
-        "ses": "narrator",
-        "isik": "gunduz",
-        "kamera": "yukari",
-        "aksiyon": "kalabalik",
-        "expr1": "grin",
-        "expr2": "dazed",
         "prop1": "dance",
-        "balon": null,
+        "balon": "$$$",
         "efekt": "damga",
         "hava": "parlak"
       },
       {
-        "metin": "Sence bu zekice bir ticaret hamlesi mi, yoksa ayıp mı? Yoruma yaz.",
+        "metin": "Fakat bir sorun var: karşındaki herkes de sana sürekli doğruyu söylüyor.",
         "ses": "narrator",
-        "isik": "gunbatimi",
-        "kamera": "genis",
-        "aksiyon": "karsilikli",
-        "expr1": "smile",
-        "expr2": "dazed",
-        "prop1": "shrug",
-        "balon": "?",
-        "efekt": "hop",
-        "hava": "merak"
-      }
-    ],
-    "kapakSatir": "~HER SABAH AYNI DÜKKANA / #NEDEN GELİYORDU?",
-    "meta": {
-      "baslik": "Her Sabah Aynı Dükkana Gelip Hiçbir Şey Almayan Adamın Sırrı! 😱",
-      "aciklama": "Esnaf önce oyalıyor sandı ama işin aslı bambaşka çıktı. Sence bu zeka mı yoksa ayıp mı? Yoruma yaz!\n\n#ticaret #hikaye #tersköşe #3danimasyon #shorts #keşfet",
-      "etiketler": [
-        "ticaret",
-        "ters köşe",
-        "3d animasyon",
-        "shorts",
-        "keşfet"
-      ]
-    }
-  },
-  {
-    "tip": "short",
-    "dil": "tr",
-    "kullanildi": false,
-    "konu": "Yerde bulduğu cüzdanı sahibine götürünce başına gelen",
-    "set": "ev",
-    "tabelalar": [
-      "EV",
-      "SOKAK",
-      "KAPI"
-    ],
-    "karakterler": [
-      {
-        "jacket": "#38a169",
-        "pants": "#1a202c",
-        "hat": "cap",
-        "cap": "#2b6cb0"
-      },
-      {
-        "jacket": "#805ad5",
-        "pants": "#2d3748",
-        "hat": "none"
-      }
-    ],
-    "cekimler": [
-      {
-        "metin": "Yolda yürürken içinde tomarla para olan bir cüzdan bulsan ne yaparsın?",
-        "ses": "narrator",
-        "isik": "gunduz",
+        "isik": "gece",
         "kamera": "yakin",
-        "aksiyon": "yuru",
-        "expr1": "shock",
-        "expr2": "neutral",
-        "prop1": "phone",
-        "balon": "!",
-        "efekt": "pat",
-        "hava": "merak"
-      },
-      {
-        "metin": "Bu genç hiç düşünmeden cüzdandaki adrese doğru yürüyor.",
-        "ses": "narrator",
-        "isik": "gunduz",
-        "kamera": "kaydir",
-        "aksiyon": "yuru",
-        "expr1": "smile",
-        "expr2": "neutral",
-        "prop1": null,
-        "balon": null,
-        "efekt": "hop",
-        "hava": "neseli"
-      },
-      {
-        "metin": "Kapıyı çalıyor ama içeriden çıkan adam ona şüpheyle bakıyor.",
-        "ses": "narrator",
-        "isik": "gunbatimi",
-        "kamera": "genis",
         "aksiyon": "karsilikli",
         "expr1": "nervous",
         "expr2": "stern",
         "prop1": null,
-        "balon": "?!",
-        "efekt": "zil",
-        "hava": "gergin"
-      },
-      {
-        "metin": "İçinden parasını aldıysan hiç uğraşma, polis çağırırım!",
-        "ses": "char2",
-        "isik": "gunbatimi",
-        "kamera": "yakin",
-        "aksiyon": "karsilikli",
-        "expr1": "shock",
-        "expr2": "stern",
-        "prop1": "shrug",
-        "balon": null,
+        "balon": "!",
         "efekt": "bozul",
         "hava": "gergin"
       },
       {
-        "metin": "Genç sadece gülümseyip cüzdanı uzatıyor ve arkasına bakmadan gidiyor.",
-        "ses": "narrator",
-        "isik": "gunbatimi",
-        "kamera": "kaydir",
-        "aksiyon": "karsilikli",
-        "expr1": "smile",
-        "expr2": "dazed",
-        "prop1": null,
-        "balon": null,
-        "efekt": "parilti",
-        "hava": "sessiz"
-      },
-      {
-        "metin": "Meğer ev sahibi cüzdanın içine gizli bir kamera ve iş teklifi bırakmış.",
+        "metin": "Sen bu gücü iyilik için mi kullanırdın yoksa zengin olmak için mi? Yoruma yaz!",
         "ses": "narrator",
         "isik": "gunduz",
         "kamera": "yukari",
         "aksiyon": "kalabalik",
-        "expr1": "grin",
-        "expr2": "awe",
-        "prop1": "dance",
-        "balon": "!",
-        "efekt": "damga",
-        "hava": "parlak"
-      },
-      {
-        "metin": "Sen olsan o cüzdanı geri verir miydin? Doğrusunu yoruma yaz.",
-        "ses": "narrator",
-        "isik": "gunduz",
-        "kamera": "genis",
-        "aksiyon": "karsilikli",
-        "expr1": "grin",
-        "expr2": "smile",
-        "prop1": null,
+        "expr1": "smile",
+        "expr2": "dazed",
+        "prop1": "shrug",
         "balon": "?",
         "efekt": "hop",
-        "hava": "neseli"
+        "hava": "merak"
       }
     ],
-    "kapakSatir": "~YERDE CÜZDAN BULDU / #SONUNDA ŞOK OLDU",
+    "kapakSatir": "~YALAN SÖYLEYİNCE BELLİ OLUYOR / #AMA SENDE ÇALIŞMIYOR",
     "meta": {
-      "baslik": "Yerde Bulduğu Cüzdanı Geri Götürdü, Kapıda Şok Oldu! 🤯",
-      "aciklama": "İyilik yapayım derken suçlandı ama sonu hayatını değiştirdi. Sen olsan ne yapardın? Yoruma yaz!\n\n#iyilik #hikaye #sosyaldeney #3danimasyon #shorts #keşfet",
-      "etiketler": [
-        "sosyal deney",
-        "hikaye",
-        "3d animasyon",
-        "shorts",
-        "keşfet"
-      ]
+      "baslik": "Kimsenin Yalan Söyleyemediği Bir Şehirde Doğuyorsun! 🤯 #shorts",
+      "aciklama": "Bütün şehir sadece gerçekleri konuşuyor ama tek bir kişide bu kural çalışmıyor! Sen bu gücü ne için kullanırdın?\n\n#tersevren #psikoloji #3danimasyon #shorts #keşfet",
+      "etiketler": ["ters evren", "yalan", "3d animasyon", "shorts", "keşfet"]
     }
   },
   {
     "tip": "short",
     "dil": "tr",
     "kullanildi": false,
-    "konu": "Kafede tek başına oturan milyarderin garsona bıraktığı not",
-    "set": "kafe",
-    "tabelalar": [
-      "KAFE",
-      "KAHVE",
-      "TATLI"
-    ],
+    "konu": "Gülümseyenlerin her şeyi bedava aldığı bir sokakta yaşıyorsun",
+    "set": "dukkan",
+    "tabelalar": ["BÜFE", "TATLI", "KAHVE"],
     "karakterler": [
-      {
-        "jacket": "#2d3748",
-        "pants": "#1a202c",
-        "hat": "none"
-      },
-      {
-        "jacket": "#dd6b20",
-        "pants": "#2d3748",
-        "hat": "cap",
-        "cap": "#38a169"
-      }
+      { "jacket": "#2b6cb0", "pants": "#1a202c", "hat": "cap", "cap": "#ed8936" },
+      { "jacket": "#dd6b20", "pants": "#2d3748", "hat": "none" }
     ],
     "cekimler": [
       {
-        "metin": "Kafenin önünde eski kıyafetli yaşlı bir adam kimseyle konuşmadan bekliyor.",
+        "metin": "Ne kadar çok gülümsersen o kadar zengin olduğun bir şehirde yaşıyorsun.",
         "ses": "narrator",
         "isik": "gunduz",
         "kamera": "genis",
-        "aksiyon": "yuru",
-        "expr1": "neutral",
-        "expr2": "smile",
-        "prop1": null,
-        "balon": null,
-        "efekt": "pat",
-        "hava": "merak"
-      },
-      {
-        "metin": "Diğer müşteriler ona yer vermiyor ama genç garson hemen bir sandalye çıkarıyor.",
-        "ses": "narrator",
-        "isik": "gunduz",
-        "kamera": "kaydir",
-        "aksiyon": "karsilikli",
-        "expr1": "smile",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
         "expr2": "grin",
-        "prop1": null,
-        "balon": null,
-        "efekt": "hop",
+        "prop1": "dance",
+        "balon": "+100 TL",
+        "efekt": "pat",
         "hava": "neseli"
       },
       {
-        "metin": "Paran yoksa sorun değil amca, kahven benden olsun.",
-        "ses": "char2",
-        "isik": "gunbatimi",
-        "kamera": "yakin",
-        "aksiyon": "karsilikli",
-        "expr1": "awe",
-        "expr2": "grin",
-        "prop1": null,
-        "balon": "☕",
-        "efekt": "parilti",
+        "metin": "Sokaktaki herkes sahte gülüşlerle dolaşıp bedava alışveriş yapıyor.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "kaydir",
+        "aksiyon": "yuru",
+        "expr1": "grin",
+        "expr2": "smile",
+        "prop1": "phone",
+        "balon": null,
+        "efekt": "hop",
         "hava": "parlak"
       },
       {
-        "metin": "Adam kahvesini içip masaya sadece katlanmış bir peçete bırakıyor.",
+        "metin": "Ama sen hayatında hiç gülümseyemiyorsun ve beş parasız kalıyorsun.",
         "ses": "narrator",
         "isik": "gunbatimi",
         "kamera": "yakin",
         "aksiyon": "karsilikli",
-        "expr1": "smile",
-        "expr2": "nervous",
+        "expr1": "stern",
+        "expr2": "grin",
         "prop1": "shrug",
-        "balon": null,
-        "efekt": "tik",
-        "hava": "sessiz"
-      },
-      {
-        "metin": "Garson peçeteyi açınca kalbi duracak gibi oluyor.",
-        "ses": "narrator",
-        "isik": "gunbatimi",
-        "kamera": "yakin",
-        "aksiyon": "karsilikli",
-        "expr1": "shock",
-        "expr2": "shock",
-        "prop1": "phone",
-        "balon": "!!",
-        "efekt": "damga",
+        "balon": "0 TL",
+        "efekt": "bozul",
         "hava": "gergin"
       },
       {
-        "metin": "Meğer o adam bütün sokağın sahibiymiş ve gencin kirasını ömür boyu sıfırlamış.",
+        "metin": "Bir gün şehrin en zengin adamı sokakta ağlayarak yanına geliyor.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "kaydir",
+        "aksiyon": "yuru",
+        "expr1": "neutral",
+        "expr2": "nervous",
+        "prop1": null,
+        "balon": "?!",
+        "efekt": "zil",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "Herkes sahte gülüyor, ilk kez gerçek bir yüz görüyorum, dükkanım senin olsun!",
+        "ses": "char2",
+        "isik": "gece",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "shock",
+        "expr2": "awe",
+        "prop1": null,
+        "balon": "!",
+        "efekt": "damga",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Sahte kalabalık içinde gerçek kalmak her zaman kazandırır. Sence de öyle mi?",
         "ses": "narrator",
         "isik": "gunduz",
         "kamera": "yukari",
         "aksiyon": "kalabalik",
-        "expr1": "grin",
-        "expr2": "awe",
-        "prop1": "dance",
-        "balon": null,
+        "expr1": "smile",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": "?",
         "efekt": "parilti",
         "hava": "dolu"
       }
     ],
-    "kapakSatir": "~ESKİ KIYAFETLİ MÜŞTERİ / #PEÇETEYE NE YAZDI?",
+    "kapakSatir": "~GÜLÜMSEYENE HER ŞEY BEDAVA / #AMA SEN GÜLEMİYORSUN",
     "meta": {
-      "baslik": "Ücretsiz Kahve Verdiği Yaşlı Adam Masaya Öyle Bir Not Bıraktı Ki! 😭",
-      "aciklama": "İnsanları dış görünüşüne göre yargılamamak gerek. Sence böyle insanlar hâlâ var mı? Yoruma yaz!\n\n#ibretlik #hikaye #3danimasyon #shorts #keşfet",
-      "etiketler": [
-        "ibretlik hikaye",
-        "3d animasyon",
-        "shorts",
-        "keşfet",
-        "insanlık"
-      ]
+      "baslik": "Gülümsedikçe Zengin Olduğun Bir Şehirde Doğuyorsun! 😄 #shorts",
+      "aciklama": "Herkes sahte gülüşlerle zengin olurken gülemeyen tek kişi şehrin en değerlisi çıktı! Sen olsan ne yapardın?\n\n#tersevren #hikaye #3danimasyon #shorts #keşfet",
+      "etiketler": ["ters evren", "sahte gülüş", "3d animasyon", "shorts", "keşfet"]
     }
   },
   {
@@ -382,531 +410,109 @@
     "kullanildi": true,
     "konu": "Tek bir bedava kahveyle dev rakibini batıran küçük dükkan",
     "set": "dukkan",
-    "tabelalar": [
-      "BÜFE",
-      "KAHVECİ",
-      "FIRIN"
-    ],
+    "tabelalar": ["SEÇİM", "GÜÇLER", "PAZAR"],
     "karakterler": [
-      {
-        "jacket": "#2b6cb0",
-        "pants": "#1a202c",
-        "hat": "cap",
-        "cap": "#ed8936"
-      },
-      {
-        "jacket": "#dd6b20",
-        "pants": "#2d3748",
-        "hat": "none"
-      }
+      { "jacket": "#2b6cb0", "pants": "#1a202c", "hat": "cap", "cap": "#e53e3e" },
+      { "jacket": "#dd6b20", "pants": "#2d3748", "hat": "none" }
     ],
     "cekimler": [
       {
-        "metin": "Aynı sokakta iki rakip dükkan yan yana açıldı ve ikisinin de önü bomboştu.",
+        "metin": "On sekiz yaşına giren herkesin tek bir süper özellik seçtiği bir şehirde doğuyorsun.",
         "ses": "narrator",
         "isik": "gunduz",
         "kamera": "genis",
+        "aksiyon": "kalabalik",
+        "expr1": "awe",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": "18 YAŞ",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Arkadaşların uçma, görünmezlik ve sınırsız para seçerken senin önünde tek bir buton kalıyor.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "kaydir",
         "aksiyon": "karsilikli",
         "expr1": "nervous",
-        "expr2": "stern",
+        "expr2": "grin",
         "prop1": "shrug",
-        "balon": null,
-        "efekt": "pat",
-        "hava": "merak"
-      },
-      {
-        "metin": "Büyük dükkanın sahibi hemen dev bir indirim tabelası astı.",
-        "ses": "narrator",
-        "isik": "gunduz",
-        "kamera": "kaydir",
-        "aksiyon": "karsilikli",
-        "expr1": "grin",
-        "expr2": "nervous",
-        "prop1": null,
-        "balon": "%50",
-        "efekt": "damga",
-        "hava": "gergin"
-      },
-      {
-        "metin": "Fiyatı yarıya düşürürsem bütün müşteri bana koşar!",
-        "ses": "char1",
-        "isik": "gunduz",
-        "kamera": "yakin",
-        "aksiyon": "karsilikli",
-        "expr1": "grin",
-        "expr2": "nervous",
-        "prop1": "hip",
-        "balon": null,
-        "efekt": "hop",
-        "hava": "dolu"
-      },
-      {
-        "metin": "Ama küçük dükkanın sahibi hiç indirim yapmadı, sadece sabahları sokağa yürüyüşe çıktı.",
-        "ses": "narrator",
-        "isik": "gunduz",
-        "kamera": "yakin",
-        "aksiyon": "yuru",
-        "expr1": "smile",
-        "expr2": "neutral",
-        "prop1": null,
-        "balon": null,
-        "efekt": "tik",
-        "hava": "parlak"
-      },
-      {
-        "metin": "Yoldan geçen herkese tek tek selam verip küçük bir ikram dağıttı.",
-        "ses": "narrator",
-        "isik": "gunbatimi",
-        "kamera": "kaydir",
-        "aksiyon": "kalabalik",
-        "expr1": "grin",
-        "expr2": "awe",
-        "prop1": null,
-        "balon": null,
-        "efekt": "parilti",
-        "hava": "neseli"
-      },
-      {
-        "metin": "İnsanlar ucuz olanı değil, kendilerini değerli hissettikleri yeri seçti.",
-        "ses": "narrator",
-        "isik": "gunbatimi",
-        "kamera": "genis",
-        "aksiyon": "kalabalik",
-        "expr1": "smile",
-        "expr2": "dazed",
-        "prop1": "phone",
-        "balon": null,
-        "efekt": "hop",
-        "hava": "parlak"
-      },
-      {
-        "metin": "Bir ay sonra büyük dükkan kepenk indirdi, küçük dükkanın önü ise hiç boş kalmadı.",
-        "ses": "narrator",
-        "isik": "gunduz",
-        "kamera": "yukari",
-        "aksiyon": "kalabalik",
-        "expr1": "grin",
-        "expr2": "dazed",
-        "prop1": "dance",
-        "balon": "!",
-        "efekt": "damga",
-        "hava": "dolu"
-      }
-    ],
-    "kapakSatir": "~FİYAT KIRMADAN / #RAKİBİNİ NASIL YENDİ?",
-    "meta": {
-      "baslik": "Fiyat Kırmadan Dev Rakibini Yenen Küçük Esnafın Sırrı! ☕",
-      "aciklama": "Ticarette herkes fiyat düşürerek kazanacağını sanır ama asıl kazanan müşteriye değer verendir. Sence hangisi haklı? Yoruma yaz!\n\n#ticaret #başarıhikayesi #psikoloji #3danimasyon",
-      "etiketler": [
-        "ticaret",
-        "başarı hikayesi",
-        "pazarlama",
-        "3d animasyon",
-        "hikaye"
-      ]
-    }
-  },
-  {
-    "tip": "short",
-    "dil": "tr",
-    "kullanildi": false,
-    "konu": "DİZİ BÖLÜM 1: Dükkanın altında bulunan kilitli zarf",
-    "set": "dukkan",
-    "tabelalar": [
-      "BÜFE",
-      "EMANET",
-      "SAATÇİ"
-    ],
-    "karakterler": [
-      {
-        "jacket": "#2b6cb0",
-        "pants": "#1a202c",
-        "hat": "cap",
-        "cap": "#e53e3e"
-      },
-      {
-        "jacket": "#4a5568",
-        "pants": "#1a202c",
-        "hat": "none"
-      }
-    ],
-    "cekimler": [
-      {
-        "metin": "Bölüm bir: Eski dükkanın tezgahını söken genç, altında kırmızı bir zarf buldu.",
-        "ses": "narrator",
-        "isik": "gece",
-        "kamera": "genis",
-        "aksiyon": "yuru",
-        "expr1": "shock",
-        "expr2": "neutral",
-        "prop1": null,
-        "balon": "!",
-        "efekt": "pat",
-        "hava": "merak"
-      },
-      {
-        "metin": "Zarfın üstünde sadece kendi adı ve bugünün tarihi yazıyordu.",
-        "ses": "narrator",
-        "isik": "gece",
-        "kamera": "yakin",
-        "aksiyon": "karsilikli",
-        "expr1": "nervous",
-        "expr2": "stern",
-        "prop1": "phone",
         "balon": "?!",
-        "efekt": "tik",
+        "efekt": "hop",
         "hava": "gergin"
       },
       {
-        "metin": "Bunu sakın açma, hemen bana ver!",
-        "ses": "char2",
-        "isik": "gece",
-        "kamera": "yakin",
-        "aksiyon": "karsilikli",
-        "expr1": "shock",
-        "expr2": "stern",
-        "prop1": "shrug",
-        "balon": null,
-        "efekt": "bozul",
-        "hava": "gergin"
-      },
-      {
-        "metin": "Genç zarfı yırttığı an dükkanın bütün ışıkları söndü ve sokak kapısı kilitlendi.",
+        "metin": "Butonun üstünde sadece şu yazıyor: insanların unuttuğu şeyleri bulma.",
         "ses": "narrator",
-        "isik": "gece_gec",
-        "kamera": "kaydir",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
         "aksiyon": "karsilikli",
         "expr1": "dazed",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": "ÇÖP GÜÇ!",
+        "efekt": "bozul",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "Bununla anca kayıp çorap bulursun, yazık oldu sana!",
+        "ses": "char2",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "kalabalik",
+        "expr1": "nervous",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": "HA HA!",
+        "efekt": "tik",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Ama sen sokağa çıktığın ilk gün duvarın dibinde parlayan bir şey görüyorsun.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "kaydir",
+        "aksiyon": "yuru",
+        "expr1": "shock",
+        "expr2": "neutral",
+        "prop1": null,
+        "balon": "!",
+        "efekt": "parilti",
+        "hava": "merak"
+      },
+      {
+        "metin": "Meğer şehirdeki zenginlerin unuttuğu şifreler, altınlar ve gizli kasalar sana görünüyormuş.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "grin",
         "expr2": "shock",
-        "prop1": null,
-        "balon": "!!",
+        "prop1": "phone",
+        "balon": "$$$",
         "efekt": "damga",
-        "hava": "sessiz"
-      },
-      {
-        "metin": "İçinden çıkan tek şey eski bir ev anahtarıydı. Bölüm iki için takip et!",
-        "ses": "narrator",
-        "isik": "gece_gec",
-        "kamera": "yukari",
-        "aksiyon": "karsilikli",
-        "expr1": "shock",
-        "expr2": "dazed",
-        "prop1": null,
-        "balon": "BÖLÜM 2",
-        "efekt": "parilti",
-        "hava": "merak"
-      }
-    ],
-    "kapakSatir": "~DİZİ BÖLÜM 1 / #ZARFIN İÇİNDE NE VARDI?",
-    "meta": {
-      "baslik": "Tezgahın Altından Çıkan Kırmızı Zarf! 😱 (Bölüm 1)",
-      "aciklama": "Dizi Başlıyor! Genç zarfı açtığı an kapılar kilitlendi. Sence içindeki anahtar nereyi açıyor? Bölüm 2 için takip etmeyi unutma!\n\n#dizi #gizem #3danimasyon #shorts #reels #keşfet",
-      "etiketler": [
-        "gizem dizisi",
-        "3d animasyon",
-        "bölüm 1",
-        "shorts",
-        "reels"
-      ]
-    }
-  },
-  {
-    "tip": "short",
-    "dil": "tr",
-    "kullanildi": false,
-    "konu": "DİZİ BÖLÜM 2: Kırmızı zarftan çıkan anahtarın açtığı kapı",
-    "set": "ev",
-    "tabelalar": [
-      "EV",
-      "APARTMAN",
-      "SOKAK"
-    ],
-    "karakterler": [
-      {
-        "jacket": "#2b6cb0",
-        "pants": "#1a202c",
-        "hat": "cap",
-        "cap": "#e53e3e"
-      },
-      {
-        "jacket": "#805ad5",
-        "pants": "#2d3748",
-        "hat": "none"
-      }
-    ],
-    "cekimler": [
-      {
-        "metin": "Bölüm iki: Genç, kırmızı zarftan çıkan anahtarla sokağın sonundaki eve yürüdü.",
-        "ses": "narrator",
-        "isik": "gece",
-        "kamera": "kaydir",
-        "aksiyon": "yuru",
-        "expr1": "nervous",
-        "expr2": "neutral",
-        "prop1": null,
-        "balon": null,
-        "efekt": "pat",
-        "hava": "merak"
-      },
-      {
-        "metin": "Kapının kilidini denedi ve anahtar ilk çevirmede tık diye açıldı.",
-        "ses": "narrator",
-        "isik": "gece",
-        "kamera": "yakin",
-        "aksiyon": "karsilikli",
-        "expr1": "shock",
-        "expr2": "neutral",
-        "prop1": null,
-        "balon": "!",
-        "efekt": "zil",
-        "hava": "sessiz"
-      },
-      {
-        "metin": "İçeride kimse yok sanıyordu ama masanın başında biri onu bekliyordu.",
-        "ses": "narrator",
-        "isik": "ic_sicak",
-        "kamera": "genis",
-        "aksiyon": "karsilikli",
-        "expr1": "shock",
-        "expr2": "grin",
-        "prop1": null,
-        "balon": "?!",
-        "efekt": "damga",
-        "hava": "gergin"
-      },
-      {
-        "metin": "Sonunda geldin, üç yıldır bu anahtarı getirmeni bekliyordum.",
-        "ses": "char2",
-        "isik": "ic_sicak",
-        "kamera": "yakin",
-        "aksiyon": "karsilikli",
-        "expr1": "dazed",
-        "expr2": "grin",
-        "prop1": "shrug",
-        "balon": null,
-        "efekt": "hop",
-        "hava": "gergin"
-      },
-      {
-        "metin": "Genç yüzüne bakınca donup kaldı, çünkü karşısındaki kişi öz abisiydi. Bölüm üç geliyor!",
-        "ses": "narrator",
-        "isik": "ic_sicak",
-        "kamera": "yukari",
-        "aksiyon": "karsilikli",
-        "expr1": "shock",
-        "expr2": "smile",
-        "prop1": null,
-        "balon": "BÖLÜM 3",
-        "efekt": "parilti",
-        "hava": "merak"
-      }
-    ],
-    "kapakSatir": "~DİZİ BÖLÜM 2 / #KAPIYI KİM AÇTI?",
-    "meta": {
-      "baslik": "Anahtarı Çevirdi, İçerideki Kişiyi Görünce Donup Kaldı! 🤯 (Bölüm 2)",
-      "aciklama": "Üç yıldır kayıp olan isim kapının arkasından çıktı! Bölüm 3te büyük sır ortaya çıkıyor, takip etmeyi unutma!\n\n#dizi #tersköşe #3danimasyon #shorts #reels",
-      "etiketler": [
-        "gizem dizisi",
-        "bölüm 2",
-        "ters köşe",
-        "3d animasyon",
-        "reels"
-      ]
-    }
-  },
-  {
-    "tip": "short",
-    "dil": "tr",
-    "kullanildi": false,
-    "konu": "DİZİ BÖLÜM 3: Abisinin sakladığı büyük borç ve mahalle sırrı",
-    "set": "kafe",
-    "tabelalar": [
-      "KAFE",
-      "KAHVE",
-      "TATLI"
-    ],
-    "karakterler": [
-      {
-        "jacket": "#2b6cb0",
-        "pants": "#1a202c",
-        "hat": "cap",
-        "cap": "#e53e3e"
-      },
-      {
-        "jacket": "#805ad5",
-        "pants": "#2d3748",
-        "hat": "none"
-      }
-    ],
-    "cekimler": [
-      {
-        "metin": "Bölüm üç: Kayıp abisi, üç yıl önce mahalleyi neden terk ettiğini ilk kez anlattı.",
-        "ses": "narrator",
-        "isik": "gunbatimi",
-        "kamera": "genis",
-        "aksiyon": "karsilikli",
-        "expr1": "nervous",
-        "expr2": "stern",
-        "prop1": null,
-        "balon": null,
-        "efekt": "pat",
-        "hava": "merak"
-      },
-      {
-        "metin": "Bütün sokağı satın almak isteyen adama karşı tek başıma direnemedim.",
-        "ses": "char2",
-        "isik": "gunbatimi",
-        "kamera": "yakin",
-        "aksiyon": "karsilikli",
-        "expr1": "dazed",
-        "expr2": "nervous",
-        "prop1": "shrug",
-        "balon": null,
-        "efekt": "tik",
-        "hava": "gergin"
-      },
-      {
-        "metin": "Ama o dükkanın tapusunu hâlâ tezgahın altında saklıyordum.",
-        "ses": "char2",
-        "isik": "gunbatimi",
-        "kamera": "yakin",
-        "aksiyon": "karsilikli",
-        "expr1": "shock",
-        "expr2": "grin",
-        "prop1": null,
-        "balon": "!",
-        "efekt": "parilti",
         "hava": "parlak"
       },
       {
-        "metin": "Tam o sırada dışarıda siyah bir kalabalık toplanmaya başladı.",
+        "metin": "Bir hafta içinde bütün şehir senden yardım istemeye geliyor. Sen hangi gücü seçerdin?",
         "ses": "narrator",
-        "isik": "gece",
-        "kamera": "kaydir",
-        "aksiyon": "kalabalik",
-        "expr1": "shock",
-        "expr2": "stern",
-        "prop1": "phone",
-        "balon": "?!",
-        "efekt": "damga",
-        "hava": "gergin"
-      },
-      {
-        "metin": "Meğer karşı dükkanın sahibi onların yerini öğrenmişti. Final bölümü için takip et!",
-        "ses": "narrator",
-        "isik": "gece",
+        "isik": "gunduz",
         "kamera": "yukari",
-        "aksiyon": "kalabalik",
-        "expr1": "nervous",
-        "expr2": "stern",
-        "prop1": null,
-        "balon": "FİNAL!",
-        "efekt": "bozul",
-        "hava": "dolu"
-      }
-    ],
-    "kapakSatir": "~DİZİ BÖLÜM 3 / #TAPU ORTAYA ÇIKTI",
-    "meta": {
-      "baslik": "3 Yıllık Sır Çözüldü Ama Dışarıda Kalabalık Toplandı! 😱 (Bölüm 3)",
-      "aciklama": "Abisinin sakladığı tapu her şeyi değiştirdi. Büyük finalde sokağı kurtarabilecekler mi? Takipte kal!\n\n#dizi #finalyakın #3danimasyon #shorts #reels",
-      "etiketler": [
-        "gizem dizisi",
-        "bölüm 3",
-        "3d animasyon",
-        "shorts",
-        "reels"
-      ]
-    }
-  },
-  {
-    "tip": "short",
-    "dil": "tr",
-    "kullanildi": false,
-    "konu": "DİZİ FİNAL (BÖLÜM 4): Bütün mahallenin sokağı kurtardığı an",
-    "set": "dukkan",
-    "tabelalar": [
-      "BÜFE",
-      "EMANET",
-      "KAFE"
-    ],
-    "karakterler": [
-      {
-        "jacket": "#2b6cb0",
-        "pants": "#1a202c",
-        "hat": "cap",
-        "cap": "#e53e3e"
-      },
-      {
-        "jacket": "#805ad5",
-        "pants": "#2d3748",
-        "hat": "none"
-      }
-    ],
-    "cekimler": [
-      {
-        "metin": "Final bölümü: İki kardeş tapuyu alıp dükkanın önüne çıktığında bütün sokak oradaydı.",
-        "ses": "narrator",
-        "isik": "gunduz",
-        "kamera": "genis",
-        "aksiyon": "kalabalik",
-        "expr1": "nervous",
-        "expr2": "stern",
-        "prop1": null,
-        "balon": null,
-        "efekt": "pat",
-        "hava": "dolu"
-      },
-      {
-        "metin": "Bu sokak satılık değil, tapu elimizde!",
-        "ses": "char1",
-        "isik": "gunduz",
-        "kamera": "yakin",
         "aksiyon": "kalabalik",
         "expr1": "grin",
         "expr2": "awe",
         "prop1": "dance",
-        "balon": "!",
-        "efekt": "damga",
-        "hava": "parlak"
-      },
-      {
-        "metin": "Herkes tapuyu görünce alkışlamaya başladı ve karşı dükkanın sahibi sessizce çekip gitti.",
-        "ses": "narrator",
-        "isik": "gunduz",
-        "kamera": "kaydir",
-        "aksiyon": "kalabalik",
-        "expr1": "grin",
-        "expr2": "smile",
-        "prop1": "dance",
-        "balon": null,
+        "balon": "KRAL!",
         "efekt": "parilti",
-        "hava": "neseli"
-      },
-      {
-        "metin": "İki kardeş yıllar sonra aynı tezgahın başında yeniden buluştu. Yeni sezon gelsin mi? Yoruma yaz!",
-        "ses": "narrator",
-        "isik": "gunbatimi",
-        "kamera": "yukari",
-        "aksiyon": "karsilikli",
-        "expr1": "grin",
-        "expr2": "grin",
-        "prop1": null,
-        "balon": "2. SEZON?",
-        "efekt": "hop",
-        "hava": "neseli"
+        "hava": "dolu"
       }
     ],
-    "kapakSatir": "~DİZİ FİNALİ / #SOKAĞI KURTARDILAR MI?",
+    "kapakSatir": "~EN İŞE YARAMAZ GÜCÜ SEÇTİN / #SONRA HER ŞEY DEĞİŞTİ",
     "meta": {
-      "baslik": "Bütün Mahalle Toplandı! Büyük Finalde Neler Oldu? 😭 (Bölüm 4)",
-      "aciklama": "4 bölümlük 3D mini dizimizin finali! 2. sezon gelsin mi, yoksa yeni bir gizem mi başlatalım? Yoruma yaz!\n\n#dizifinal #3danimasyon #shorts #reels #keşfet",
-      "etiketler": [
-        "dizi finali",
-        "3d animasyon",
-        "shorts",
-        "reels",
-        "keşfet"
-      ]
+      "baslik": "Herkesin Özellik Seçtiği Şehirde En Kötü Gücü Seçersen Ne Olur? 🤯",
+      "aciklama": "Bütün arkadaşların uçma ve para seçerken sana en işe yaramaz görünen güç kaldı ama sırrını çözünce şehrin en güçlüsü oldun! Sen olsan hangi gücü seçerdin?\n\n#tersevren #alternatifevren #3danimasyon #hikaye",
+      "etiketler": ["ters evren", "süper güç", "alternatif evren", "3d animasyon", "hikaye"]
     }
   }
 ]
