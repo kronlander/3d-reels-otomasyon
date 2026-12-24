@@ -110,20 +110,28 @@ async function webhookGonder() {
     console.log("[Webhook] UPLOAD_WEBHOOK_URL tanımlı değil (Instagram/TikTok köprüsü), atlanıyor.");
     return;
   }
-  // Make.com webhook 5 MB limiti aşılırsa ffmpeg ile hafif kopya oluştur
+  // Make.com webhook 5 MB limiti aşılırsa süreye göre bitrate hesaplayıp <3.8 MB sıkıştır
   let gonderilecekYol = videoYol;
   let geciciKopya = null;
-  if (fs.statSync(videoYol).size > 4_400_000) {
+  if (fs.statSync(videoYol).size > 4_200_000) {
     geciciKopya = path.join(os.tmpdir(), `${ad}_webhook.mp4`);
-    console.log(`[Webhook] Video >4.4MB, Make.com için sıkıştırılıyor...`);
+    const probe = spawnSync("ffprobe", [
+      "-v", "error", "-show_entries", "format=duration",
+      "-of", "default=noprint_wrappers=1:nokey=1", videoYol,
+    ], { encoding: "utf8" });
+    const sure = Math.max(10, parseFloat(probe.stdout?.trim() || "35") || 35);
+    // Hedef: video + ses + kapak toplam ~3.8 MB (Make.com 5 MB sınırının güvenli altında)
+    const hedefKbps = Math.max(180, Math.min(900, Math.floor((3.5 * 8192) / sure) - 64));
+    const scale = sure > 45 ? "scale=540:-2" : "scale=720:-2";
+    console.log(`[Webhook] Video >4.2MB (${sure.toFixed(1)}s), ${hedefKbps}k bitrate ile sıkıştırılıyor...`);
     const r = spawnSync("ffmpeg", [
       "-y", "-i", videoYol,
-      "-vf", "scale=720:-2",
-      "-c:v", "libx264", "-preset", "veryfast", "-crf", "28",
-      "-c:a", "aac", "-b:a", "96k",
+      "-vf", scale,
+      "-c:v", "libx264", "-preset", "veryfast", "-b:v", `${hedefKbps}k`, "-maxrate", `${Math.round(hedefKbps * 1.25)}k`, "-bufsize", `${hedefKbps * 2}k`,
+      "-c:a", "aac", "-b:a", "64k",
       geciciKopya,
     ], { stdio: "pipe" });
-    if (r.status === 0 && fs.existsSync(geciciKopya) && fs.statSync(geciciKopya).size <= 4_800_000) {
+    if (r.status === 0 && fs.existsSync(geciciKopya)) {
       gonderilecekYol = geciciKopya;
       console.log(`[Webhook] Sıkıştırılmış boyut: ${(fs.statSync(gonderilecekYol).size / 1e6).toFixed(2)} MB`);
     }
