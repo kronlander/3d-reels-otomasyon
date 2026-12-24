@@ -4,7 +4,7 @@ import fs from "node:fs";
 import { KOK, videoAdi, hazirla, ac } from "./ortak.mjs";
 
 const ad = videoAdi(process.argv[2]); hazirla();
-const fastProps = process.env.FAST_CLOUD === "1" ? { post: { ao: false, lens: false, bloom: false } } : {};
+const fastProps = process.env.FAST_CLOUD === "1" ? { post: { ao: false, lens: false } } : {};
 const { renderMedia } = await import("@remotion/renderer"), o = await ac(ad, fastProps), bas = Date.now(), son = path.join(KOK, "cikti", `${ad}.mp4`), yarim = path.join(KOK, "cikti", `${ad}.yarim.mp4`);
 fs.mkdirSync(path.dirname(son), { recursive: true }); let onceki = -1;
 // concurrency 1 şart: paralel sekmeler ekran kartında çakışıp karelerde titreme yapar

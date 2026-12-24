@@ -2,14 +2,14 @@ name: Günlük 3D Video & Shorts Otomasyonu
 
 on:
   schedule:
-    # Sabah 09:00 TR (Short 1)
-    - cron: "0 6 * * *"
-    # Öğlen 13:00 TR (Short 2)
-    - cron: "0 10 * * *"
-    # Akşam 19:00 TR (Short 3)
+    # 07:00 TR başlar -> ~09:00 TR Sabah Short yayında
+    - cron: "0 4 * * *"
+    # 11:00 TR başlar -> ~13:00 TR Öğlen Short yayında
+    - cron: "0 8 * * *"
+    # 17:00 TR başlar -> ~19:00 TR Akşam Short yayında
+    - cron: "0 14 * * *"
+    # 19:00 TR başlar -> ~21:00 TR Prime Uzun Video yayında
     - cron: "0 16 * * *"
-    # Akşam Prime 21:00 TR (Uzun Video)
-    - cron: "0 18 * * *"
   workflow_dispatch:
     inputs:
       mod:
@@ -61,7 +61,7 @@ jobs:
         env:
           GL: swangle
           FAST_CLOUD: "1"
-          URETIM_MODU: ${{ inputs.mod || (github.event.schedule == '0 18 * * *' && 'tek-video' || 'tek-short') }}
+          URETIM_MODU: ${{ inputs.mod || (github.event.schedule == '0 16 * * *' && 'tek-video' || 'tek-short') }}
           URETIM_DILLERI: ${{ inputs.diller || 'tr' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}

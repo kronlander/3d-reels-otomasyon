@@ -5,10 +5,23 @@
     "kullanildi": false,
     "konu": "Her gün aynı mağazaya girip sadece fiyat sorup çıkan adam",
     "set": "dukkan",
-    "tabelalar": ["BÜFE", "SAATÇİ", "TELEFON"],
+    "tabelalar": [
+      "BÜFE",
+      "SAATÇİ",
+      "TELEFON"
+    ],
     "karakterler": [
-      { "jacket": "#2b6cb0", "pants": "#1a202c", "hat": "cap", "cap": "#e53e3e" },
-      { "jacket": "#d69e2e", "pants": "#2d3748", "hat": "none" }
+      {
+        "jacket": "#2b6cb0",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#e53e3e"
+      },
+      {
+        "jacket": "#d69e2e",
+        "pants": "#2d3748",
+        "hat": "none"
+      }
     ],
     "cekimler": [
       {
@@ -107,7 +120,13 @@
     "meta": {
       "baslik": "Her Sabah Aynı Dükkana Gelip Hiçbir Şey Almayan Adamın Sırrı! 😱",
       "aciklama": "Esnaf önce oyalıyor sandı ama işin aslı bambaşka çıktı. Sence bu zeka mı yoksa ayıp mı? Yoruma yaz!\n\n#ticaret #hikaye #tersköşe #3danimasyon #shorts #keşfet",
-      "etiketler": ["ticaret", "ters köşe", "3d animasyon", "shorts", "keşfet"]
+      "etiketler": [
+        "ticaret",
+        "ters köşe",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
     }
   },
   {
@@ -116,10 +135,23 @@
     "kullanildi": false,
     "konu": "Yerde bulduğu cüzdanı sahibine götürünce başına gelen",
     "set": "ev",
-    "tabelalar": ["EV", "SOKAK", "KAPI"],
+    "tabelalar": [
+      "EV",
+      "SOKAK",
+      "KAPI"
+    ],
     "karakterler": [
-      { "jacket": "#38a169", "pants": "#1a202c", "hat": "cap", "cap": "#2b6cb0" },
-      { "jacket": "#805ad5", "pants": "#2d3748", "hat": "none" }
+      {
+        "jacket": "#38a169",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#2b6cb0"
+      },
+      {
+        "jacket": "#805ad5",
+        "pants": "#2d3748",
+        "hat": "none"
+      }
     ],
     "cekimler": [
       {
@@ -218,7 +250,13 @@
     "meta": {
       "baslik": "Yerde Bulduğu Cüzdanı Geri Götürdü, Kapıda Şok Oldu! 🤯",
       "aciklama": "İyilik yapayım derken suçlandı ama sonu hayatını değiştirdi. Sen olsan ne yapardın? Yoruma yaz!\n\n#iyilik #hikaye #sosyaldeney #3danimasyon #shorts #keşfet",
-      "etiketler": ["sosyal deney", "hikaye", "3d animasyon", "shorts", "keşfet"]
+      "etiketler": [
+        "sosyal deney",
+        "hikaye",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
     }
   },
   {
@@ -227,10 +265,23 @@
     "kullanildi": false,
     "konu": "Kafede tek başına oturan milyarderin garsona bıraktığı not",
     "set": "kafe",
-    "tabelalar": ["KAFE", "KAHVE", "TATLI"],
+    "tabelalar": [
+      "KAFE",
+      "KAHVE",
+      "TATLI"
+    ],
     "karakterler": [
-      { "jacket": "#2d3748", "pants": "#1a202c", "hat": "none" },
-      { "jacket": "#dd6b20", "pants": "#2d3748", "hat": "cap", "cap": "#38a169" }
+      {
+        "jacket": "#2d3748",
+        "pants": "#1a202c",
+        "hat": "none"
+      },
+      {
+        "jacket": "#dd6b20",
+        "pants": "#2d3748",
+        "hat": "cap",
+        "cap": "#38a169"
+      }
     ],
     "cekimler": [
       {
@@ -316,7 +367,13 @@
     "meta": {
       "baslik": "Ücretsiz Kahve Verdiği Yaşlı Adam Masaya Öyle Bir Not Bıraktı Ki! 😭",
       "aciklama": "İnsanları dış görünüşüne göre yargılamamak gerek. Sence böyle insanlar hâlâ var mı? Yoruma yaz!\n\n#ibretlik #hikaye #3danimasyon #shorts #keşfet",
-      "etiketler": ["ibretlik hikaye", "3d animasyon", "shorts", "keşfet", "insanlık"]
+      "etiketler": [
+        "ibretlik hikaye",
+        "3d animasyon",
+        "shorts",
+        "keşfet",
+        "insanlık"
+      ]
     }
   },
   {
@@ -325,10 +382,23 @@
     "kullanildi": false,
     "konu": "Tek bir bedava kahveyle dev rakibini batıran küçük dükkan",
     "set": "dukkan",
-    "tabelalar": ["BÜFE", "KAHVECİ", "FIRIN"],
+    "tabelalar": [
+      "BÜFE",
+      "KAHVECİ",
+      "FIRIN"
+    ],
     "karakterler": [
-      { "jacket": "#2b6cb0", "pants": "#1a202c", "hat": "cap", "cap": "#ed8936" },
-      { "jacket": "#dd6b20", "pants": "#2d3748", "hat": "none" }
+      {
+        "jacket": "#2b6cb0",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#ed8936"
+      },
+      {
+        "jacket": "#dd6b20",
+        "pants": "#2d3748",
+        "hat": "none"
+      }
     ],
     "cekimler": [
       {
@@ -427,7 +497,416 @@
     "meta": {
       "baslik": "Fiyat Kırmadan Dev Rakibini Yenen Küçük Esnafın Sırrı! ☕",
       "aciklama": "Ticarette herkes fiyat düşürerek kazanacağını sanır ama asıl kazanan müşteriye değer verendir. Sence hangisi haklı? Yoruma yaz!\n\n#ticaret #başarıhikayesi #psikoloji #3danimasyon",
-      "etiketler": ["ticaret", "başarı hikayesi", "pazarlama", "3d animasyon", "hikaye"]
+      "etiketler": [
+        "ticaret",
+        "başarı hikayesi",
+        "pazarlama",
+        "3d animasyon",
+        "hikaye"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "DİZİ BÖLÜM 1: Dükkanın altında bulunan kilitli zarf",
+    "set": "dukkan",
+    "tabelalar": [
+      "BÜFE",
+      "EMANET",
+      "SAATÇİ"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#2b6cb0",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#e53e3e"
+      },
+      {
+        "jacket": "#4a5568",
+        "pants": "#1a202c",
+        "hat": "none"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Bölüm bir: Eski dükkanın tezgahını söken genç, altında kırmızı bir zarf buldu.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "genis",
+        "aksiyon": "yuru",
+        "expr1": "shock",
+        "expr2": "neutral",
+        "prop1": null,
+        "balon": "!",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Zarfın üstünde sadece kendi adı ve bugünün tarihi yazıyordu.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "nervous",
+        "expr2": "stern",
+        "prop1": "phone",
+        "balon": "?!",
+        "efekt": "tik",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Bunu sakın açma, hemen bana ver!",
+        "ses": "char2",
+        "isik": "gece",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "shock",
+        "expr2": "stern",
+        "prop1": "shrug",
+        "balon": null,
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Genç zarfı yırttığı an dükkanın bütün ışıkları söndü ve sokak kapısı kilitlendi.",
+        "ses": "narrator",
+        "isik": "gece_gec",
+        "kamera": "kaydir",
+        "aksiyon": "karsilikli",
+        "expr1": "dazed",
+        "expr2": "shock",
+        "prop1": null,
+        "balon": "!!",
+        "efekt": "damga",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "İçinden çıkan tek şey eski bir ev anahtarıydı. Bölüm iki için takip et!",
+        "ses": "narrator",
+        "isik": "gece_gec",
+        "kamera": "yukari",
+        "aksiyon": "karsilikli",
+        "expr1": "shock",
+        "expr2": "dazed",
+        "prop1": null,
+        "balon": "BÖLÜM 2",
+        "efekt": "parilti",
+        "hava": "merak"
+      }
+    ],
+    "kapakSatir": "~DİZİ BÖLÜM 1 / #ZARFIN İÇİNDE NE VARDI?",
+    "meta": {
+      "baslik": "Tezgahın Altından Çıkan Kırmızı Zarf! 😱 (Bölüm 1)",
+      "aciklama": "Dizi Başlıyor! Genç zarfı açtığı an kapılar kilitlendi. Sence içindeki anahtar nereyi açıyor? Bölüm 2 için takip etmeyi unutma!\n\n#dizi #gizem #3danimasyon #shorts #reels #keşfet",
+      "etiketler": [
+        "gizem dizisi",
+        "3d animasyon",
+        "bölüm 1",
+        "shorts",
+        "reels"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "DİZİ BÖLÜM 2: Kırmızı zarftan çıkan anahtarın açtığı kapı",
+    "set": "ev",
+    "tabelalar": [
+      "EV",
+      "APARTMAN",
+      "SOKAK"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#2b6cb0",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#e53e3e"
+      },
+      {
+        "jacket": "#805ad5",
+        "pants": "#2d3748",
+        "hat": "none"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Bölüm iki: Genç, kırmızı zarftan çıkan anahtarla sokağın sonundaki eve yürüdü.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "kaydir",
+        "aksiyon": "yuru",
+        "expr1": "nervous",
+        "expr2": "neutral",
+        "prop1": null,
+        "balon": null,
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Kapının kilidini denedi ve anahtar ilk çevirmede tık diye açıldı.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "shock",
+        "expr2": "neutral",
+        "prop1": null,
+        "balon": "!",
+        "efekt": "zil",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "İçeride kimse yok sanıyordu ama masanın başında biri onu bekliyordu.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "genis",
+        "aksiyon": "karsilikli",
+        "expr1": "shock",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": "?!",
+        "efekt": "damga",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Sonunda geldin, üç yıldır bu anahtarı getirmeni bekliyordum.",
+        "ses": "char2",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "dazed",
+        "expr2": "grin",
+        "prop1": "shrug",
+        "balon": null,
+        "efekt": "hop",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Genç yüzüne bakınca donup kaldı, çünkü karşısındaki kişi öz abisiydi. Bölüm üç geliyor!",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yukari",
+        "aksiyon": "karsilikli",
+        "expr1": "shock",
+        "expr2": "smile",
+        "prop1": null,
+        "balon": "BÖLÜM 3",
+        "efekt": "parilti",
+        "hava": "merak"
+      }
+    ],
+    "kapakSatir": "~DİZİ BÖLÜM 2 / #KAPIYI KİM AÇTI?",
+    "meta": {
+      "baslik": "Anahtarı Çevirdi, İçerideki Kişiyi Görünce Donup Kaldı! 🤯 (Bölüm 2)",
+      "aciklama": "Üç yıldır kayıp olan isim kapının arkasından çıktı! Bölüm 3te büyük sır ortaya çıkıyor, takip etmeyi unutma!\n\n#dizi #tersköşe #3danimasyon #shorts #reels",
+      "etiketler": [
+        "gizem dizisi",
+        "bölüm 2",
+        "ters köşe",
+        "3d animasyon",
+        "reels"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "DİZİ BÖLÜM 3: Abisinin sakladığı büyük borç ve mahalle sırrı",
+    "set": "kafe",
+    "tabelalar": [
+      "KAFE",
+      "KAHVE",
+      "TATLI"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#2b6cb0",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#e53e3e"
+      },
+      {
+        "jacket": "#805ad5",
+        "pants": "#2d3748",
+        "hat": "none"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Bölüm üç: Kayıp abisi, üç yıl önce mahalleyi neden terk ettiğini ilk kez anlattı.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "genis",
+        "aksiyon": "karsilikli",
+        "expr1": "nervous",
+        "expr2": "stern",
+        "prop1": null,
+        "balon": null,
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Bütün sokağı satın almak isteyen adama karşı tek başıma direnemedim.",
+        "ses": "char2",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "dazed",
+        "expr2": "nervous",
+        "prop1": "shrug",
+        "balon": null,
+        "efekt": "tik",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Ama o dükkanın tapusunu hâlâ tezgahın altında saklıyordum.",
+        "ses": "char2",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "shock",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": "!",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Tam o sırada dışarıda siyah bir kalabalık toplanmaya başladı.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "kaydir",
+        "aksiyon": "kalabalik",
+        "expr1": "shock",
+        "expr2": "stern",
+        "prop1": "phone",
+        "balon": "?!",
+        "efekt": "damga",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Meğer karşı dükkanın sahibi onların yerini öğrenmişti. Final bölümü için takip et!",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "nervous",
+        "expr2": "stern",
+        "prop1": null,
+        "balon": "FİNAL!",
+        "efekt": "bozul",
+        "hava": "dolu"
+      }
+    ],
+    "kapakSatir": "~DİZİ BÖLÜM 3 / #TAPU ORTAYA ÇIKTI",
+    "meta": {
+      "baslik": "3 Yıllık Sır Çözüldü Ama Dışarıda Kalabalık Toplandı! 😱 (Bölüm 3)",
+      "aciklama": "Abisinin sakladığı tapu her şeyi değiştirdi. Büyük finalde sokağı kurtarabilecekler mi? Takipte kal!\n\n#dizi #finalyakın #3danimasyon #shorts #reels",
+      "etiketler": [
+        "gizem dizisi",
+        "bölüm 3",
+        "3d animasyon",
+        "shorts",
+        "reels"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "DİZİ FİNAL (BÖLÜM 4): Bütün mahallenin sokağı kurtardığı an",
+    "set": "dukkan",
+    "tabelalar": [
+      "BÜFE",
+      "EMANET",
+      "KAFE"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#2b6cb0",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#e53e3e"
+      },
+      {
+        "jacket": "#805ad5",
+        "pants": "#2d3748",
+        "hat": "none"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Final bölümü: İki kardeş tapuyu alıp dükkanın önüne çıktığında bütün sokak oradaydı.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "genis",
+        "aksiyon": "kalabalik",
+        "expr1": "nervous",
+        "expr2": "stern",
+        "prop1": null,
+        "balon": null,
+        "efekt": "pat",
+        "hava": "dolu"
+      },
+      {
+        "metin": "Bu sokak satılık değil, tapu elimizde!",
+        "ses": "char1",
+        "isik": "gunduz",
+        "kamera": "yakin",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "awe",
+        "prop1": "dance",
+        "balon": "!",
+        "efekt": "damga",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Herkes tapuyu görünce alkışlamaya başladı ve karşı dükkanın sahibi sessizce çekip gitti.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "kaydir",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "smile",
+        "prop1": "dance",
+        "balon": null,
+        "efekt": "parilti",
+        "hava": "neseli"
+      },
+      {
+        "metin": "İki kardeş yıllar sonra aynı tezgahın başında yeniden buluştu. Yeni sezon gelsin mi? Yoruma yaz!",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "yukari",
+        "aksiyon": "karsilikli",
+        "expr1": "grin",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": "2. SEZON?",
+        "efekt": "hop",
+        "hava": "neseli"
+      }
+    ],
+    "kapakSatir": "~DİZİ FİNALİ / #SOKAĞI KURTARDILAR MI?",
+    "meta": {
+      "baslik": "Bütün Mahalle Toplandı! Büyük Finalde Neler Oldu? 😭 (Bölüm 4)",
+      "aciklama": "4 bölümlük 3D mini dizimizin finali! 2. sezon gelsin mi, yoksa yeni bir gizem mi başlatalım? Yoruma yaz!\n\n#dizifinal #3danimasyon #shorts #reels #keşfet",
+      "etiketler": [
+        "dizi finali",
+        "3d animasyon",
+        "shorts",
+        "reels",
+        "keşfet"
+      ]
     }
   }
 ]

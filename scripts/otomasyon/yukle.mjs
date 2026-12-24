@@ -120,9 +120,9 @@ async function webhookGonder() {
       "-of", "default=noprint_wrappers=1:nokey=1", videoYol,
     ], { encoding: "utf8" });
     const sure = Math.max(10, parseFloat(probe.stdout?.trim() || "35") || 35);
-    // Hedef: video + ses + kapak toplam ~3.8 MB (Make.com 5 MB sınırının güvenli altında)
-    const hedefKbps = Math.max(180, Math.min(900, Math.floor((3.5 * 8192) / sure) - 64));
-    const scale = sure > 45 ? "scale=540:-2" : "scale=720:-2";
+    // Hedef: video + ses + kapak toplam ~4.3 MB (Make.com 5 MB sınırının altında, maksimum kalite)
+    const hedefKbps = Math.max(250, Math.min(1300, Math.floor((4.2 * 8192) / sure) - 64));
+    const scale = sure > 55 ? "scale=720:-2" : "scale=1080:-2";
     console.log(`[Webhook] Video >4.2MB (${sure.toFixed(1)}s), ${hedefKbps}k bitrate ile sıkıştırılıyor...`);
     const r = spawnSync("ffmpeg", [
       "-y", "-i", videoYol,
