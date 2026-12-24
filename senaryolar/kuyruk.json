@@ -379,7 +379,7 @@
   {
     "tip": "video",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Tek bir bedava kahveyle dev rakibini batıran küçük dükkan",
     "set": "dukkan",
     "tabelalar": [
