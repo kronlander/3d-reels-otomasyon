@@ -1,7 +1,9 @@
 // Üretilen videoyu + meta verisini YouTube'a ve/veya Webhook'a (Instagram/TikTok köprüsü) yükler.
 // Kullanım: node scripts/otomasyon/yukle.mjs <ad> <meta.json>
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
+import { spawnSync } from "node:child_process";
 import { KOK, hata } from "../ortak.mjs";
 
 const ad = process.argv[2];
@@ -108,6 +110,25 @@ async function webhookGonder() {
     console.log("[Webhook] UPLOAD_WEBHOOK_URL tanımlı değil (Instagram/TikTok köprüsü), atlanıyor.");
     return;
   }
+  // Make.com webhook 5 MB limiti aşılırsa ffmpeg ile hafif kopya oluştur
+  let gonderilecekYol = videoYol;
+  let geciciKopya = null;
+  if (fs.statSync(videoYol).size > 4_400_000) {
+    geciciKopya = path.join(os.tmpdir(), `${ad}_webhook.mp4`);
+    console.log(`[Webhook] Video >4.4MB, Make.com için sıkıştırılıyor...`);
+    const r = spawnSync("ffmpeg", [
+      "-y", "-i", videoYol,
+      "-vf", "scale=720:-2",
+      "-c:v", "libx264", "-preset", "veryfast", "-crf", "28",
+      "-c:a", "aac", "-b:a", "96k",
+      geciciKopya,
+    ], { stdio: "pipe" });
+    if (r.status === 0 && fs.existsSync(geciciKopya) && fs.statSync(geciciKopya).size <= 4_800_000) {
+      gonderilecekYol = geciciKopya;
+      console.log(`[Webhook] Sıkıştırılmış boyut: ${(fs.statSync(gonderilecekYol).size / 1e6).toFixed(2)} MB`);
+    }
+  }
+
   const form = new FormData();
   form.append("baslik", String(meta.baslik || ad));
   form.append("aciklama", String(meta.aciklama || ""));
@@ -115,13 +136,14 @@ async function webhookGonder() {
   form.append("tip", String(meta.tip || "short"));
   form.append("dil", String(meta.dil || "tr"));
   form.append("meta", JSON.stringify(meta));
-  form.append("video", new Blob([fs.readFileSync(videoYol)], { type: "video/mp4" }), `${ad}.mp4`);
+  form.append("video", new Blob([fs.readFileSync(gonderilecekYol)], { type: "video/mp4" }), `${ad}.mp4`);
   if (fs.existsSync(kapakYol)) {
     form.append("kapak", new Blob([fs.readFileSync(kapakYol)], { type: "image/jpeg" }), `${ad}_kapak.jpg`);
   }
   const res = await fetch(url, { method: "POST", body: form });
+  if (geciciKopya) fs.rmSync(geciciKopya, { force: true });
   if (!res.ok) throw new Error(`Webhook HTTP ${res.status}: ${await res.text()}`);
-  console.log(`[Webhook] IG/TikTok köprüsüne gönderildi (${res.status}).`);
+  console.log(`[Webhook] IG/TikTok/YT köprüsüne gönderildi (${res.status}).`);
 }
 
 async function tiktokYukle() {
