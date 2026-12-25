@@ -1,0 +1,82 @@
+name: Gece Önceden Üretim (3 Shorts + 1 Video)
+
+on:
+  schedule:
+    # Her gece 02:00 TR (23:00 UTC) ertesi günün 4 videosunu önceden üretir
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+    inputs:
+      mod:
+        description: "Üretim modu"
+        required: true
+        default: "gunluk"
+        type: choice
+        options:
+          - gunluk
+          - tek-short
+          - tek-video
+      diller:
+        description: "Diller (tr veya tr,en)"
+        required: true
+        default: "tr"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  onceden-uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+
+    steps:
+      - name: Depoyu çek
+        uses: actions/checkout@v4
+
+      - name: Node.js 24 kur
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: "npm"
+
+      - name: uv ve edge-tts kur
+        uses: astral-sh/setup-uv@v5
+
+      - name: edge-tts ve FFmpeg kur
+        run: |
+          uv tool install edge-tts
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Paketleri kur
+        run: npm ci
+
+      - name: Videoları önceden üret (paylaşmadan)
+        env:
+          GL: swangle
+          FAST_CLOUD: "1"
+          SADECE_URET: "1"
+          URETIM_MODU: ${{ inputs.mod || 'gunluk' }}
+          URETIM_DILLERI: ${{ inputs.diller || 'tr' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVEN_VOICE_NARRATOR: ${{ secrets.ELEVEN_VOICE_NARRATOR }}
+          ELEVEN_VOICE_CHAR1: ${{ secrets.ELEVEN_VOICE_CHAR1 }}
+          ELEVEN_VOICE_CHAR2: ${{ secrets.ELEVEN_VOICE_CHAR2 }}
+        run: node scripts/otomasyon/gunluk.mjs
+
+      - name: Hazır videoları hazir-kuyruk Release'e ekle
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view hazir-kuyruk >/dev/null 2>&1 || gh release create hazir-kuyruk --title "Hazır Video Kuyruğu" --notes "Tam saatinde paylaşılacak videolar"
+          for f in cikti/*.mp4 cikti/*_kapak.jpg cikti/*_meta.json; do
+            [ -e "$f" ] && gh release upload hazir-kuyruk "$f" --clobber
+          done
+
+      - name: Konu geçmişini kaydet
+        if: always()
+        run: |
+          git config user.name "otomasyon-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add senaryolar/gecmis.json senaryolar/kuyruk.json 2>/dev/null || true
+          git diff --staged --quiet || (git commit -m "chore: gece üretimi konu geçmişi" && git push)

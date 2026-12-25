@@ -12,7 +12,8 @@ const args = Object.fromEntries(
   })
 );
 
-const MOD = args.mod || process.env.URETIM_MODU || "gunluk"; // gunluk | tek-test
+const MOD = args.mod || process.env.URETIM_MODU || "gunluk"; // gunluk | tek-test | tek-short | tek-video
+const SADECE_URET = args["sadece-uret"] === "true" || process.env.SADECE_URET === "1";
 const DILLER = (args.diller || process.env.URETIM_DILLERI || "tr")
   .split(",")
   .map((s) => s.trim().toLowerCase())
@@ -194,8 +195,12 @@ JSON Şeması (kesinlikle bu alanları döndür):
     const metaYol = path.join(KOK, "cikti", `${ad}_meta.json`);
     fs.writeFileSync(metaYol, JSON.stringify(metaOut, null, 2));
 
-    // 9. Sosyal medya yükleme (YouTube + Webhook)
-    calistir("node", ["scripts/otomasyon/yukle.mjs", ad, metaYol]);
+    // 9. Sosyal medya yükleme (SADECE_URET=1 ise atlanır, gece havuzuna konur)
+    if (!SADECE_URET) {
+      calistir("node", ["scripts/otomasyon/yukle.mjs", ad, metaYol]);
+    } else {
+      console.log(`[Hazır Havuz] ${ad} üretildi, paylaşım saatini bekliyor.`);
+    }
 
     if (kuyrukIdx !== -1) {
       kuyruk[kuyrukIdx].kullanildi = true;
