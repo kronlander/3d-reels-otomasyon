@@ -2,13 +2,26 @@
   {
     "tip": "short",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Günde sadece elli kelime konuşabildiğin bir şehirde doğuyorsun",
     "set": "dukkan",
-    "tabelalar": ["SÖZ", "KAFE", "PAZAR"],
+    "tabelalar": [
+      "SÖZ",
+      "KAFE",
+      "PAZAR"
+    ],
     "karakterler": [
-      { "jacket": "#3182ce", "pants": "#1a202c", "hat": "cap", "cap": "#e53e3e" },
-      { "jacket": "#dd6b20", "pants": "#2d3748", "hat": "none" }
+      {
+        "jacket": "#3182ce",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#e53e3e"
+      },
+      {
+        "jacket": "#dd6b20",
+        "pants": "#2d3748",
+        "hat": "none"
+      }
     ],
     "cekimler": [
       {
@@ -107,7 +120,13 @@
     "meta": {
       "baslik": "Günde Sadece 50 Kelime Konuşabildiğin Bir Şehirde Doğuyorsun! 🤐 #shorts",
       "aciklama": "Kelimelerin bittiğinde herkes seninle dalga geçti ama bulduğun fikir bütün şehri değiştirdi! Sen 50 kelimen olsa ilk ne söylerdin? Yoruma yaz!\n\n#tersevren #hikaye #3danimasyon #shorts #keşfet",
-      "etiketler": ["ters evren", "alternatif evren", "3d animasyon", "shorts", "keşfet"]
+      "etiketler": [
+        "ters evren",
+        "alternatif evren",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
     }
   },
   {
@@ -116,10 +135,23 @@
     "kullanildi": false,
     "konu": "Herkesin şans puanının kafasının üstünde yazdığı bir sokaktasın",
     "set": "kafe",
-    "tabelalar": ["ŞANS", "KAFE", "BAHT"],
+    "tabelalar": [
+      "ŞANS",
+      "KAFE",
+      "BAHT"
+    ],
     "karakterler": [
-      { "jacket": "#805ad5", "pants": "#1a202c", "hat": "cap", "cap": "#ecc94b" },
-      { "jacket": "#e53e3e", "pants": "#2d3748", "hat": "none" }
+      {
+        "jacket": "#805ad5",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#ecc94b"
+      },
+      {
+        "jacket": "#e53e3e",
+        "pants": "#2d3748",
+        "hat": "none"
+      }
     ],
     "cekimler": [
       {
@@ -205,7 +237,13 @@
     "meta": {
       "baslik": "Şans Puanının Kafanda Yazdığı Bir Şehirde Doğuyorsun! 🍀 #shorts",
       "aciklama": "Yüzde 1 şansla doğdun diye herkes seni dışladı ama kimsenin bilmediği gizli kuralı keşfettin! Sen olsan kimin şansını alırdın?\n\n#tersevren #şans #3danimasyon #shorts #keşfet",
-      "etiketler": ["ters evren", "şans puanı", "3d animasyon", "shorts", "keşfet"]
+      "etiketler": [
+        "ters evren",
+        "şans puanı",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
     }
   },
   {
@@ -214,10 +252,23 @@
     "kullanildi": false,
     "konu": "Yalan söyleyince yüzünün kıpkırmızı olduğu bir dünyada yaşıyorsun",
     "set": "ev",
-    "tabelalar": ["EV", "DOĞRU", "SOKAK"],
+    "tabelalar": [
+      "EV",
+      "DOĞRU",
+      "SOKAK"
+    ],
     "karakterler": [
-      { "jacket": "#2c7a7b", "pants": "#1a202c", "hat": "none" },
-      { "jacket": "#c53030", "pants": "#2d3748", "hat": "cap", "cap": "#ecc94b" }
+      {
+        "jacket": "#2c7a7b",
+        "pants": "#1a202c",
+        "hat": "none"
+      },
+      {
+        "jacket": "#c53030",
+        "pants": "#2d3748",
+        "hat": "cap",
+        "cap": "#ecc94b"
+      }
     ],
     "cekimler": [
       {
@@ -303,7 +354,13 @@
     "meta": {
       "baslik": "Kimsenin Yalan Söyleyemediği Bir Şehirde Doğuyorsun! 🤯 #shorts",
       "aciklama": "Bütün şehir sadece gerçekleri konuşuyor ama tek bir kişide bu kural çalışmıyor! Sen bu gücü ne için kullanırdın?\n\n#tersevren #psikoloji #3danimasyon #shorts #keşfet",
-      "etiketler": ["ters evren", "yalan", "3d animasyon", "shorts", "keşfet"]
+      "etiketler": [
+        "ters evren",
+        "yalan",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
     }
   },
   {
@@ -312,10 +369,23 @@
     "kullanildi": false,
     "konu": "Gülümseyenlerin her şeyi bedava aldığı bir sokakta yaşıyorsun",
     "set": "dukkan",
-    "tabelalar": ["BÜFE", "TATLI", "KAHVE"],
+    "tabelalar": [
+      "BÜFE",
+      "TATLI",
+      "KAHVE"
+    ],
     "karakterler": [
-      { "jacket": "#2b6cb0", "pants": "#1a202c", "hat": "cap", "cap": "#ed8936" },
-      { "jacket": "#dd6b20", "pants": "#2d3748", "hat": "none" }
+      {
+        "jacket": "#2b6cb0",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#ed8936"
+      },
+      {
+        "jacket": "#dd6b20",
+        "pants": "#2d3748",
+        "hat": "none"
+      }
     ],
     "cekimler": [
       {
@@ -401,7 +471,13 @@
     "meta": {
       "baslik": "Gülümsedikçe Zengin Olduğun Bir Şehirde Doğuyorsun! 😄 #shorts",
       "aciklama": "Herkes sahte gülüşlerle zengin olurken gülemeyen tek kişi şehrin en değerlisi çıktı! Sen olsan ne yapardın?\n\n#tersevren #hikaye #3danimasyon #shorts #keşfet",
-      "etiketler": ["ters evren", "sahte gülüş", "3d animasyon", "shorts", "keşfet"]
+      "etiketler": [
+        "ters evren",
+        "sahte gülüş",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
     }
   },
   {
@@ -410,10 +486,23 @@
     "kullanildi": true,
     "konu": "Tek bir bedava kahveyle dev rakibini batıran küçük dükkan",
     "set": "dukkan",
-    "tabelalar": ["SEÇİM", "GÜÇLER", "PAZAR"],
+    "tabelalar": [
+      "SEÇİM",
+      "GÜÇLER",
+      "PAZAR"
+    ],
     "karakterler": [
-      { "jacket": "#2b6cb0", "pants": "#1a202c", "hat": "cap", "cap": "#e53e3e" },
-      { "jacket": "#dd6b20", "pants": "#2d3748", "hat": "none" }
+      {
+        "jacket": "#2b6cb0",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#e53e3e"
+      },
+      {
+        "jacket": "#dd6b20",
+        "pants": "#2d3748",
+        "hat": "none"
+      }
     ],
     "cekimler": [
       {
@@ -512,7 +601,13 @@
     "meta": {
       "baslik": "Herkesin Özellik Seçtiği Şehirde En Kötü Gücü Seçersen Ne Olur? 🤯",
       "aciklama": "Bütün arkadaşların uçma ve para seçerken sana en işe yaramaz görünen güç kaldı ama sırrını çözünce şehrin en güçlüsü oldun! Sen olsan hangi gücü seçerdin?\n\n#tersevren #alternatifevren #3danimasyon #hikaye",
-      "etiketler": ["ters evren", "süper güç", "alternatif evren", "3d animasyon", "hikaye"]
+      "etiketler": [
+        "ters evren",
+        "süper güç",
+        "alternatif evren",
+        "3d animasyon",
+        "hikaye"
+      ]
     }
   }
 ]
