@@ -21,8 +21,8 @@ import { Captions } from "./Captions";
 
 const MONT = loadMont("normal", { weights: ["800", "900"], subsets: ["latin", "latin-ext"] });
 
-type Post = { ink: boolean; lens: boolean; bloom: boolean; grade: boolean; ao: boolean };
-const toggles = (): Post => ({ ink: true, lens: true, bloom: true, grade: true, ao: true, ...((getInputProps() as { post?: Partial<Post> }).post ?? {}) });
+type Post = { ink: boolean; lens: boolean; bloom: boolean; grade: boolean; ao: boolean; msaa: boolean };
+const toggles = (): Post => ({ ink: true, lens: true, bloom: true, grade: true, ao: true, msaa: true, ...((getInputProps() as { post?: Partial<Post> }).post ?? {}) });
 
 const makeBloom = () => {
   const b = new BloomEffect({ blendFunction: BlendFunction.ADD, intensity: 0.7, luminanceThreshold: 0.9, luminanceSmoothing: 0.3, mipmapBlur: true, levels: 7, radius: 0.72 });
@@ -74,7 +74,7 @@ const Inner: React.FC<{ V: Video; slot: 0 | 1; L: Loaded }> = ({ V, slot, L }) =
       <primitive key="tone" object={fx.tone} dispose={null} />,
       on.grade ? <primitive key="grade" object={fx.grade} dispose={null} /> : null,
     ].filter((v): v is React.JSX.Element => v !== null);
-    return <EffectComposer multisampling={4}>{passes}</EffectComposer>;
+    return <EffectComposer multisampling={on.msaa ? 4 : 0}>{passes}</EffectComposer>;
   }, [fx, on]);
   const st = slotState(V.cekimler, V.toplam, slot, x);
   const lens = world.guncelle(st.take, x, camera as THREE.PerspectiveCamera, scene);
