@@ -609,5 +609,225 @@
         "hikaye"
       ]
     }
+  },
+  {
+    "tip": "video",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Herkesin ömrünü parayla alıp satabildiği bir şehirde doğuyorsun",
+    "set": "dukkan",
+    "tabelalar": [
+      "SAAT",
+      "BANKA",
+      "PAZAR"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#2b6cb0",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#e53e3e"
+      },
+      {
+        "jacket": "#805ad5",
+        "pants": "#2d3748",
+        "hat": "none"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Herkesin ömrünü saat olarak alıp satabildiği bir şehirde doğuyorsun.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "genis",
+        "aksiyon": "kalabalik",
+        "expr1": "nervous",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": "24 SAAT",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Zenginler yüzyıllık ömür satın alırken fakirler her gün birkaç saatle yaşıyor.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "kaydir",
+        "aksiyon": "yuru",
+        "expr1": "dazed",
+        "expr2": "stern",
+        "prop1": "phone",
+        "balon": null,
+        "efekt": "hop",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Senin kolundaki sayaçta ise sadece iki saat kalmış durumda.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "nervous",
+        "expr2": "grin",
+        "prop1": "shrug",
+        "balon": "2 SAAT",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "İki saatin kalmış, bana bir çay getir de belki on dakika veririm!",
+        "ses": "char2",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "stern",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": "HA HA!",
+        "efekt": "tik",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "Ama sen dükkanın önünde kimsenin fark etmediği yaşlı bir adama son bir saatini veriyorsun.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "kaydir",
+        "aksiyon": "karsilikli",
+        "expr1": "smile",
+        "expr2": "awe",
+        "prop1": null,
+        "balon": "+1 SAAT",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Meğer o adam şehrin zaman bankasının kurucusuymuş ve senin sayacını sonsuza çeviriyor.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "shock",
+        "prop1": "dance",
+        "balon": "SONSUZ!",
+        "efekt": "damga",
+        "hava": "dolu"
+      }
+    ],
+    "kapakSatir": "~ÖMRÜNÜ PARAYLA SATTIĞIN ŞEHİR / #SON SAATİNİ KİME VERİRDİN?",
+    "meta": {
+      "baslik": "Herkesin Ömrünü Parayla Satabildiği Şehirde Doğuyorsun! ⏳",
+      "aciklama": "Kolunda sadece 2 saat kalmışken son 1 saatini tanımadığın birine verirsen ne olur? Sen olsan ne yapardın? Yoruma yaz!\n\n#tersevren #alternatifevren #3danimasyon #hikaye",
+      "etiketler": [
+        "ters evren",
+        "alternatif evren",
+        "3d animasyon",
+        "hikaye",
+        "zaman"
+      ]
+    }
+  },
+  {
+    "tip": "video",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Kafanın üstünde gelecekteki mesleğinin yazdığı bir okul",
+    "set": "kafe",
+    "tabelalar": [
+      "KAFE",
+      "OKUL",
+      "SOKAK"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#38a169",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#ecc94b"
+      },
+      {
+        "jacket": "#e53e3e",
+        "pants": "#2d3748",
+        "hat": "none"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Doğduğun gün kafanın üstünde gelecekteki mesleğinin yazdığı bir şehirde yaşıyorsun.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "genis",
+        "aksiyon": "kalabalik",
+        "expr1": "awe",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": "DOKTOR",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Herkesin üstünde doktor, pilot veya patron yazarken senin üstün tamamen boş.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "nervous",
+        "expr2": "grin",
+        "prop1": "shrug",
+        "balon": "BOŞ?!",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Üstünde hiçbir şey yazmıyor, demek ki hiçbir işe yaramayacaksın!",
+        "ses": "char2",
+        "isik": "gunduz",
+        "kamera": "yakin",
+        "aksiyon": "kalabalik",
+        "expr1": "dazed",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": "HA HA!",
+        "efekt": "tik",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Yıllar geçiyor ve sen kimsenin bilmediği bir şeyi keşfediyorsun.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "kaydir",
+        "aksiyon": "yuru",
+        "expr1": "smile",
+        "expr2": "neutral",
+        "prop1": "phone",
+        "balon": "!",
+        "efekt": "parilti",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "Üstünde tek bir meslek yazanlar ömür boyu sadece o işi yapabiliyor, sen ise her şeyi yapabiliyorsun.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "shock",
+        "prop1": "dance",
+        "balon": "SINIRSIZ",
+        "efekt": "damga",
+        "hava": "dolu"
+      }
+    ],
+    "kapakSatir": "~HERKESİN MESLEĞİ BELLİ / #AMA SENİNKİ BOŞSA?",
+    "meta": {
+      "baslik": "Kafanda Gelecekteki Mesleğinin Yazdığı Şehirde Doğuyorsun! 🎓",
+      "aciklama": "Herkesin mesleği belliyken senin üstün tamamen boşsa ne olur? Sen olsan hangi mesleğin yazmasını isterdin? Yoruma yaz!\n\n#tersevren #3danimasyon #hikaye #keşfet",
+      "etiketler": [
+        "ters evren",
+        "meslek",
+        "3d animasyon",
+        "hikaye"
+      ]
+    }
   }
 ]
