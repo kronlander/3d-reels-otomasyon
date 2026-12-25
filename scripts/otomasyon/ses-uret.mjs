@@ -15,9 +15,9 @@ const senaryoDir = path.join(KOK, "senaryolar", ad);
 fs.mkdirSync(senaryoDir, { recursive: true });
 
 const ELEVEN_VOICES = {
-  narrator: process.env.ELEVEN_VOICE_NARRATOR || "pNInz6obpgDQGcFmaJgB",
-  char1: process.env.ELEVEN_VOICE_CHAR1 || "EXAVITQu4vr4xnSDxMaL",
-  char2: process.env.ELEVEN_VOICE_CHAR2 || "TxGEqnHWrfWFTfGW9XjX",
+  narrator: process.env.ELEVEN_VOICE_NARRATOR || "pNInz6obpgDQGcFmaJgB", // Adam (premade)
+  char1: process.env.ELEVEN_VOICE_CHAR1 || "EXAVITQu4vr4xnSDxMaL",       // Sarah (premade)
+  char2: process.env.ELEVEN_VOICE_CHAR2 || "ErXwobaYiN019PkySvjV",       // Antoni (premade, works on free tier)
 };
 
 const GEMINI_VOICES = {

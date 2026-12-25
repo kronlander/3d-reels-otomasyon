@@ -137,23 +137,41 @@ async function webhookGonder() {
     }
   }
 
-  // Instagram Reels için herkese açık geçici MP4 URL'si üret (1 saatlik)
+  // Instagram Reels için herkese açık geçici MP4 URL'si üret (4.2 MB sıkıştırılmış dosyadan)
   let videoUrl = "";
+  const buf = fs.readFileSync(gonderilecekYol);
   try {
-    const lbForm = new FormData();
-    lbForm.append("reqtype", "fileupload");
-    lbForm.append("time", "1h");
-    lbForm.append("fileToUpload", new Blob([fs.readFileSync(videoYol)], { type: "video/mp4" }), `${ad}.mp4`);
-    const lbRes = await fetch("https://litterbox.catbox.moe/resources/internals/api.php", { method: "POST", body: lbForm });
-    if (lbRes.ok) {
-      const txt = (await lbRes.text()).trim();
-      if (txt.startsWith("https://")) {
-        videoUrl = txt;
-        console.log(`[Webhook] Geçici Instagram Video URL: ${videoUrl}`);
+    const tfForm = new FormData();
+    tfForm.append("file", new Blob([buf], { type: "video/mp4" }), `${ad}.mp4`);
+    const tfRes = await fetch("https://tmpfiles.org/api/v1/upload", { method: "POST", body: tfForm });
+    if (tfRes.ok) {
+      const tfJson = await tfRes.json();
+      const rawUrl = tfJson?.data?.url || "";
+      if (rawUrl.startsWith("https://tmpfiles.org/")) {
+        videoUrl = rawUrl.replace("https://tmpfiles.org/", "https://tmpfiles.org/dl/");
+        console.log(`[Webhook] Geçici Instagram Video URL (tmpfiles): ${videoUrl}`);
       }
     }
   } catch (e) {
-    console.warn(`[Webhook] Geçici URL üretilemedi (Instagram atlanabilir): ${e.message}`);
+    console.warn(`[Webhook] tmpfiles URL hatası: ${e.message}`);
+  }
+  if (!videoUrl) {
+    try {
+      const lbForm = new FormData();
+      lbForm.append("reqtype", "fileupload");
+      lbForm.append("time", "1h");
+      lbForm.append("fileToUpload", new Blob([buf], { type: "video/mp4" }), `${ad}.mp4`);
+      const lbRes = await fetch("https://litterbox.catbox.moe/resources/internals/api.php", { method: "POST", body: lbForm });
+      if (lbRes.ok) {
+        const txt = (await lbRes.text()).trim();
+        if (txt.startsWith("https://")) {
+          videoUrl = txt;
+          console.log(`[Webhook] Geçici Instagram Video URL (litterbox): ${videoUrl}`);
+        }
+      }
+    } catch (e) {
+      console.warn(`[Webhook] litterbox URL hatası: ${e.message}`);
+    }
   }
 
   const form = new FormData();
