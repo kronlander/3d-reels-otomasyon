@@ -34,7 +34,7 @@ permissions:
 jobs:
   uret-ve-yukle:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 350
 
     steps:
       - name: Depoyu çek

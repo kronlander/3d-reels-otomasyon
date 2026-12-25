@@ -94,7 +94,7 @@ Viral Yapı Kuralları:
 3. Tam sonunda o "işe yaramaz" özelliğin aslında en güçlü şey olduğu ortaya çıksın (ters köşe!).
 4. Son cümlede yorum attıran tek soru sor ("Sen olsan hangisini seçerdin?").
 5. Her çekimde 3 farklı ses rolünden biri kullanılabilir: "narrator" (anlatıcı), "char1" (ana karakter), "char2" (rakip/kalabalık).
-6. Sayıları okunuşuyla yaz (ör: "yüz kelime", "sıfır puan"). Set: "dukkan", "kafe", veya "ev".
+6. Sayıları okunuşuyla yaz (ör: "yüz kelime", "sıfır puan"). Set olarak yalnızca "dukkan" veya "ev" seç.
 
 JSON Şeması (kesinlikle bu alanları döndür):
 {

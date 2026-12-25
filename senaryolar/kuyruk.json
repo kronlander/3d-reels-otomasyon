@@ -134,7 +134,7 @@
     "dil": "tr",
     "kullanildi": false,
     "konu": "Herkesin şans puanının kafasının üstünde yazdığı bir sokaktasın",
-    "set": "kafe",
+    "set": "dukkan",
     "tabelalar": [
       "ŞANS",
       "KAFE",
@@ -732,7 +732,7 @@
     "dil": "tr",
     "kullanildi": false,
     "konu": "Kafanın üstünde gelecekteki mesleğinin yazdığı bir okul",
-    "set": "kafe",
+    "set": "dukkan",
     "tabelalar": [
       "KAFE",
       "OKUL",
