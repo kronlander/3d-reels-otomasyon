@@ -249,7 +249,7 @@
   {
     "tip": "short",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Yalan söyleyince yüzünün kıpkırmızı olduğu bir dünyada yaşıyorsun",
     "set": "ev",
     "tabelalar": [
