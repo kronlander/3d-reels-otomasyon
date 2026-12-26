@@ -137,24 +137,27 @@ async function webhookGonder() {
     }
   }
 
-  // Instagram Reels için herkese açık geçici MP4 URL'si üret (4.2 MB sıkıştırılmış dosyadan)
+  // Instagram Reels için herkese açık hızlı MP4 URL'si üret (öncelik: GitHub Public Release CDN -> litterbox -> tmpfiles)
   let videoUrl = "";
-  const buf = fs.readFileSync(gonderilecekYol);
-  try {
-    const tfForm = new FormData();
-    tfForm.append("file", new Blob([buf], { type: "video/mp4" }), `${ad}.mp4`);
-    const tfRes = await fetch("https://tmpfiles.org/api/v1/upload", { method: "POST", body: tfForm });
-    if (tfRes.ok) {
-      const tfJson = await tfRes.json();
-      const rawUrl = tfJson?.data?.url || "";
-      if (rawUrl.startsWith("https://tmpfiles.org/")) {
-        videoUrl = rawUrl.replace("https://tmpfiles.org/", "https://tmpfiles.org/dl/");
-        console.log(`[Webhook] Geçici Instagram Video URL (tmpfiles): ${videoUrl}`);
+  if (process.env.GH_TOKEN) {
+    try {
+      spawnSync("gh", ["release", "view", "ig-cdn"], { cwd: KOK, stdio: "ignore" });
+      const chk = spawnSync("gh", ["release", "view", "ig-cdn"], { cwd: KOK, stdio: "ignore" });
+      if (chk.status !== 0) {
+        spawnSync("gh", ["release", "create", "ig-cdn", "--title", "Instagram CDN", "--notes", "Geçici IG Reels bağlantıları"], { cwd: KOK, stdio: "ignore" });
       }
+      const up = spawnSync("gh", ["release", "upload", "ig-cdn", gonderilecekYol, "--clobber"], { cwd: KOK, stdio: "pipe" });
+      if (up.status === 0) {
+        const assetName = path.basename(gonderilecekYol);
+        const repoSlug = process.env.GITHUB_REPOSITORY || "kronlander/3d-reels-otomasyon";
+        videoUrl = `https://github.com/${repoSlug}/releases/download/ig-cdn/${encodeURIComponent(assetName)}`;
+        console.log(`[Webhook] Geçici Instagram Video URL (GitHub CDN): ${videoUrl}`);
+      }
+    } catch (e) {
+      console.warn(`[Webhook] GitHub CDN URL hatası: ${e.message}`);
     }
-  } catch (e) {
-    console.warn(`[Webhook] tmpfiles URL hatası: ${e.message}`);
   }
+  const buf = fs.readFileSync(gonderilecekYol);
   if (!videoUrl) {
     try {
       const lbForm = new FormData();
@@ -171,6 +174,23 @@ async function webhookGonder() {
       }
     } catch (e) {
       console.warn(`[Webhook] litterbox URL hatası: ${e.message}`);
+    }
+  }
+  if (!videoUrl) {
+    try {
+      const tfForm = new FormData();
+      tfForm.append("file", new Blob([buf], { type: "video/mp4" }), `${ad}.mp4`);
+      const tfRes = await fetch("https://tmpfiles.org/api/v1/upload", { method: "POST", body: tfForm });
+      if (tfRes.ok) {
+        const tfJson = await tfRes.json();
+        const rawUrl = tfJson?.data?.url || "";
+        if (rawUrl.startsWith("https://tmpfiles.org/")) {
+          videoUrl = rawUrl.replace("https://tmpfiles.org/", "https://tmpfiles.org/dl/");
+          console.log(`[Webhook] Geçici Instagram Video URL (tmpfiles): ${videoUrl}`);
+        }
+      }
+    } catch (e) {
+      console.warn(`[Webhook] tmpfiles URL hatası: ${e.message}`);
     }
   }
 
