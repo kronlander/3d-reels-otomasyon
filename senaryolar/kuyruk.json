@@ -829,5 +829,532 @@
         "hikaye"
       ]
     }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Herkesin uyku süresinin alnında yazdığı bir şehirde doğuyorsun",
+    "set": "dukkan",
+    "tabelalar": [
+      "UYKU",
+      "KAFE",
+      "PAZAR"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#2b6cb0",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#ecc94b"
+      },
+      {
+        "jacket": "#e53e3e",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Günde sadece dört saat uyuyabildiğin bir şehirde doğuyorsun.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "genis",
+        "aksiyon": "kalabalik",
+        "expr1": "nervous",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": "4 SAAT",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Zenginler uyku satın alıp on saat uyurken sen hep yorgunsun.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "kaydir",
+        "aksiyon": "yuru",
+        "expr1": "dazed",
+        "expr2": "stern",
+        "prop1": "phone",
+        "balon": null,
+        "efekt": "hop",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Ama bir gece saat sıfırda senin saatin duruyor ve hiç uykun gelmiyor.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "shock",
+        "expr2": "neutral",
+        "prop1": null,
+        "balon": "00:00",
+        "efekt": "parilti",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "Herkes uyurken bütün şehirde uyanık kalan tek kişi sen oluyorsun.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "kaydir",
+        "aksiyon": "yuru",
+        "expr1": "grin",
+        "expr2": "neutral",
+        "prop1": "dance",
+        "balon": "!",
+        "efekt": "damga",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Sabah olduğunda bütün fırsatları ilk sen kapıyorsun. Sen hiç uyumasaydın gece ne yapardın?",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "awe",
+        "prop1": null,
+        "balon": "?",
+        "efekt": "hop",
+        "hava": "dolu"
+      }
+    ],
+    "kapakSatir": "~HERKES UYURKEN / #TEK UYANIK SENSİN",
+    "meta": {
+      "baslik": "Günde Sadece 4 Saat Uyuyabildiğin Bir Şehirde Doğuyorsun! 😴 #shorts",
+      "aciklama": "Herkes uyku satın alırken senin uyku ihtiyacın bir gece sıfırlanıyor! Hiç uyumasaydın geceleri ne yapardın? Yoruma yaz!\n\n#tersevren #3danimasyon #shorts #keşfet",
+      "etiketler": [
+        "ters evren",
+        "uyku",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Attığın her adımın sana para kazandırdığı ama durursan sıfırlandığı şehir",
+    "set": "ev",
+    "tabelalar": [
+      "EV",
+      "ADIM",
+      "SOKAK"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#38a169",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#2b6cb0"
+      },
+      {
+        "jacket": "#dd6b20",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Attığın her adımda bir lira kazandığın ama durduğun an paranın sıfırlandığı bir şehirde yaşıyorsun.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "genis",
+        "aksiyon": "yuru",
+        "expr1": "grin",
+        "expr2": "neutral",
+        "prop1": null,
+        "balon": "+1 TL",
+        "efekt": "pat",
+        "hava": "neseli"
+      },
+      {
+        "metin": "Sokaktaki herkes zengin olmak için gece gündüz koşuyor.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "kaydir",
+        "aksiyon": "kalabalik",
+        "expr1": "nervous",
+        "expr2": "grin",
+        "prop1": "dance",
+        "balon": "KOŞ!",
+        "efekt": "hop",
+        "hava": "dolu"
+      },
+      {
+        "metin": "Bacakların ağrıyınca bir dakika oturuyorsun ve hesabın sıfırlanıyor.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "dazed",
+        "expr2": "grin",
+        "prop1": "shrug",
+        "balon": "0 TL",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Sen ise yürümek yerine evin önünde su ve ayakkabı satmaya başlıyorsun.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "smile",
+        "expr2": "awe",
+        "prop1": null,
+        "balon": "MARKET",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Koşan herkes senin müşterin oluyor ve hiç adım atmadan şehrin en zengini oluyorsun!",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "shock",
+        "prop1": "dance",
+        "balon": "$$$",
+        "efekt": "damga",
+        "hava": "dolu"
+      }
+    ],
+    "kapakSatir": "~DURDUĞUN AN PARAN SIFIRLANIR / #NE YAPARDIN?",
+    "meta": {
+      "baslik": "Attığın Her Adımda Para Kazandığın Bir Şehirde Doğuyorsun! 🏃‍♂️ #shorts",
+      "aciklama": "Herkes koşarken oturmayı seçen tek kişi neden en zengini oldu? Sen olsan ne yapardın? Yoruma yaz!\n\n#tersevren #para #3danimasyon #shorts #keşfet",
+      "etiketler": [
+        "ters evren",
+        "para",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Herkesin gerçek yaşının değil zeka yaşının kafasında yazdığı okul",
+    "set": "dukkan",
+    "tabelalar": [
+      "OKUL",
+      "SINAV",
+      "KAFE"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#805ad5",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#e53e3e"
+      },
+      {
+        "jacket": "#2c7a7b",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Kafanın üstünde gerçek yaşın değil, zeka puanının yazdığı bir şehirde doğuyorsun.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "genis",
+        "aksiyon": "kalabalik",
+        "expr1": "nervous",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": "IQ 140",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Herkes yüz kırk puanla hava atarken senin üstünde sadece sıfır yazıyor.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "dazed",
+        "expr2": "grin",
+        "prop1": "shrug",
+        "balon": "0",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Ama kimse bilmiyor ki sistem sadece ezbercileri ölçüyor, yaratıcılığı ölçemiyor.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "kaydir",
+        "aksiyon": "yuru",
+        "expr1": "smile",
+        "expr2": "neutral",
+        "prop1": null,
+        "balon": "?!",
+        "efekt": "parilti",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "Şehirde büyük bir kriz çıktığında yüz kırk puanlılar donup kalıyor.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "yakin",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "shock",
+        "prop1": "phone",
+        "balon": "PANİK!",
+        "efekt": "zil",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Tek çözüm üreten kişi sen oluyorsun ve bütün şehir seni alkışlıyor. Puan her şey midir?",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "awe",
+        "prop1": "dance",
+        "balon": "!",
+        "efekt": "damga",
+        "hava": "parlak"
+      }
+    ],
+    "kapakSatir": "~HERKESİN PUANI 140 / #SENİNKİ SIFIRSA?",
+    "meta": {
+      "baslik": "Zeka Puanının Kafanda Yazdığı Bir Şehirde Doğuyorsun! 🧠 #shorts",
+      "aciklama": "Puanın sıfır diye herkes güldü ama kriz anında tek çözüm senden geldi! Sence puan her şey midir? Yoruma yaz!\n\n#tersevren #zeka #3danimasyon #shorts #keşfet",
+      "etiketler": [
+        "ters evren",
+        "zeka",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Duyguların renk olarak havada göründüğü sokak",
+    "set": "ev",
+    "tabelalar": [
+      "EV",
+      "RENK",
+      "SOKAK"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#dd6b20",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#38a169"
+      },
+      {
+        "jacket": "#3182ce",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "İnsanların duygularının kıyafet rengine göre belli olduğu bir şehirde doğuyorsun.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "genis",
+        "aksiyon": "kalabalik",
+        "expr1": "awe",
+        "expr2": "smile",
+        "prop1": null,
+        "balon": "RENK!",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Kimse üzgün olduğunu veya korktuğunu gizleyemiyor.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "kaydir",
+        "aksiyon": "karsilikli",
+        "expr1": "nervous",
+        "expr2": "stern",
+        "prop1": "shrug",
+        "balon": null,
+        "efekt": "hop",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Ama senin rengin ne olursa olsun hep aynı kalıyor.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "yuru",
+        "expr1": "neutral",
+        "expr2": "shock",
+        "prop1": null,
+        "balon": "?!",
+        "efekt": "parilti",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "Bu yüzden şehrin en gizli pazarlıklarında herkes seni arıyor.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "grin",
+        "expr2": "nervous",
+        "prop1": "phone",
+        "balon": "$$$",
+        "efekt": "damga",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Sen duygularını gizleyebilmek ister miydin? Yoruma yaz!",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "smile",
+        "expr2": "awe",
+        "prop1": null,
+        "balon": "?",
+        "efekt": "hop",
+        "hava": "neseli"
+      }
+    ],
+    "kapakSatir": "~DUYGULARIN GİZLENMEDİĞİ ŞEHİR / #AMA SENDE ÇALIŞMIYOR",
+    "meta": {
+      "baslik": "Kimsenin Duygularını Gizleyemediği Bir Şehirde Doğuyorsun! 🎨 #shorts",
+      "aciklama": "Herkesin ne hissettiği dışarıdan belli olurken sadece senin duyguların okunamıyor! Sen ister miydin?\n\n#tersevren #psikoloji #3danimasyon #shorts #keşfet",
+      "etiketler": [
+        "ters evren",
+        "duygular",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
+    }
+  },
+  {
+    "tip": "video",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Herkesin günde tek bir dilek hakkı olan şehirde kimsenin istemediği dilek",
+    "set": "dukkan",
+    "tabelalar": [
+      "DİLEK",
+      "PAZAR",
+      "KAFE"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#2b6cb0",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#ecc94b"
+      },
+      {
+        "jacket": "#c53030",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "On yaşına giren herkese ömür boyu sadece tek bir dilek hakkı verilen bir şehirde doğuyorsun.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "genis",
+        "aksiyon": "kalabalik",
+        "expr1": "awe",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": "1 DİLEK",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Arkadaşların hemen bir çanta dolusu altın, lüks ev veya şöhret diliyor.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "kaydir",
+        "aksiyon": "karsilikli",
+        "expr1": "nervous",
+        "expr2": "grin",
+        "prop1": "phone",
+        "balon": "$$$",
+        "efekt": "hop",
+        "hava": "dolu"
+      },
+      {
+        "metin": "Sen ise tek dilek hakkınla kimsenin aklına gelmeyen bir şey istiyorsun: başkalarının yarım bıraktığı dilekleri tamamlayabilmek.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "smile",
+        "expr2": "dazed",
+        "prop1": "shrug",
+        "balon": "?!",
+        "efekt": "parilti",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "İlk başta herkes seninle dalga geçiyor, çünkü dileğini boşa harcadığını sanıyorlar.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "kalabalik",
+        "expr1": "nervous",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": "HA HA!",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Ama altın isteyenler parayı kaybedince, şöhret isteyenler yalnız kalınca tek çareleri sen oluyorsun.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "kaydir",
+        "aksiyon": "yuru",
+        "expr1": "grin",
+        "expr2": "shock",
+        "prop1": null,
+        "balon": "!",
+        "efekt": "damga",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Bir ay içinde bütün şehir senin kapında sıraya giriyor. Sen tek bir dilek hakkın olsa ne dilerdin?",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "awe",
+        "prop1": "dance",
+        "balon": "?",
+        "efekt": "parilti",
+        "hava": "dolu"
+      }
+    ],
+    "kapakSatir": "~ÖMRÜNDE TEK 1 DİLEK HAKKI / #SEN NE DİLERDİN?",
+    "meta": {
+      "baslik": "Hayatında Sadece Tek Bir Dilek Hakkın Olan Şehirde Doğuyorsun! ✨",
+      "aciklama": "Herkes para ve şöhret dilerken sen bambaşka bir şey diledin ve bütün şehri kurtardın! Tek dilek hakkın olsa ne dilerdin?\n\n#tersevren #dilek #3danimasyon #hikaye",
+      "etiketler": [
+        "ters evren",
+        "dilek",
+        "3d animasyon",
+        "hikaye"
+      ]
+    }
   }
 ]
