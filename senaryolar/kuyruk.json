@@ -132,7 +132,7 @@
   {
     "tip": "short",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Herkesin şans puanının kafasının üstünde yazdığı bir sokaktasın",
     "set": "dukkan",
     "tabelalar": [
