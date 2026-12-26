@@ -55,7 +55,7 @@ jobs:
           UPLOAD_WEBHOOK_URL: ${{ secrets.UPLOAD_WEBHOOK_URL }}
         run: |
           mkdir -p cikti
-          ASSET=$(gh release view hazir-kuyruk --json assets --jq ".assets[].name" | grep -E "^auto-.*-${HEDEF_TIP}-.*\.mp4$" | sort | head -n1)
+          ASSET=$(gh release view hazir-kuyruk --json assets --jq ".assets[].name" | grep -E "^auto-.*-${HEDEF_TIP}[0-9]*-.*\.mp4$" | sort | head -n1)
           if [ -z "$ASSET" ]; then
             echo "Hazır kuyrukta '${HEDEF_TIP}' bulunamadı, herhangi bir hazır video aranıyor..."
             ASSET=$(gh release view hazir-kuyruk --json assets --jq ".assets[].name" | grep -E "\.mp4$" | sort | head -n1)

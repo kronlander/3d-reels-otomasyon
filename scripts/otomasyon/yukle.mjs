@@ -208,6 +208,7 @@ async function tiktokYukle() {
     });
     if (!tRes.ok) throw new Error(`TikTok OAuth hatası: ${await tRes.text()}`);
     const tData = await tRes.json();
+    if (!tData.access_token) throw new Error(`TikTok OAuth token alınamadı: ${JSON.stringify(tData)}`);
     token = tData.access_token;
   }
   if (!token) {
