@@ -137,11 +137,11 @@ async function webhookGonder() {
     }
   }
 
-  // Instagram Reels için herkese açık hızlı MP4 URL'si üret (öncelik: GitHub Public Release CDN -> litterbox -> tmpfiles)
+  // Instagram Reels için herkese açık hızlı MP4 + Kapak URL'si üret (öncelik: GitHub Public Release CDN -> litterbox -> tmpfiles)
   let videoUrl = "";
+  let kapakUrl = "";
   if (process.env.GH_TOKEN) {
     try {
-      spawnSync("gh", ["release", "view", "ig-cdn"], { cwd: KOK, stdio: "ignore" });
       const chk = spawnSync("gh", ["release", "view", "ig-cdn"], { cwd: KOK, stdio: "ignore" });
       if (chk.status !== 0) {
         spawnSync("gh", ["release", "create", "ig-cdn", "--title", "Instagram CDN", "--notes", "Geçici IG Reels bağlantıları"], { cwd: KOK, stdio: "ignore" });
@@ -152,6 +152,15 @@ async function webhookGonder() {
         const repoSlug = process.env.GITHUB_REPOSITORY || "kronlander/3d-reels-otomasyon";
         videoUrl = `https://github.com/${repoSlug}/releases/download/ig-cdn/${encodeURIComponent(assetName)}`;
         console.log(`[Webhook] Geçici Instagram Video URL (GitHub CDN): ${videoUrl}`);
+      }
+      if (fs.existsSync(kapakYol)) {
+        const upK = spawnSync("gh", ["release", "upload", "ig-cdn", kapakYol, "--clobber"], { cwd: KOK, stdio: "pipe" });
+        if (upK.status === 0) {
+          const kName = path.basename(kapakYol);
+          const repoSlug = process.env.GITHUB_REPOSITORY || "kronlander/3d-reels-otomasyon";
+          kapakUrl = `https://github.com/${repoSlug}/releases/download/ig-cdn/${encodeURIComponent(kName)}`;
+          console.log(`[Webhook] Kapak URL (GitHub CDN): ${kapakUrl}`);
+        }
       }
     } catch (e) {
       console.warn(`[Webhook] GitHub CDN URL hatası: ${e.message}`);
@@ -201,6 +210,7 @@ async function webhookGonder() {
   form.append("tip", String(meta.tip || "short"));
   form.append("dil", String(meta.dil || "tr"));
   form.append("videoUrl", videoUrl);
+  form.append("kapakUrl", kapakUrl);
   form.append("meta", JSON.stringify(meta));
   form.append("video", new Blob([fs.readFileSync(gonderilecekYol)], { type: "video/mp4" }), `${ad}.mp4`);
   if (fs.existsSync(kapakYol)) {
