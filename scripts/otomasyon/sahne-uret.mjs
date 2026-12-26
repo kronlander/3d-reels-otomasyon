@@ -37,7 +37,7 @@ const k1 = plan.karakterler?.[0] || {};
 const k2 = plan.karakterler?.[1] || {};
 const k1Hat = k1.hat && k1.hat !== "none" ? `hat: ${JSON.stringify(k1.hat)}, cap: ${JSON.stringify(k1.cap || "#e8443a")},` : "";
 const k2Hat = k2.hat && k2.hat !== "none" ? `hat: ${JSON.stringify(k2.hat)}, cap: ${JSON.stringify(k2.cap || "#e8443a")},` : "";
-const builds = ["default", "tall", "stocky", "slim"];
+const builds = ["adult", "stout", "kid"];
 const k1Build = builds[hash % builds.length];
 const k2Build = builds[(hash + 1) % builds.length];
 
@@ -53,7 +53,7 @@ export const { front, side } = kadro({
     pants: ${JSON.stringify(k1.pants || "#2a2a3a")},
     boots: "#2a2226",
     ${k1Hat}
-    build: ${JSON.stringify(k1Build === "default" ? undefined : k1Build)},
+    build: ${JSON.stringify(k1Build)},
     hair: "#3a2a20",
     skin: "#fff3e8",
   },
@@ -63,7 +63,7 @@ export const { front, side } = kadro({
     pants: ${JSON.stringify(k2.pants || "#2a2a3a")},
     boots: "#f4f1ea",
     ${k2Hat}
-    build: ${JSON.stringify(k2Build === "default" ? undefined : k2Build)},
+    build: ${JSON.stringify(k2Build)},
     hair: "#2a1e1e",
     skin: "#fff3e8",
   },
