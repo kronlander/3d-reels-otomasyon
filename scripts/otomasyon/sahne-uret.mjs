@@ -28,9 +28,11 @@ export const toplam = VIDEO.toplam;
 `
 );
 
-// 2. karakterler.ts
+// 2. karakterler.ts (hat: "none" yazılmaz, şapka yoksa alan eklenmez!)
 const k1 = plan.karakterler?.[0] || {};
 const k2 = plan.karakterler?.[1] || {};
+const k1Hat = k1.hat && k1.hat !== "none" ? `hat: ${JSON.stringify(k1.hat)}, cap: ${JSON.stringify(k1.cap || "#e8443a")},` : "";
+const k2Hat = k2.hat && k2.hat !== "none" ? `hat: ${JSON.stringify(k2.hat)}, cap: ${JSON.stringify(k2.cap || "#e8443a")},` : "";
 fs.writeFileSync(
   path.join(videoDir, "karakterler.ts"),
   `import { kadro } from "../../motor/kart";
@@ -42,8 +44,7 @@ export const { front, side } = kadro({
     tee: true,
     pants: ${JSON.stringify(k1.pants || "#2a2a3a")},
     boots: "#2a2226",
-    hat: ${JSON.stringify(k1.hat || "cap")},
-    cap: ${JSON.stringify(k1.cap || "#e8443a")},
+    ${k1Hat}
     hair: "#3a2a20",
     skin: "#fff3e8",
   },
@@ -52,7 +53,7 @@ export const { front, side } = kadro({
     tee: true,
     pants: ${JSON.stringify(k2.pants || "#2a2a3a")},
     boots: "#f4f1ea",
-    hat: ${JSON.stringify(k2.hat || "none")},
+    ${k2Hat}
     hair: "#2a1e1e",
     skin: "#fff3e8",
   },

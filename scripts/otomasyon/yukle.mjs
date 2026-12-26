@@ -218,29 +218,37 @@ async function tiktokYukle() {
   const videoSize = videoBytes.length;
   const title = `${String(meta.baslik || ad)} ${Array.isArray(meta.etiketler) ? meta.etiketler.map((t) => `#${t.replace(/\s+/g, "")}`).join(" ") : ""}`.slice(0, 150);
 
-  const initRes = await fetch("https://open.tiktokapis.com/v2/post/publish/video/init/", {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${token}`,
-      "Content-Type": "application/json; charset=UTF-8",
-    },
-    body: JSON.stringify({
-      post_info: {
-        title,
-        privacy_level: process.env.TT_PRIVACY || "PUBLIC_TO_EVERYONE",
-        disable_duet: false,
-        disable_comment: false,
-        disable_stitch: false,
+  const postInit = async (privacy) =>
+    fetch("https://open.tiktokapis.com/v2/post/publish/video/init/", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${token}`,
+        "Content-Type": "application/json; charset=UTF-8",
       },
-      source_info: {
-        source: "FILE_UPLOAD",
-        video_size: videoSize,
-        chunk_size: videoSize,
-        total_chunk_count: 1,
-      },
-    }),
-  });
-  if (!initRes.ok) throw new Error(`TikTok init HTTP ${initRes.status}: ${await initRes.text()}`);
+      body: JSON.stringify({
+        post_info: {
+          title,
+          privacy_level: privacy,
+          disable_duet: false,
+          disable_comment: false,
+          disable_stitch: false,
+        },
+        source_info: {
+          source: "FILE_UPLOAD",
+          video_size: videoSize,
+          chunk_size: videoSize,
+          total_chunk_count: 1,
+        },
+      }),
+    });
+
+  let initRes = await postInit(process.env.TT_PRIVACY || "PUBLIC_TO_EVERYONE");
+  if (!initRes.ok) {
+    const errTxt = await initRes.text();
+    console.warn(`[TikTok] PUBLIC_TO_EVERYONE reddedildi (${initRes.status}): ${errTxt} -> SELF_ONLY deneniyor...`);
+    initRes = await postInit("SELF_ONLY");
+    if (!initRes.ok) throw new Error(`TikTok init HTTP ${initRes.status}: ${await initRes.text()}`);
+  }
   const initData = await initRes.json();
   const uploadUrl = initData?.data?.upload_url;
   if (!uploadUrl) throw new Error(`TikTok upload_url alınamadı: ${JSON.stringify(initData)}`);
@@ -257,6 +265,6 @@ async function tiktokYukle() {
   console.log(`[TikTok] Yüklendi (publish_id: ${initData?.data?.publish_id})`);
 }
 
-await youtubeYukle();
-await tiktokYukle();
-await webhookGonder();
+try { await youtubeYukle(); } catch (e) { console.error("[YouTube HATA]", e.message); }
+try { await webhookGonder(); } catch (e) { console.error("[Webhook HATA]", e.message); }
+try { await tiktokYukle(); } catch (e) { console.error("[TikTok HATA]", e.message); }
