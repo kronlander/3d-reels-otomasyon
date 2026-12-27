@@ -366,7 +366,7 @@
   {
     "tip": "short",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Gülümseyenlerin her şeyi bedava aldığı bir sokakta yaşıyorsun",
     "set": "dukkan",
     "tabelalar": [
@@ -613,7 +613,7 @@
   {
     "tip": "video",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Herkesin ömrünü parayla alıp satabildiği bir şehirde doğuyorsun",
     "set": "dukkan",
     "tabelalar": [
@@ -833,7 +833,7 @@
   {
     "tip": "short",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Herkesin uyku süresinin alnında yazdığı bir şehirde doğuyorsun",
     "set": "dukkan",
     "tabelalar": [
@@ -936,7 +936,7 @@
   {
     "tip": "short",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Attığın her adımın sana para kazandırdığı ama durursan sıfırlandığı şehir",
     "set": "ev",
     "tabelalar": [
