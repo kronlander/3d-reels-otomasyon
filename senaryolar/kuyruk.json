@@ -1356,5 +1356,417 @@
         "hikaye"
       ]
     }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Herkesin gün içinde yaptığı iyilik kadar para kazandığı şehir",
+    "set": "dukkan",
+    "tabelalar": [
+      "İYİLİK",
+      "BANKA",
+      "PAZAR"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#3182ce",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#ecc94b"
+      },
+      {
+        "jacket": "#e53e3e",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Yaptığın her iyilik kadar hesabına para yatan bir şehirde doğuyorsun.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "genis",
+        "aksiyon": "kalabalik",
+        "expr1": "awe",
+        "expr2": "smile",
+        "prop1": null,
+        "balon": "+50 TL",
+        "efekt": "pat",
+        "hava": "neseli"
+      },
+      {
+        "metin": "Ama tek bir kural var: iyiliği gösteriş için yaparsan paran siliniyor.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "kaydir",
+        "aksiyon": "yuru",
+        "expr1": "nervous",
+        "expr2": "stern",
+        "prop1": "phone",
+        "balon": "GİZLİ",
+        "efekt": "hop",
+        "hava": "merak"
+      },
+      {
+        "metin": "Herkes kamerasını açıp video çektiği için kimsenin parası yatmıyor.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "kalabalik",
+        "expr1": "dazed",
+        "expr2": "grin",
+        "prop1": "phone",
+        "balon": "0 TL",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Sen ise kimse görmeden yaşlı komşunun kapısına her gece ekmek bırakıyorsun.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "smile",
+        "expr2": "awe",
+        "prop1": null,
+        "balon": "EKMEK",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Sabah hesabına baktığında şehrin en zengini olduğunu görüyorsun. Sen gizli bir iyilik yapar mıydın?",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "shock",
+        "prop1": "dance",
+        "balon": "$$$",
+        "efekt": "damga",
+        "hava": "dolu"
+      }
+    ],
+    "kapakSatir": "~GÖSTERİŞ YAPARSAN SİLİNİR / #GİZLİ İYİLİK ŞEHRİ",
+    "meta": {
+      "baslik": "Yaptığın İyilik Kadar Para Kazandığın Şehirde Doğuyorsun! 💰 #shorts",
+      "aciklama": "Kamera açıp iyilik yapanların parası silinirken kimse görmeden yardım eden tek kişi milyoner oldu! Sen yapar mıydın?\n\n#tersevren #iyilik #3danimasyon #shorts #keşfet",
+      "etiketler": [
+        "ters evren",
+        "iyilik",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Herkesin yılda sadece bir kez ağlayabildiği şehir",
+    "set": "ev",
+    "tabelalar": [
+      "EV",
+      "DUYGU",
+      "SOKAK"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#805ad5",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#2b6cb0"
+      },
+      {
+        "jacket": "#dd6b20",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Ömrün boyunca sadece üç kez ağlayabildiğin bir şehirde doğuyorsun.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "genis",
+        "aksiyon": "kalabalik",
+        "expr1": "nervous",
+        "expr2": "neutral",
+        "prop1": null,
+        "balon": "3 HAK",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "İnsanlar küçük şeylere üzülüp haklarını erken yaşta bitiriyor.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "kaydir",
+        "aksiyon": "karsilikli",
+        "expr1": "dazed",
+        "expr2": "nervous",
+        "prop1": "shrug",
+        "balon": "0 KALDI",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Sen ise yirmi beş yaşına kadar hiç ağlamıyorsun ve herkes sana taş kalpli diyor.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "yakin",
+        "aksiyon": "yuru",
+        "expr1": "stern",
+        "expr2": "stern",
+        "prop1": null,
+        "balon": "TAŞ KALP",
+        "efekt": "tik",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "Bir gün en yakın arkadaşın ağır bir kaza geçiriyor ama kimsenin hakkı kalmamış.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "shock",
+        "expr2": "dazed",
+        "prop1": "phone",
+        "balon": "?!",
+        "efekt": "zil",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Senin döktüğün tek bir damla gözyaşı onu kurtarıyor. Duygularını ne için saklardın?",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "smile",
+        "expr2": "awe",
+        "prop1": null,
+        "balon": "!",
+        "efekt": "parilti",
+        "hava": "parlak"
+      }
+    ],
+    "kapakSatir": "~ÖMRÜNDE SADECE 3 KEZ / #AĞLAMA HAKKIN VAR",
+    "meta": {
+      "baslik": "Ömründe Sadece 3 Kez Ağlayabildiğin Şehirde Doğuyorsun! 😢 #shorts",
+      "aciklama": "Herkes hakkını erken bitirdiği için ona taş kalpli dediler ama tek gözyaşı her şeyi kurtardı! Sen ne için saklardın?\n\n#tersevren #duygu #3danimasyon #shorts #keşfet",
+      "etiketler": [
+        "ters evren",
+        "duygusal",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Herkesin telefonundaki son şarj yüzdesinin ömrünü gösterdiği dünya",
+    "set": "dukkan",
+    "tabelalar": [
+      "ŞARJ",
+      "PAZAR",
+      "BÜFE"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#2c7a7b",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#e53e3e"
+      },
+      {
+        "jacket": "#c53030",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Telefonunun şarj yüzdesi kadar enerjin olduğu bir şehirde yaşıyorsun.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "genis",
+        "aksiyon": "kalabalik",
+        "expr1": "awe",
+        "expr2": "grin",
+        "prop1": "phone",
+        "balon": "%100",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Zenginler yanlarında dev powerbank taşırken senin telefonun sadece yüzde beş.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "nervous",
+        "expr2": "grin",
+        "prop1": "phone",
+        "balon": "%5",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Bir gün şehirde büyük bir elektrik kesintisi oluyor ve kimse şarj edemiyor.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "kaydir",
+        "aksiyon": "kalabalik",
+        "expr1": "shock",
+        "expr2": "shock",
+        "prop1": "phone",
+        "balon": "KESİNTİ!",
+        "efekt": "zil",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Herkesin telefonu kapanırken senin elindeki eski tuşlu telefon hâlâ yüzde beş!",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "grin",
+        "expr2": "dazed",
+        "prop1": "phone",
+        "balon": "HÂLÂ %5",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Bütün hafta ayakta kalan tek kişi sen oluyorsun. Eski eşyalar bazen hayat kurtarır!",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "awe",
+        "prop1": "dance",
+        "balon": "!",
+        "efekt": "damga",
+        "hava": "dolu"
+      }
+    ],
+    "kapakSatir": "~TELEFONUN ŞARJI BİTERSE / #ENERJİN DE BİTİYOR",
+    "meta": {
+      "baslik": "Telefon Şarjın Kadar Enerjin Olduğu Şehirde Doğuyorsun! 🔋 #shorts",
+      "aciklama": "Şehirde elektrik kesilince herkesin son model telefonu kapandı ama elindeki eski tuşlu telefon onu kurtardı! Senin şarjın şu an kaç?\n\n#tersevren #teknoloji #3danimasyon #shorts #keşfet",
+      "etiketler": [
+        "ters evren",
+        "şarj",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Herkesin gelecekten gelen tek bir mesaj aldığı sabah",
+    "set": "ev",
+    "tabelalar": [
+      "EV",
+      "MESAJ",
+      "SOKAK"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#2b6cb0",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#38a169"
+      },
+      {
+        "jacket": "#805ad5",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Her sabah on yıl sonraki halinden tek bir kısa mesaj aldığın bir şehirde yaşıyorsun.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "genis",
+        "aksiyon": "yuru",
+        "expr1": "awe",
+        "expr2": "neutral",
+        "prop1": "phone",
+        "balon": "1 MESAJ",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Herkes gelecekteki kendine hisse senedi ve piyango numarası soruyor.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "kaydir",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "grin",
+        "prop1": "phone",
+        "balon": "$$$",
+        "efekt": "hop",
+        "hava": "neseli"
+      },
+      {
+        "metin": "Ama bu sabah senin telefonuna sadece üç kelimelik bir uyarı geliyor: bugün dışarı çıkma.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "shock",
+        "expr2": "nervous",
+        "prop1": "phone",
+        "balon": "ÇIKMA!",
+        "efekt": "zil",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Arkadaşların seninle dalga geçip sokağa çıkıyor ama sen evde kalıyorsun.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "nervous",
+        "expr2": "grin",
+        "prop1": "shrug",
+        "balon": "HA HA!",
+        "efekt": "bozul",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "Bir saat sonra sokakta dev bir su borusu patlıyor ve tek kuru kalan sen oluyorsun! Gelecekten kendine ne sorardın?",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "dazed",
+        "prop1": "dance",
+        "balon": "?",
+        "efekt": "damga",
+        "hava": "parlak"
+      }
+    ],
+    "kapakSatir": "~10 YIL SONRAKİ HALİNDEN / #TEK BİR MESAJ GELDİ",
+    "meta": {
+      "baslik": "Gelecekteki Halinden Her Sabah Mesaj Aldığın Şehirde Doğuyorsun! 📱 #shorts",
+      "aciklama": "Herkes gelecekten para tüyosu beklerken ona sadece tek bir uyarı geldi! Gelecekteki haline ne sorardın? Yoruma yaz!\n\n#tersevren #gelecek #3danimasyon #shorts #keşfet",
+      "etiketler": [
+        "ters evren",
+        "gelecek",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
+    }
   }
 ]
