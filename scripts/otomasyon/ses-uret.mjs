@@ -15,9 +15,9 @@ const senaryoDir = path.join(KOK, "senaryolar", ad);
 fs.mkdirSync(senaryoDir, { recursive: true });
 
 const ELEVEN_VOICES = {
-  narrator: process.env.ELEVEN_VOICE_NARRATOR || "pNInz6obpgDQGcFmaJgB", // Adam (premade)
-  char1: process.env.ELEVEN_VOICE_CHAR1 || "EXAVITQu4vr4xnSDxMaL",       // Sarah (premade)
-  char2: process.env.ELEVEN_VOICE_CHAR2 || "ErXwobaYiN019PkySvjV",       // Antoni (premade, works on free tier)
+  narrator: process.env.ELEVEN_VOICE_NARRATOR || "TX3LPaxmHKxFdv7VOQHJ", // Liam - Energetic Social Media Creator
+  char1: process.env.ELEVEN_VOICE_CHAR1 || "FGY2WhTYpPnrIDTdsKH5",       // Laura - Enthusiast Social Media
+  char2: process.env.ELEVEN_VOICE_CHAR2 || "IKne3meq5aSn9XLyUdCD",       // Charlie - Deep, Confident, Energetic
 };
 
 const GEMINI_VOICES = {
@@ -50,8 +50,9 @@ async function elevenTts(text, voiceId, outMp3) {
     },
     body: JSON.stringify({
       text,
-      model_id: process.env.ELEVEN_MODEL || "eleven_multilingual_v2",
-      voice_settings: { stability: 0.45, similarity_boost: 0.78, style: 0.35, use_speaker_boost: true },
+      model_id: process.env.ELEVEN_MODEL || "eleven_turbo_v2_5",
+      ...(dil === "tr" ? { language_code: "tr" } : {}),
+      voice_settings: { stability: 0.42, similarity_boost: 0.80, style: 0.45, speed: 1.08, use_speaker_boost: true },
     }),
   });
   if (!res.ok) throw new Error(`ElevenLabs HTTP ${res.status}: ${await res.text()}`);
