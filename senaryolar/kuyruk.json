@@ -730,7 +730,7 @@
   {
     "tip": "video",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Kafanın üstünde gelecekteki mesleğinin yazdığı bir okul",
     "set": "dukkan",
     "tabelalar": [
@@ -1039,7 +1039,7 @@
   {
     "tip": "short",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Herkesin gerçek yaşının değil zeka yaşının kafasında yazdığı okul",
     "set": "dukkan",
     "tabelalar": [
@@ -1142,7 +1142,7 @@
   {
     "tip": "short",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Duyguların renk olarak havada göründüğü sokak",
     "set": "ev",
     "tabelalar": [
@@ -1360,7 +1360,7 @@
   {
     "tip": "short",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Herkesin gün içinde yaptığı iyilik kadar para kazandığı şehir",
     "set": "dukkan",
     "tabelalar": [
