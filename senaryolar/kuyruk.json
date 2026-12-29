@@ -1245,7 +1245,7 @@
   {
     "tip": "video",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Herkesin günde tek bir dilek hakkı olan şehirde kimsenin istemediği dilek",
     "set": "dukkan",
     "tabelalar": [
@@ -1463,7 +1463,7 @@
   {
     "tip": "short",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Herkesin yılda sadece bir kez ağlayabildiği şehir",
     "set": "ev",
     "tabelalar": [
@@ -1566,7 +1566,7 @@
   {
     "tip": "short",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Herkesin telefonundaki son şarj yüzdesinin ömrünü gösterdiği dünya",
     "set": "dukkan",
     "tabelalar": [
@@ -1669,7 +1669,7 @@
   {
     "tip": "short",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Herkesin gelecekten gelen tek bir mesaj aldığı sabah",
     "set": "ev",
     "tabelalar": [
