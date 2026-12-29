@@ -93,9 +93,9 @@ Viral Yapı Kuralları:
 1. "Sen" diliyle başla: garip bir dünya/şehir kuralı koy (ör: "Herkesin kafasının üstünde şans puanı yazan bir şehirde doğuyorsun...").
 2. Ana karakter (sen) en düşük/en garip/en işe yaramaz görünen özelliği seçsin ya da kuralın kurbanı olsun; etraftakiler gülsün.
 3. Tam sonunda o "işe yaramaz" özelliğin aslında en güçlü şey olduğu ortaya çıksın (ters köşe!).
-4. Son cümlede yorum attıran tek soru sor ("Sen olsan hangisini seçerdin?").
+4. Son cümlede herkesi tartışmaya çekecek net bir seçim sorusu sor ve "Yoruma yaz!" de (ör: "Sen olsan bir milyon lirayı mı seçerdin yoksa zamanı geri almayı mı? Yoruma yaz!").
 5. Her çekimde 3 farklı ses rolünden biri kullanılabilir: "narrator" (anlatıcı), "char1" (ana karakter), "char2" (rakip/kalabalık).
-6. Sayıları okunuşuyla yaz (ör: "yüz kelime", "sıfır puan"). Set olarak yalnızca "dukkan" veya "ev" seç.
+6. Sayıları okunuşuyla yaz (ör: "yüz kelime", "sıfır puan"). Set olarak "ofis", "ev_ic" veya "dukkan" seç.
 
 JSON Şeması (kesinlikle bu alanları döndür):
 {

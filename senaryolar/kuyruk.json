@@ -1768,5 +1768,855 @@
         "keşfet"
       ]
     }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "On milyon lira mı yoksa beş yıl geriye gitmek mi",
+    "set": "ofis",
+    "tabelalar": [
+      "SEÇİM",
+      "OFİS",
+      "ZAMAN"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#2b6cb0",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#ecc94b"
+      },
+      {
+        "jacket": "#e53e3e",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Masanda iki buton var: biri hemen on milyon lira veriyor, diğeri seni beş yıl geriye götürüyor.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "genis",
+        "aksiyon": "karsilikli",
+        "expr1": "shock",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": "2 BUTON",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Ofisteki herkes hiç düşünmeden on milyon liraya basıyor.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "kaydir",
+        "aksiyon": "kalabalik",
+        "expr1": "nervous",
+        "expr2": "grin",
+        "prop1": "phone",
+        "balon": "10 MİLYON!",
+        "efekt": "hop",
+        "hava": "dolu"
+      },
+      {
+        "metin": "Beş yıl geriye gitsen ne olacak, yine aynı hataları yaparsın!",
+        "ses": "char2",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "smile",
+        "expr2": "grin",
+        "prop1": "shrug",
+        "balon": "HA HA!",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Sen ise beş yıl geriye basıyorsun ve cebindeki tüm bugünkü bilgileri yanında götürüyorsun.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "yuru",
+        "expr1": "grin",
+        "expr2": "shock",
+        "prop1": null,
+        "balon": "5 YIL GERİ!",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Bir yılda on milyonu değil yüz milyonu kazanıyorsun! Peki sen hangisine basardın? Yoruma yaz!",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "awe",
+        "prop1": "dance",
+        "balon": "A MI B Mİ?",
+        "efekt": "damga",
+        "hava": "neseli"
+      }
+    ],
+    "kapakSatir": "~10 MİLYON TL Mİ / #5 YIL GERİ GİTMEK Mİ?",
+    "meta": {
+      "baslik": "10 Milyon TL mi, Yoksa 5 Yıl Geri Gitmek mi? Hangisini Seçersin? 🤔 #shorts",
+      "aciklama": "Biri hemen 10 milyon TL veriyor, diğeri tüm hafızanla 5 yıl geriye götürüyor! Sen olsan hangisine basardın? Yoruma A veya B yaz!\n\n#seçim #tersevren #3danimasyon #shorts #keşfet",
+      "etiketler": [
+        "seçim",
+        "ters evren",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Herkesin düşüncelerini duyabildiğin ama kimseye söyleyemediğin ev",
+    "set": "ev_ic",
+    "tabelalar": [
+      "EV",
+      "ZİHİN",
+      "SALON"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#805ad5",
+        "pants": "#1a202c",
+        "hat": "none"
+      },
+      {
+        "jacket": "#dd6b20",
+        "pants": "#2d3748",
+        "hat": "cap",
+        "cap": "#2b6cb0"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Sabah uyandığında etrafındaki herkesin aklından geçenleri duymaya başlıyorsun.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "genis",
+        "aksiyon": "yuru",
+        "expr1": "shock",
+        "expr2": "neutral",
+        "prop1": null,
+        "balon": "ZİHİN OKUMA",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Sana gülümseyen yakın arkadaşının içinden aslında seninle alay ettiğini duyuyorsun.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "nervous",
+        "expr2": "grin",
+        "prop1": "phone",
+        "balon": "SAHTE!",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Harika görünüyorsun dostum, her şey çok güzel!",
+        "ses": "char2",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "dazed",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": "YALAN!",
+        "efekt": "tik",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "Bunun bir hediye değil lanet olduğunu anladığın an gerçek dostunu buluyorsun.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "kaydir",
+        "aksiyon": "karsilikli",
+        "expr1": "smile",
+        "expr2": "awe",
+        "prop1": null,
+        "balon": "GERÇEK!",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Sen insanların aklından geçenleri gerçekten duymak ister miydin? Evet veya hayır, yoruma yaz!",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "smile",
+        "expr2": "smile",
+        "prop1": "shrug",
+        "balon": "EVET/HAYIR?",
+        "efekt": "hop",
+        "hava": "neseli"
+      }
+    ],
+    "kapakSatir": "~HERKESİN AKLINI OKUSAN / #KALBİN DAYANIR MIYDI?",
+    "meta": {
+      "baslik": "Herkesin Aklından Geçenleri Duyabilsen İster miydin? 🧠 #shorts",
+      "aciklama": "Yüzüne gülenlerin içinden geçenleri duymaya başlasan ne yapardın? İster miydin yoksa istemez miydin? Yoruma yaz!\n\n#zihinokuma #psikoloji #3danimasyon #shorts #keşfet",
+      "etiketler": [
+        "zihin okuma",
+        "psikoloji",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Sokakta herkesin sadece beş saniyelik hafızası olduğu gün",
+    "set": "dukkan",
+    "tabelalar": [
+      "UNUT",
+      "MARKET",
+      "BÜFE"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#38a169",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#e53e3e"
+      },
+      {
+        "jacket": "#3182ce",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Bütün şehrin hafızasının her beş saniyede bir sıfırlandığı bir günde uyanıyorsun.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "genis",
+        "aksiyon": "kalabalik",
+        "expr1": "shock",
+        "expr2": "dazed",
+        "prop1": null,
+        "balon": "5 SANİYE!",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "İnsanlar dükkana ne almaya geldiklerini bile iki adımda unutuyor.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "kaydir",
+        "aksiyon": "yuru",
+        "expr1": "grin",
+        "expr2": "dazed",
+        "prop1": "shrug",
+        "balon": "BEN KİMİM?",
+        "efekt": "hop",
+        "hava": "neseli"
+      },
+      {
+        "metin": "Ama sadece senin hafızan silinmemiş ve her şeyi hatırlıyorsun.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "grin",
+        "expr2": "neutral",
+        "prop1": "phone",
+        "balon": "TEK BEN!",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Eline bir defter alıp insanlara kim olduklarını ve ev adreslerini hatırlatmaya başlıyorsun.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "kalabalik",
+        "expr1": "smile",
+        "expr2": "awe",
+        "prop1": null,
+        "balon": "KAHRAMAN!",
+        "efekt": "damga",
+        "hava": "dolu"
+      },
+      {
+        "metin": "Böyle bir günde ilk yapacağın şey ne olurdu? Dürüstçe yoruma yaz!",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "smile",
+        "prop1": "dance",
+        "balon": "YORUMA YAZ!",
+        "efekt": "hop",
+        "hava": "neseli"
+      }
+    ],
+    "kapakSatir": "~HERKES 5 SANİYEDE UNUTUYOR / #SEN İLK NE YAPARDIN?",
+    "meta": {
+      "baslik": "Bütün Şehrin Hafızası 5 Saniyede Silinse İlk Ne Yapardın? 🤯 #shorts",
+      "aciklama": "Herkes 5 saniyede her şeyi unuturken sadece senin hafızan yerinde! Böyle bir günde ilk ne yapardın? Yoruma yaz!\n\n#tersevren #eğlence #3danimasyon #shorts #keşfet",
+      "etiketler": [
+        "ters evren",
+        "hafıza",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Patronun sadece yirmi dört saatliğine seninle yer değiştirdiği ofis",
+    "set": "ofis",
+    "tabelalar": [
+      "PATRON",
+      "OFİS",
+      "MAAŞ"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#dd6b20",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#2b6cb0"
+      },
+      {
+        "jacket": "#4a5568",
+        "pants": "#1a202c"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Sabah ofise girdiğinde patronun gelip koltuğunu bir günlüğüne sana veriyor.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "genis",
+        "aksiyon": "yuru",
+        "expr1": "shock",
+        "expr2": "smile",
+        "prop1": null,
+        "balon": "1 GÜN PATRON",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Yirmi dört saat boyunca ne istersen imzalayabilirsin, tek bir kural yok!",
+        "ses": "char2",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "grin",
+        "expr2": "grin",
+        "prop1": "shrug",
+        "balon": "İMZALA!",
+        "efekt": "hop",
+        "hava": "neseli"
+      },
+      {
+        "metin": "Herkes senin kendi maaşını on katına çıkaracağını sanıyor.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "kaydir",
+        "aksiyon": "kalabalik",
+        "expr1": "smile",
+        "expr2": "awe",
+        "prop1": "phone",
+        "balon": "ZAM?!",
+        "efekt": "tik",
+        "hava": "dolu"
+      },
+      {
+        "metin": "Sen ise bütün çalışanlara cuma gününü tatil yapıp öğle yemeğini ücretsiz yapıyorsun.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "shock",
+        "prop1": "dance",
+        "balon": "TATİL!",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Ertesi gün patron seni şirkete ortak yapıyor! Sen bir gün patron olsan ilk kararın ne olurdu? Yoruma yaz!",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "awe",
+        "prop1": "dance",
+        "balon": "YORUMA YAZ!",
+        "efekt": "damga",
+        "hava": "dolu"
+      }
+    ],
+    "kapakSatir": "~1 GÜNLÜĞÜNE PATRON OLSAN / #İLK KARARIN NE OLURDU?",
+    "meta": {
+      "baslik": "Patronun 1 Günlüğüne Koltuğunu Sana Verse İlk Ne Yapardın? 💼 #shorts",
+      "aciklama": "24 saat boyunca şirketin tek patronu sensin! Kendi maaşına zam mı yapardın yoksa başka bir şey mi? Yoruma yaz!\n\n#işhayatı #patron #3danimasyon #shorts #keşfet",
+      "etiketler": [
+        "patron",
+        "ofis",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Her söylediğinin tam tersinin gerçekleştiği şanssız gün",
+    "set": "ev_ic",
+    "tabelalar": [
+      "EV",
+      "TERS",
+      "SALON"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#c53030",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#ecc94b"
+      },
+      {
+        "jacket": "#2c7a7b",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Söylediğin her cümlenin tam tersinin gerçek olduğu bir günde uyanıyorsun.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "genis",
+        "aksiyon": "yuru",
+        "expr1": "shock",
+        "expr2": "neutral",
+        "prop1": null,
+        "balon": "TAM TERSİ!",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Bugün hava çok güzel dediğin an dışarıda fırtına kopuyor.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "kaydir",
+        "aksiyon": "karsilikli",
+        "expr1": "dazed",
+        "expr2": "shock",
+        "prop1": "phone",
+        "balon": "FIRTINA!",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Kuralı çözdüğün an gülümseyip tek bir cümle kuruyorsun.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "grin",
+        "expr2": "nervous",
+        "prop1": null,
+        "balon": "AKILLICA!",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Ben hayatımda asla zengin olamayacağım!",
+        "ses": "char1",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "grin",
+        "expr2": "shock",
+        "prop1": "dance",
+        "balon": "$$$",
+        "efekt": "damga",
+        "hava": "dolu"
+      },
+      {
+        "metin": "Böyle bir günde sen tek cümleyle ne söylerdin? En yaratıcı cevabı yoruma yaz!",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "awe",
+        "prop1": "shrug",
+        "balon": "YORUMA YAZ!",
+        "efekt": "hop",
+        "hava": "neseli"
+      }
+    ],
+    "kapakSatir": "~NE SÖYLERSEN TAM TERSİ OLUYOR / #SEN NE DERDİN?",
+    "meta": {
+      "baslik": "Söylediğin Her Şeyin Tam Tersinin Gerçek Olduğu Gün! 😂 #shorts",
+      "aciklama": "Ne dersen tam tersi oluyor! Kuralı çözen genç tek cümleyle milyoner oldu. Sen olsan ne söylerdin? Yoruma yaz!\n\n#tersevren #komik #3danimasyon #shorts #keşfet",
+      "etiketler": [
+        "ters evren",
+        "komik",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Sokaktaki herkesin sadece emojilerle konuşabildiği şehir",
+    "set": "dukkan",
+    "tabelalar": [
+      "EMOJİ",
+      "KAFE",
+      "PAZAR"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#2b6cb0",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#38a169"
+      },
+      {
+        "jacket": "#dd6b20",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "İnsanların ağzından kelimeler yerine sadece emojilerin çıktığı bir şehirde yaşıyorsun.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "genis",
+        "aksiyon": "kalabalik",
+        "expr1": "awe",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": "😀🔥❤️",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Kimse derdini tam anlatamıyor, sokakta herkes birbirine el işareti yapıyor.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "kaydir",
+        "aksiyon": "karsilikli",
+        "expr1": "nervous",
+        "expr2": "dazed",
+        "prop1": "shrug",
+        "balon": "🤷‍♂️❓",
+        "efekt": "hop",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Ama sen cebinden çıkardığın bir kalemle kağıda yazı yazmayı akıl ediyorsun.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "yuru",
+        "expr1": "smile",
+        "expr2": "shock",
+        "prop1": "phone",
+        "balon": "YAZI!",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Bütün şehir mesajlarını yazdırabilmek için senin önünde sıraya giriyor.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "awe",
+        "prop1": "dance",
+        "balon": "SIRADA!",
+        "efekt": "damga",
+        "hava": "dolu"
+      },
+      {
+        "metin": "Tek bir emojiyle kendini anlatman gerekse hangisini seçerdin? Yoruma o emojiyi bırak!",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "genis",
+        "aksiyon": "karsilikli",
+        "expr1": "grin",
+        "expr2": "smile",
+        "prop1": null,
+        "balon": "EMOJİ AT!",
+        "efekt": "hop",
+        "hava": "neseli"
+      }
+    ],
+    "kapakSatir": "~SADECE EMOJİYLE KONUŞSAN / #HANGİSİNİ SEÇERDİN?",
+    "meta": {
+      "baslik": "Sadece Emojilerle Konuşabildiğin Bir Şehirde Doğuyorsun! 😂 #shorts",
+      "aciklama": "Kendini tek bir emojiyle anlatman gerekse hangisini seçerdin? Yorumlara sadece o emojiyi bırak!\n\n#emoji #tersevren #3danimasyon #shorts #keşfet",
+      "etiketler": [
+        "emoji",
+        "ters evren",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
+    }
+  },
+  {
+    "tip": "video",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Ofiste herkesin gizli maaşının kapıda yazdığı gün",
+    "set": "ofis",
+    "tabelalar": [
+      "MAAŞ",
+      "OFİS",
+      "ŞİRKET"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#2b6cb0",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#e53e3e"
+      },
+      {
+        "jacket": "#805ad5",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Sabah ofise geldiğinde herkesin aldığı gerçek maaşın kafasının üstünde yazdığını görüyorsun.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "genis",
+        "aksiyon": "kalabalik",
+        "expr1": "shock",
+        "expr2": "nervous",
+        "prop1": null,
+        "balon": "MAAŞ!",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "En çok çalışan stajyerin üstünde asgari ücret yazarken, hiçbir iş yapmayan müdürün üstünde on katı yazıyor.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "kaydir",
+        "aksiyon": "karsilikli",
+        "expr1": "dazed",
+        "expr2": "stern",
+        "prop1": "phone",
+        "balon": "10X FARK!",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Bütün ofis birbirine giriyor ve kimse masasına oturmak istemiyor.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "kalabalik",
+        "expr1": "nervous",
+        "expr2": "shock",
+        "prop1": "shrug",
+        "balon": "KRİZ!",
+        "efekt": "zil",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Patron ise panik içinde odaya girip herkesin gözü önünde yeni bir kural açıklıyor.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "yuru",
+        "expr1": "awe",
+        "expr2": "nervous",
+        "prop1": null,
+        "balon": "YENİ KURAL",
+        "efekt": "damga",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "Bundan sonra kim ne kadar üretirse o kadar kazanacak!",
+        "ses": "char2",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "grin",
+        "expr2": "smile",
+        "prop1": null,
+        "balon": "ADALET!",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Bir ay sonra şirketin geliri üçe katlanıyor. Sence maaşlar herkese açık olmalı mı? Yoruma yaz!",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "awe",
+        "prop1": "dance",
+        "balon": "YORUMA YAZ!",
+        "efekt": "hop",
+        "hava": "dolu"
+      }
+    ],
+    "kapakSatir": "~OFİSTE HERKESİN MAAŞI / #KAFASINDA YAZARSA NE OLUR?",
+    "meta": {
+      "baslik": "Ofiste Herkesin Gerçek Maaşı Kafasında Yazsaydı Ne Olurdu? 💸",
+      "aciklama": "En çok çalışanla en az çalışanın maaşı bir sabah herkesin gözü önüne serildi! Sence iş yerinde maaşlar şeffaf olmalı mı? Yoruma yaz!\n\n#ofis #maaş #işhayatı #3danimasyon #hikaye",
+      "etiketler": [
+        "ofis",
+        "maaş",
+        "iş hayatı",
+        "3d animasyon",
+        "hikaye"
+      ]
+    }
+  },
+  {
+    "tip": "video",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Gece yarısı kapına bırakılan gizemli kasa ve içindeki iki seçenek",
+    "set": "ev_ic",
+    "tabelalar": [
+      "EV",
+      "KASA",
+      "GECE"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#38a169",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#ecc94b"
+      },
+      {
+        "jacket": "#dd6b20",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Gece yarısı salonunun ortasında kilitli bir kasa ve üstünde iki seçenekli bir not buluyorsun.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "genis",
+        "aksiyon": "yuru",
+        "expr1": "shock",
+        "expr2": "neutral",
+        "prop1": null,
+        "balon": "KASA!",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Notta şöyle yazıyor: kasayı açarsan bir milyon dolar alırsın ama en yakın arkadaşın şehri terk eder.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "nervous",
+        "expr2": "dazed",
+        "prop1": "phone",
+        "balon": "1M $ vs DOST",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Açmazsan paran olmaz ama dostun hep yanında kalır.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "dazed",
+        "expr2": "smile",
+        "prop1": "shrug",
+        "balon": "?!",
+        "efekt": "tik",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "Tam anahtarı çevirecekken kapı çalıyor ve içeri en yakın arkadaşın giriyor.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "kaydir",
+        "aksiyon": "yuru",
+        "expr1": "shock",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": "KAPI!",
+        "efekt": "zil",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Sen kasayı açmadan ona geri veriyorsun ve kasanın aslında boş bir dostluk testi olduğu ortaya çıkıyor.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "awe",
+        "prop1": "dance",
+        "balon": "TESTTİ!",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Peki sen bu testi geçer miydin, yoksa kasayı açar mıydın? Dürüstçe yoruma yaz!",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "genis",
+        "aksiyon": "karsilikli",
+        "expr1": "smile",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": "YORUMA YAZ!",
+        "efekt": "hop",
+        "hava": "neseli"
+      }
+    ],
+    "kapakSatir": "~1 MİLYON DOLAR MI / #EN YAKIN ARKADAŞIN MI?",
+    "meta": {
+      "baslik": "1 Milyon Dolar mı, En Yakın Arkadaşın mı? Gece Yarısı Gelen Test! 💼",
+      "aciklama": "Salonun ortasında bir kasa ve tek bir soru: para mı dostluk mu? Dürüst ol, sen olsan kasayı açar mıydın? Yoruma yaz!\n\n#dostluk #seçim #3danimasyon #hikaye",
+      "etiketler": [
+        "dostluk",
+        "para mı dostluk mu",
+        "3d animasyon",
+        "hikaye"
+      ]
+    }
   }
 ]
