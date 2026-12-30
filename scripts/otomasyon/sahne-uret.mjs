@@ -222,14 +222,21 @@ const sahneCases = cekimler
       expr1 === "shock" || expr1 === "nervous"
         ? `sweat(out, f, ${startF} + 8, ${mx - 0.35}, ${floorY} + 1.62, ${mz + 0.1}, 0.12);`
         : "";
+    const pariltiLine =
+      c.efekt === "parilti"
+        ? `parilti(out, f, ${startF} + 8, ${mx}, ${floorY} + 1.85, ${mz}, 0.55, 0.12);`
+        : "";
+    const c1Expr = `...canli(f, 1, [[${startF}, "neutral"], [${startF} + 16, ${JSON.stringify(expr1)}]], "ana")`;
+    const c2Expr = `...canli(f, 2, [[${startF}, "neutral"], [${startF} + 20, ${JSON.stringify(expr2)}]], "yan")`;
 
     if (aksiyon === "yuru") {
       const yon = i % 2 === 0 ? 1 : -1;
       return `    case ${idx}: {
       const t = clamp01((f - ${startF}) / 36);
       const ax = lerp(${mx + yon * walkStart}, ${mx - 0.5}, easeOut(t));
-      front(out, cam, "ana", f, ax, ${floorY}, ${mz + 0.1}, { mode: t < 1 ? "stroll" : "stand", phase: yuru(ax, 0.9), ...bak(cam, ax, ${mz + 0.1}, ${mx + spread}, ${mz - 0.1}), expr: ${JSON.stringify(expr1)} });
-      front(out, cam, "yan", f, ${mx + spread}, ${floorY}, ${mz - 0.15}, { mode: "stand", ...bak(cam, ${mx + spread}, ${mz - 0.15}, ax, ${mz + 0.1}), expr: ${JSON.stringify(expr2)} });
+      front(out, cam, "ana", f, ax, ${floorY}, ${mz + 0.1}, { mode: t < 1 ? "stroll" : "stand", phase: yuru(ax, 0.9), ...bak(cam, ax, ${mz + 0.1}, ${mx + spread}, ${mz - 0.1}), ${c1Expr} });
+      front(out, cam, "yan", f, ${mx + spread}, ${floorY}, ${mz - 0.15}, { mode: "stand", ...bak(cam, ${mx + spread}, ${mz - 0.15}, ax, ${mz + 0.1}), ${c2Expr} });
+      ${pariltiLine}
       ${balonLine}
       break;
     }`;
@@ -237,30 +244,33 @@ const sahneCases = cekimler
 
     if (aksiyon === "kalabalik") {
       return `    case ${idx}:
-      front(out, cam, "ana", f, ${mx - spread}, ${floorY}, ${mz + 0.15}, { mode: "stand", prop: ${prop1}, ...bak(cam, ${mx - spread}, ${mz + 0.15}, ${mx + 0.4}, ${mz}), expr: ${JSON.stringify(expr1)} });
-      front(out, cam, "yan", f, ${mx + 0.4}, ${floorY}, ${mz - 0.2}, { mode: "stand", ...bak(cam, ${mx + 0.4}, ${mz - 0.2}, ${mx - spread}, ${mz + 0.15}), expr: ${JSON.stringify(expr2)} });
+      front(out, cam, "ana", f, ${mx - spread}, ${floorY}, ${mz + 0.15}, { mode: "stand", prop: ${prop1}, ...bak(cam, ${mx - spread}, ${mz + 0.15}, ${mx + 0.4}, ${mz}), ${c1Expr} });
+      front(out, cam, "yan", f, ${mx + 0.4}, ${floorY}, ${mz - 0.2}, { mode: "stand", ...bak(cam, ${mx + 0.4}, ${mz - 0.2}, ${mx - spread}, ${mz + 0.15}), ${c2Expr} });
       [0, 1].forEach((j) => {
         const kx = ${mx + 1.05} + j * 0.65;
         const kz = ${mz - 0.3} + (j % 2 ? 0.35 : -0.15);
         front(out, cam, \`k\${(j + ${hash}) % 10}\`, f, kx, ${floorY}, kz, { mode: "stand", prop: j % 2 ? "phone" : null, ...bak(cam, kx, kz, ${mx - spread}, ${mz + 0.15}), expr: "awe" });
       });
+      ${pariltiLine}
       ${balonLine}
       break;`;
     }
 
     if (kam === "yakin") {
       return `    case ${idx}:
-      front(out, cam, "ana", f, ${mx - 0.3}, ${floorY}, ${mz + 0.2}, { mode: "stand", prop: ${prop1}, ...bak(cam, ${mx - 0.3}, ${mz + 0.2}, ${mx - 0.3}, ${mz + 2.5}), expr: ${JSON.stringify(expr1)} });
-      front(out, cam, "yan", f, ${mx + 0.85}, ${floorY}, ${mz - 0.45}, { mode: "stand", ...bak(cam, ${mx + 0.85}, ${mz - 0.45}, ${mx - 0.3}, ${mz + 0.2}), expr: ${JSON.stringify(expr2)} });
+      front(out, cam, "ana", f, ${mx - 0.3}, ${floorY}, ${mz + 0.2}, { mode: "stand", prop: ${prop1}, ...bak(cam, ${mx - 0.3}, ${mz + 0.2}, ${mx - 0.3}, ${mz + 2.5}), ${c1Expr} });
+      front(out, cam, "yan", f, ${mx + 0.85}, ${floorY}, ${mz - 0.45}, { mode: "stand", ...bak(cam, ${mx + 0.85}, ${mz - 0.45}, ${mx - 0.3}, ${mz + 0.2}), ${c2Expr} });
       ${terLine}
+      ${pariltiLine}
       ${balonLine}
       break;`;
     }
 
     return `    case ${idx}:
-      front(out, cam, "ana", f, ${mx - spread}, ${floorY}, ${mz + 0.1}, { mode: "stand", prop: ${prop1}, ...bak(cam, ${mx - spread}, ${mz + 0.1}, ${mx + spread}, ${mz - 0.15}), expr: ${JSON.stringify(expr1)} });
-      front(out, cam, "yan", f, ${mx + spread}, ${floorY}, ${mz - 0.15}, { mode: "stand", ...bak(cam, ${mx + spread}, ${mz - 0.15}, ${mx - spread}, ${mz + 0.1}), expr: ${JSON.stringify(expr2)} });
+      front(out, cam, "ana", f, ${mx - spread}, ${floorY}, ${mz + 0.1}, { mode: "stand", prop: ${prop1}, ...bak(cam, ${mx - spread}, ${mz + 0.1}, ${mx + spread}, ${mz - 0.15}), ${c1Expr} });
+      front(out, cam, "yan", f, ${mx + spread}, ${floorY}, ${mz - 0.15}, { mode: "stand", ...bak(cam, ${mx + spread}, ${mz - 0.15}, ${mx - spread}, ${mz + 0.1}), ${c2Expr} });
       ${terLine}
+      ${pariltiLine}
       ${balonLine}
       break;`;
   })
@@ -269,13 +279,15 @@ const sahneCases = cekimler
 fs.writeFileSync(
   path.join(videoDir, "sahne.ts"),
   `import { Stage, CamInfo, sweat } from "../../motor/kart";
-import { bosSahne, bak, balon, yuru } from "../../motor/yardim";
+import { bosSahne, bak, balon, yuru, canliYap, parilti } from "../../motor/yardim";
 import { easeOut, lerp, clamp01 } from "../../motor/core";
 import { SW } from "../../setler/olculer";
 import { front } from "./karakterler";
 import { BITIS, ISIK } from "./zaman";
+import kelimeler from "./kelimeler.json";
 
 const B = (n: number) => (n < 2 ? 0 : BITIS[n - 2]);
+const canli = canliYap(kelimeler, [], []);
 
 export const sahne = (c: number, f: number, cam: CamInfo): Stage => {
   const out = bosSahne(ISIK[c] || "gunduz");

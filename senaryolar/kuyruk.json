@@ -2618,5 +2618,740 @@
         "hikaye"
       ]
     }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Günde on saniyeliğine zamanı durdurabildiğin şehir",
+    "set": "dukkan",
+    "tabelalar": [
+      "SAAT",
+      "BÜFE",
+      "PAZAR"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#2b6cb0",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#e53e3e"
+      },
+      {
+        "jacket": "#dd6b20",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Günde sadece on saniyeliğine zamanı durdurabildiğin bir şehirde doğuyorsun.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "genis",
+        "aksiyon": "kalabalik",
+        "expr1": "shock",
+        "expr2": "neutral",
+        "prop1": null,
+        "balon": "10 SANİYE",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Herkes bu güçle kuyumcu soymayı ya da sınav kağıdı çalmayı düşünüyor.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "kaydir",
+        "aksiyon": "karsilikli",
+        "expr1": "nervous",
+        "expr2": "grin",
+        "prop1": "phone",
+        "balon": "$$$",
+        "efekt": "hop",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Ama bir kural var: zamanı durdurduğunda dokunduğun her eşya donuyor.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "dazed",
+        "expr2": "stern",
+        "prop1": "shrug",
+        "balon": "DONAR!",
+        "efekt": "bozul",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "Sen ise o on saniyeyi yoldan geçen küçük bir çocuğun önüne atlayan arabayı durdurmak için kullanıyorsun.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "yuru",
+        "expr1": "shock",
+        "expr2": "awe",
+        "prop1": null,
+        "balon": "KURTAR!",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Sadece on saniyen olsa ilk ne yapardın? Dürüstçe yoruma yaz!",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "smile",
+        "prop1": null,
+        "balon": "YORUMA YAZ!",
+        "efekt": "damga",
+        "hava": "neseli"
+      }
+    ],
+    "kapakSatir": "~GÜNDE SADECE 10 SANİYE / #ZAMANI DURDURSAN NE YAPARDIN?",
+    "meta": {
+      "baslik": "Günde Sadece 10 Saniye Zamanı Durdurabilsen İlk Ne Yapardın? ⏱️ #shorts",
+      "aciklama": "On saniye boyunca bütün dünya donuyor! Ama dokunduğun her şey kilitleniyor. Sen bu 10 saniyeyi nasıl kullanırdın? Yoruma yaz!\n\n#zaman #tersevren #3danimasyon #shorts #keşfet",
+      "etiketler": [
+        "zamanı durdurma",
+        "ters evren",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Görünmezlik mi yoksa herkesin dilini anlamak mı",
+    "set": "ofis",
+    "tabelalar": [
+      "GÜÇ",
+      "OFİS",
+      "SEÇİM"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#805ad5",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#ecc94b"
+      },
+      {
+        "jacket": "#38a169",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Sana iki seçenek sunuluyor: ya istediğin an görünmez olacaksın ya da dünyadaki tüm dilleri konuşacaksın.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "genis",
+        "aksiyon": "karsilikli",
+        "expr1": "awe",
+        "expr2": "smile",
+        "prop1": null,
+        "balon": "A MI B Mİ?",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Ofisteki herkes gizli işler çevirmek için görünmezliği seçiyor.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "kaydir",
+        "aksiyon": "kalabalik",
+        "expr1": "nervous",
+        "expr2": "grin",
+        "prop1": "phone",
+        "balon": "GÖRÜNMEZ!",
+        "efekt": "hop",
+        "hava": "dolu"
+      },
+      {
+        "metin": "Sen ise tüm dilleri seçiyorsun ve herkes seninle dalga geçiyor.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "smile",
+        "expr2": "grin",
+        "prop1": "shrug",
+        "balon": "HA HA!",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Bir ay sonra bütün uluslararası şirketler milyonluk maaşla seni işe almak için yarışıyor.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "yuru",
+        "expr1": "grin",
+        "expr2": "shock",
+        "prop1": "dance",
+        "balon": "$$$",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Sen hangisini seçerdin: görünmezlik mi yoksa tüm diller mi? Yoruma yaz!",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "awe",
+        "prop1": null,
+        "balon": "YORUMA YAZ!",
+        "efekt": "damga",
+        "hava": "neseli"
+      }
+    ],
+    "kapakSatir": "~GÖRÜNMEZLİK Mİ / #TÜM DİLLERİ BİLMEK Mİ?",
+    "meta": {
+      "baslik": "Görünmez Olmak mı, Tüm Dilleri Konuşmak mı? Hangisini Seçerdin? 🌍 #shorts",
+      "aciklama": "Herkes görünmezliği seçti ama tüm dilleri seçen tek kişi milyoner oldu! Sen hangisini seçerdin? Yoruma yaz!\n\n#seçim #süpergüç #3danimasyon #shorts #keşfet",
+      "etiketler": [
+        "seçim",
+        "süper güç",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Uyurken rüyanda gördüğün eşyanın sabah yatağının yanında belirdiği ev",
+    "set": "ev_ic",
+    "tabelalar": [
+      "EV",
+      "RÜYA",
+      "SABAH"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#2c7a7b",
+        "pants": "#1a202c",
+        "hat": "none"
+      },
+      {
+        "jacket": "#c53030",
+        "pants": "#2d3748",
+        "hat": "cap",
+        "cap": "#2b6cb0"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Gece rüyanda ne görürsen sabah odanda gerçeğe dönüştüğü bir evde yaşıyorsun.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "genis",
+        "aksiyon": "yuru",
+        "expr1": "awe",
+        "expr2": "neutral",
+        "prop1": null,
+        "balon": "RÜYA -> GERÇEK",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "İlk gece altın düşünüyorsun ama kabus görüp odanı dev bir böcekle dolduruyorsun.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "shock",
+        "expr2": "shock",
+        "prop1": "shrug",
+        "balon": "KABUS!",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Korkudan bütün hafta uyumaya cesaret edemiyorsun!",
+        "ses": "char1",
+        "isik": "gece",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "nervous",
+        "expr2": "dazed",
+        "prop1": "phone",
+        "balon": "UYUMA!",
+        "efekt": "zil",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Sonra uyumadan önce masana sadece huzurlu bir manzara fotoğrafı koyuyorsun.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "kaydir",
+        "aksiyon": "karsilikli",
+        "expr1": "smile",
+        "expr2": "awe",
+        "prop1": null,
+        "balon": "FİKİR!",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Bu güç sende olsa gece uyumadan önce aklında ne tutardın? Yoruma yaz!",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "smile",
+        "prop1": "dance",
+        "balon": "YORUMA YAZ!",
+        "efekt": "hop",
+        "hava": "neseli"
+      }
+    ],
+    "kapakSatir": "~RÜYANDA NE GÖRÜRSEN / #SABAH ODANDA ÇIKIYOR",
+    "meta": {
+      "baslik": "Rüyanda Gördüğün Her Şey Sabah Gerçek Olsa Ne Düşünürdün? 😴 #shorts",
+      "aciklama": "Altın hayal ederken kabus görürsen işin biter! Böyle bir gücün olsa uyumadan önce ne hayal ederdin? Yoruma yaz!\n\n#rüya #tersevren #3danimasyon #shorts #keşfet",
+      "etiketler": [
+        "rüya",
+        "ters evren",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Herkesin telefonundaki son mesajın büyük ekranda göründüğü okul",
+    "set": "ofis",
+    "tabelalar": [
+      "MESAJ",
+      "OKUL",
+      "EKRAN"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#e53e3e",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#2b6cb0"
+      },
+      {
+        "jacket": "#3182ce",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Bütün sınıftakilerin telefonundaki son mesajın tahtada dev ekranda göründüğü bir güne uyanıyorsun.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "genis",
+        "aksiyon": "kalabalik",
+        "expr1": "shock",
+        "expr2": "nervous",
+        "prop1": "phone",
+        "balon": "SON MESAJ!",
+        "efekt": "pat",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Herkesin gizli dedikoduları bir anda ortaya dökülüyor ve sınıf karışıyor.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "kaydir",
+        "aksiyon": "kalabalik",
+        "expr1": "nervous",
+        "expr2": "shock",
+        "prop1": "phone",
+        "balon": "REZİL!",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Sıra senin mesajına gelince herkes nefesini tutup ekrana bakıyor.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "smile",
+        "expr2": "dazed",
+        "prop1": "phone",
+        "balon": "SIRA SENDE!",
+        "efekt": "tik",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "Ekranda sadece annene yazdığın iki kelime çıkıyor: eve ekmek aldım.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "grin",
+        "expr2": "awe",
+        "prop1": null,
+        "balon": "EKMEK :)",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Senin telefonundaki son mesaj şu an ekrana yansısa ne çıkardı? Dürüstçe yoruma yaz!",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "smile",
+        "prop1": "dance",
+        "balon": "YORUMA YAZ!",
+        "efekt": "hop",
+        "hava": "neseli"
+      }
+    ],
+    "kapakSatir": "~SON MESAJIN TAHTAYA YANSISA / #NE ÇIKARDI?",
+    "meta": {
+      "baslik": "Telefonundaki Son Mesaj Herkesin Önünde Okunsa Ne Çıkardı? 📱 #shorts",
+      "aciklama": "Bütün dedikodular ortaya çıktı ama onun son mesajı herkesi gülümsetti! Senin telefonundaki son mesaj ne? Yoruma yaz!\n\n#komik #mesaj #3danimasyon #shorts #keşfet",
+      "etiketler": [
+        "son mesaj",
+        "komik",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Sokakta her yalan söylediğinde boyunun beş santim kısaldığı şehir",
+    "set": "dukkan",
+    "tabelalar": [
+      "DOĞRU",
+      "MARKET",
+      "BÜFE"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#dd6b20",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#38a169"
+      },
+      {
+        "jacket": "#805ad5",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Her yalan söylediğinde boyunun beş santim kısaldığı bir şehirde doğuyorsun.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "genis",
+        "aksiyon": "yuru",
+        "expr1": "shock",
+        "expr2": "grin",
+        "prop1": null,
+        "balon": "-5 CM!",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "İnsanlar yalan söyledikçe küçülüyor, kimse kimseye palavra sıkamıyor.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "kaydir",
+        "aksiyon": "kalabalik",
+        "expr1": "nervous",
+        "expr2": "dazed",
+        "prop1": "shrug",
+        "balon": "KÜÇÜLDÜ!",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Ama senin en yakın arkadaşın her gün biraz daha kısalmaya başlıyor.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "dazed",
+        "expr2": "nervous",
+        "prop1": null,
+        "balon": "NEDEN?",
+        "efekt": "tik",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "Meğer seni üzmemek için her gün her şey yolunda diye yalan söylüyormuş.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "shock",
+        "expr2": "smile",
+        "prop1": null,
+        "balon": "GERÇEK!",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Sen bu kuralda kaç santim kalırdın? Dürüstçe yoruma yaz!",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "smile",
+        "expr2": "awe",
+        "prop1": null,
+        "balon": "KAÇ CM?",
+        "efekt": "hop",
+        "hava": "neseli"
+      }
+    ],
+    "kapakSatir": "~YALAN SÖYLEDİKÇE KISALSAN / #KAÇ SANTİM KALIRDIN?",
+    "meta": {
+      "baslik": "Her Yalan Söylediğinde Boyunun Kısaldığı Şehirde Doğuyorsun! 📏 #shorts",
+      "aciklama": "İnsanlar yalan söyledikçe küçülüyor ama arkadaşının küçülme sebebi herkesi duygulandırdı! Sen kaç cm kalırdın? Yoruma yaz!\n\n#tersevren #duygusal #3danimasyon #shorts #keşfet",
+      "etiketler": [
+        "ters evren",
+        "yalan",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Cebindeki son yüz lirayla ya yemek ya da gizemli bir kutu alacağın an",
+    "set": "dukkan",
+    "tabelalar": [
+      "BİLET",
+      "BÜFE",
+      "ŞANS"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#3182ce",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#e53e3e"
+      },
+      {
+        "jacket": "#2c7a7b",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Cebinde son yüz liran kalmış ve önünde iki dükkan var: biri sıcak yemek, diğeri gizemli bir kutu.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "genis",
+        "aksiyon": "yuru",
+        "expr1": "nervous",
+        "expr2": "neutral",
+        "prop1": null,
+        "balon": "SON 100 TL",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Kutunun üstünde sadece şu yazıyor: içinde ya sıfır lira var ya da hayatın değişecek.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "shock",
+        "expr2": "grin",
+        "prop1": "shrug",
+        "balon": "RİSK?!",
+        "efekt": "hop",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Aç karnına sakın kumar oynama, git yemeğini ye!",
+        "ses": "char2",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "nervous",
+        "expr2": "stern",
+        "prop1": null,
+        "balon": "YEMEK AL!",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Sen yemek yerine kutuyu alıyorsun ama içinden sadece sokak kedisi için mama ve bir teşekkür notu çıkıyor.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "kaydir",
+        "aksiyon": "karsilikli",
+        "expr1": "dazed",
+        "expr2": "smile",
+        "prop1": null,
+        "balon": "MAMA?!",
+        "efekt": "parilti",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "Fakat o notu yazan kişi seni işe alıyor! Sen son yüz liranla hangisini alırdın? Yoruma yaz!",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "awe",
+        "prop1": "dance",
+        "balon": "YORUMA YAZ!",
+        "efekt": "damga",
+        "hava": "parlak"
+      }
+    ],
+    "kapakSatir": "~SON 100 LİRAN KALSA / #YEMEK Mİ GİZEMLİ KUTU MU?",
+    "meta": {
+      "baslik": "Cebindeki Son 100 TL ile Yemek mi Alırdın, Gizemli Kutuyu mu? 📦 #shorts",
+      "aciklama": "Aç kalsan bile risk alır mıydın yoksa garanti olanı mı seçerdin? Cevabını yoruma yaz!\n\n#seçim #hikaye #3danimasyon #shorts #keşfet",
+      "etiketler": [
+        "seçim",
+        "gizemli kutu",
+        "3d animasyon",
+        "shorts",
+        "keşfet"
+      ]
+    }
+  },
+  {
+    "tip": "video",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Ofiste tek bir kişinin kovulacağı gün kimin gideceğini seçen takım",
+    "set": "ofis",
+    "tabelalar": [
+      "OFİS",
+      "KARAR",
+      "TAKIM"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#2b6cb0",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#ecc94b"
+      },
+      {
+        "jacket": "#c53030",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Patron sabah bütün ekibi toplantıya çağırıp bugün bir kişinin işten çıkarılacağını söylüyor.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "genis",
+        "aksiyon": "kalabalik",
+        "expr1": "shock",
+        "expr2": "stern",
+        "prop1": null,
+        "balon": "1 KİŞİ GİDER!",
+        "efekt": "pat",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Üstelik kimin gideceğine sizin oylarınız karar verecek!",
+        "ses": "char2",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "nervous",
+        "expr2": "stern",
+        "prop1": "shrug",
+        "balon": "OYLAMA!",
+        "efekt": "damga",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Ofisteki herkes birbiri hakkında gizlice kulis yapmaya başlıyor.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "kaydir",
+        "aksiyon": "kalabalik",
+        "expr1": "dazed",
+        "expr2": "nervous",
+        "prop1": "phone",
+        "balon": "KULİS!",
+        "efekt": "bozul",
+        "hava": "sessiz"
+      },
+      {
+        "metin": "Sen ise oylama kağıdına kimsenin adını yazmayıp sadece kendi adını yazıyorsun.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "yuru",
+        "expr1": "smile",
+        "expr2": "shock",
+        "prop1": null,
+        "balon": "KENDİ ADIM!",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Patron kağıtları okuyunca gülümseyip kimseyi kovmadığını açıklıyor: bu sadece bir karakter testiydi!",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "awe",
+        "prop1": "dance",
+        "balon": "TESTTİ!",
+        "efekt": "damga",
+        "hava": "dolu"
+      },
+      {
+        "metin": "Sen böyle bir oylamada ne yapardın? Dürüstçe yoruma yaz!",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "genis",
+        "aksiyon": "karsilikli",
+        "expr1": "grin",
+        "expr2": "smile",
+        "prop1": null,
+        "balon": "YORUMA YAZ!",
+        "efekt": "hop",
+        "hava": "neseli"
+      }
+    ],
+    "kapakSatir": "~OFİSTEN BİRİ KOVULACAK / #SEN KİMİN ADINI YAZARDIN?",
+    "meta": {
+      "baslik": "Patron İçinizden Birini Kovun Derse Ne Yapardın? 💼",
+      "aciklama": "Bütün ekip birbirini satarken tek bir kişi bambaşka bir hamle yaptı! Sen olsan o kağıda ne yazardın? Yoruma yaz!\n\n#ofis #karaktertesti #3danimasyon #hikaye",
+      "etiketler": [
+        "ofis",
+        "patron",
+        "karakter testi",
+        "3d animasyon",
+        "hikaye"
+      ]
+    }
   }
 ]
