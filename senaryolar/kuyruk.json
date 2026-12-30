@@ -1772,7 +1772,7 @@
   {
     "tip": "short",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "On milyon lira mı yoksa beş yıl geriye gitmek mi",
     "set": "ofis",
     "tabelalar": [
@@ -1875,7 +1875,7 @@
   {
     "tip": "short",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Herkesin düşüncelerini duyabildiğin ama kimseye söyleyemediğin ev",
     "set": "ev_ic",
     "tabelalar": [
@@ -1979,7 +1979,7 @@
   {
     "tip": "short",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Sokakta herkesin sadece beş saniyelik hafızası olduğu gün",
     "set": "dukkan",
     "tabelalar": [
@@ -2391,7 +2391,7 @@
   {
     "tip": "video",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Ofiste herkesin gizli maaşının kapıda yazdığı gün",
     "set": "ofis",
     "tabelalar": [

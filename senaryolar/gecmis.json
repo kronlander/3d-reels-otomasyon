@@ -110,5 +110,33 @@
     "tip": "video",
     "dil": "tr",
     "konu": "Herkesin günde tek bir dilek hakkı olan şehirde kimsenin istemediği dilek"
+  },
+  {
+    "tarih": "20261229",
+    "ad": "auto-20261229-short1-tr",
+    "tip": "short",
+    "dil": "tr",
+    "konu": "On milyon lira mı yoksa beş yıl geriye gitmek mi"
+  },
+  {
+    "tarih": "20261229",
+    "ad": "auto-20261229-short2-tr",
+    "tip": "short",
+    "dil": "tr",
+    "konu": "Herkesin düşüncelerini duyabildiğin ama kimseye söyleyemediğin ev"
+  },
+  {
+    "tarih": "20261229",
+    "ad": "auto-20261229-short3-tr",
+    "tip": "short",
+    "dil": "tr",
+    "konu": "Sokakta herkesin sadece beş saniyelik hafızası olduğu gün"
+  },
+  {
+    "tarih": "20261229",
+    "ad": "auto-20261229-video1-tr",
+    "tip": "video",
+    "dil": "tr",
+    "konu": "Ofiste herkesin gizli maaşının kapıda yazdığı gün"
   }
 ]
