@@ -2,6 +2,97 @@
   {
     "tip": "short",
     "dil": "tr",
+    "kullanildi": false,
+    "konu": "2027 yeni yılına girerken saat tam on ikide herkesin dileği",
+    "set": "dukkan",
+    "tabelalar": [
+      "2027",
+      "YENİ YIL",
+      "KUTLU"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#2b6cb0",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#ecc94b"
+      },
+      {
+        "jacket": "#e53e3e",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Saat tam on ikiyi vurduğunda iki bin yirmi yediye tek bir dilekle girdiğin bir gecedesin!",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "genis",
+        "aksiyon": "kalabalik",
+        "expr1": "awe",
+        "expr2": "grin",
+        "prop1": "dance",
+        "balon": "2027!",
+        "efekt": "pat",
+        "hava": "neseli"
+      },
+      {
+        "metin": "Herkes geri sayım yapıp havai fişek izlerken sen sadece gülümsüyorsun.",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "kaydir",
+        "aksiyon": "yuru",
+        "expr1": "smile",
+        "expr2": "awe",
+        "prop1": null,
+        "balon": "10..9..8",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Yeni yılda bütün hedeflerin gerçek olsun dostum!",
+        "ses": "char2",
+        "isik": "gunbatimi",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "grin",
+        "expr2": "grin",
+        "prop1": "dance",
+        "balon": "MUTLU YILLAR",
+        "efekt": "hop",
+        "hava": "dolu"
+      },
+      {
+        "metin": "Hoş geldin iki bin yirmi yedi! Senin yeni yıldan ilk dileğin ne? Hemen yoruma yaz!",
+        "ses": "narrator",
+        "isik": "gece",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "awe",
+        "prop1": "dance",
+        "balon": "2027 DİLEĞİN?",
+        "efekt": "damga",
+        "hava": "dolu"
+      }
+    ],
+    "kapakSatir": "~HOŞ GELDİN 2027 / #YENİ YIL DİLEĞİN NE?",
+    "meta": {
+      "baslik": "Hoş Geldin 2027! Saat 00:00 Olduğunda İlk Dileğin Ne Olacak? 🎆🎉 #shorts",
+      "aciklama": "Mutlu Yıllar! 2027 hepimize sağlık, başarı ve bol kazanç getirsin! Yeni yıldan tek bir dilek hakkın olsa ne isterdin? Hemen yoruma yaz!\n\n#2027 #yeniyıl #yılbaşı #mutluyıllar #3danimasyon #shorts",
+      "etiketler": [
+        "2027",
+        "yeni yıl",
+        "yılbaşı",
+        "mutlu yıllar",
+        "3d animasyon",
+        "shorts"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
     "kullanildi": true,
     "konu": "Günde sadece elli kelime konuşabildiğin bir şehirde doğuyorsun",
     "set": "dukkan",
