@@ -2082,7 +2082,7 @@
   {
     "tip": "short",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Patronun sadece yirmi dört saatliğine seninle yer değiştirdiği ofis",
     "set": "ofis",
     "tabelalar": [
@@ -2185,7 +2185,7 @@
   {
     "tip": "short",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Her söylediğinin tam tersinin gerçekleştiği şanssız gün",
     "set": "ev_ic",
     "tabelalar": [
@@ -2288,7 +2288,7 @@
   {
     "tip": "short",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Sokaktaki herkesin sadece emojilerle konuşabildiği şehir",
     "set": "dukkan",
     "tabelalar": [
@@ -2507,7 +2507,7 @@
   {
     "tip": "video",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Gece yarısı kapına bırakılan gizemli kasa ve içindeki iki seçenek",
     "set": "ev_ic",
     "tabelalar": [
