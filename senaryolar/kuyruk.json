@@ -24,7 +24,7 @@
     ],
     "cekimler": [
       {
-        "metin": "Saat tam on ikiyi vurduğunda iki bin yirmi yediye tek bir dilekle girdiğin bir gecedesin!",
+        "metin": "Gece yarısı geldiğinde yeni yıla tek bir dilekle girdiğin bir gecedesin!",
         "ses": "narrator",
         "isik": "gece",
         "kamera": "genis",
@@ -63,7 +63,7 @@
         "hava": "dolu"
       },
       {
-        "metin": "Hoş geldin iki bin yirmi yedi! Senin yeni yıldan ilk dileğin ne? Hemen yoruma yaz!",
+        "metin": "Hoş geldin yeni yıl! Senin yeni yıldan ilk dileğin ne? Hemen yoruma yaz!",
         "ses": "narrator",
         "isik": "gece",
         "kamera": "yukari",
