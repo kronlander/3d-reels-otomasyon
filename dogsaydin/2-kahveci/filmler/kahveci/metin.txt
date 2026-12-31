@@ -1,0 +1,54 @@
+# Filmin metni: her satır bir cümle. [BAŞLIK] ve # ile başlayan satırlar okunmaz.
+# zaman.js bu metnin bitmiş okumasından ölçüldü; bu klasörde zamanla.py çalıştırmayın, gerçek zamanların üstüne tahmin yazar.
+[kanca]
+Osmanlı'da kahveci olarak doğsaydın, bir fincan kahve yüzünden kaçak olurdun.
+Kahveyi bir berber dükkânında, gizlice satardın.
+Ve bir gece, kapını çalan müşteri… padişahın ta kendisi olurdu.
+Ama şimdilik, beşikte bir bebeksin.
+
+[aynı yıl]
+Yıl bin altı yüz on iki.
+Sarayda bir bebek daha doğuyor: Murad.
+On bir yaşında, sen kahve kavuruyorsun.
+O, tahta çıkıyor.
+Önünden geçerken, parmağındaki yüzüğü görüyorsun.
+Kocaman.
+Baban öğretiyor: "Yüz yalan söyler.
+El söylemez."
+Bunu unutma.
+
+[yasak]
+Yirmi bir yaşındasın.
+Cibali'de bir kayıkhane tutuşuyor.
+Üç gün sonra, yirmi bin ev yok.
+Suçlu bulunuyor: kahvehaneler.
+Asıl suçları, sarayı çekiştirmek.
+Ferman çıkıyor: hepsi yıkılacak.
+Direnenin cezası, ölüm.
+Senin ocağını da söküyorlar.
+
+[berber]
+Ertesi hafta berbersin.
+Berbat bir berber.
+Ama dükkân tıklım tıklım.
+Kel Hasan bile günde üç kez tıraşa geliyor.
+Çünkü perdenin arkasında cezve kaynıyor.
+Parola: "Köpüğü bol olsun."
+
+[gece]
+Rivayete göre padişah, geceleri kılık değiştirip geziyor.
+Bir gece, kapı çalıyor.
+İri yarı bir yabancı.
+Yüzü karanlıkta.
+"Köpüğü bol olsun," diyor.
+Pişirip uzatıyorsun.
+Fincanı alıyor.
+Ve sen, eline bakıyorsun.
+O yüzük.
+Artık parmağına tam oluyor.
+
+[son]
+Murad, kahveyi son damlasına kadar içiyor.
+Kapıda duruyor: "Eline sağlık… berber."
+Ertesi gece, kapı yine çalıyor.
+Peki sen, açar mıydın?

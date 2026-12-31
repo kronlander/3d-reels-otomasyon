@@ -1,0 +1,229 @@
+# saniye ad g= pan= …   Sesleri efekt.py yapar; her ad orada S['ad'] olarak duruyor.
+# --- kanca (vuruslar cekimler/a1_vurus.js icindeki VURUS listesiyle ayni anlarda)
+0.00 derin g=.9
+0.05 kumas g=.25
+0.44 kabar g=.45 d=.31
+0.76 cak g=1.35
+1.06 pop g=.35 pan=-.4
+1.68 cizme g=.85 pan=-.5
+1.72 cizme g=.7 pan=.5
+1.93 cizme g=1.25
+2.08 kabar g=.25 d=.15
+2.24 teber g=1.35
+2.34 fincan g=.4 pan=-.5
+2.41 fincan g=.4 f=1.1 pan=.5
+2.72 vur g=1.05
+2.73 fincan g=.75
+2.80 dok g=.3 d=.3
+3.48 carp g=1.0
+3.48 damga g=1.15
+3.53 dok g=.35 d=.3
+3.93 adim g=.7 pan=-.1
+4.13 adim g=.7 pan=.1
+3.88 kumas g=.3
+4.30 kumas g=.35
+4.70 vur g=.85 pan=.1
+4.72 tugla g=.6 n=3 ara=.06 pan=.2
+5.38 zincir g=.3 pan=0
+5.54 carp g=.95
+5.54 tok g=.9 f=330
+5.57 zincir g=.5
+6.00 gicir g=.25 d=.45 f=210
+6.75 perde g=.45 pan=.4
+7.03 fincan g=.4 pan=.2
+7.42 vur g=.85 pan=.15
+7.42 sikke g=.5 n=3 pan=.3
+7.88 sikke g=.4 n=3 pan=.4
+8.11 kapi g=1.0 n=1
+8.30 kapi g=1.15 n=1
+8.49 kapi g=1.3 n=1
+8.49 carp g=.8
+8.69 surgu g=.6
+9.00 gicir g=.45 d=.14 f=190
+9.12 kapicarp g=1.4
+9.20 kumas g=.3
+9.78 kalp g=.7
+10.32 cizme g=.95
+10.62 cizme g=1.15
+10.79 derin g=.6
+11.54 kabar g=.45 d=.31
+11.86 cak g=1.4
+12.34 derin g=.8
+13.11 geri g=.75 d=.95
+13.21 tok g=.3 f=300
+13.31 tok g=.3 f=340
+13.41 tok g=.3 f=380
+13.51 tok g=.3 f=430
+13.61 tok g=.3 f=480
+14.10 citir g=.2 d=1.6 n=7 pan=.3
+14.62 pop g=.4 pan=-.3
+14.70 bebek g=.3
+14.95 kavur g=.35 d=.6 pan=.2
+# --- ayni yil, ayni yuzuk
+15.95 su g=.2 d=1.4 n=5
+16.30 tok g=.4 f=360 pan=-.2
+16.52 tok g=.4 f=400
+16.92 tok g=.42 f=440 pan=.1
+17.04 tok g=.46 f=500 pan=.2
+17.50 kumas g=.2
+19.10 perde g=.35
+19.45 pop g=.35
+19.52 bebek g=.28 pan=-.4
+19.66 bebek g=.28 pan=.4
+20.12 dok g=.35 d=.5
+20.12 sayac g=.35 d=.55 n=11
+20.62 dok g=.35 d=.3 pan=.3
+20.62 pop g=.4 pan=-.4
+21.15 citir g=.25 d=1.3 n=8 pan=.2
+21.75 kavur g=.4 d=.35 pan=.2
+22.00 oksur g=.4 pan=-.3
+22.30 kavur g=.45 d=.25 pan=.2
+22.98 oturt g=.3
+23.05 pop g=.35 pan=-.4
+23.35 kumas g=.35
+24.00 nal g=.45 pan=-.3
+24.27 nal g=.4 pan=.3
+24.54 nal g=.45 pan=-.2
+24.81 nal g=.4 pan=.2
+25.15 nal g=.2 pan=-.4
+25.72 nal g=.2 pan=.4
+26.30 nal g=.18 pan=-.4
+25.40 kaydir g=.22 f=520
+25.87 parla g=.5
+26.15 tok g=.18 f=900
+26.37 tok g=.35 f=1150
+26.95 pop g=.45
+27.85 kumas g=.25 pan=.1
+28.02 pop g=.35 pan=-.3
+28.25 kumas g=.22 pan=.1
+28.95 pop g=.4 pan=.1
+29.52 tok g=.22 f=1400
+30.18 kumas g=.3
+30.24 sikke g=.4 n=4
+30.52 sikke g=.4 n=1
+31.05 sikke g=.18 n=2
+31.31 yontu g=.7 n=3 ara=.15 pan=.3
+31.72 kavur g=.25 d=.25 pan=.3
+31.45 citir g=.2 d=1.0 n=6
+# --- yasak
+32.56 harla g=.85 d=.65
+32.70 citir g=.3 d=1.0 n=9
+33.15 pop g=.35 pan=.3
+34.00 citir g=.25 d=1.0 n=6
+34.95 harla g=.7 d=1.0
+35.05 citir g=.5 d=1.9 n=20
+35.69 tok g=.42 f=420 pan=.3
+35.92 tok g=.42 f=470 pan=.3
+36.18 tok g=.46 f=530 pan=.3
+37.60 tugla g=.65 n=4 ara=.11 pan=.3
+38.15 kumas g=.45 pan=-.6
+38.27 kumas g=.42 pan=.6
+38.45 kumas g=.42 pan=-.5
+38.59 kumas g=.4 pan=.5
+38.75 kumas g=.4 pan=-.3
+38.87 kumas g=.4 pan=.3
+39.28 vur g=.75
+39.45 fincan g=.3
+39.62 fincan g=.2 f=1.04
+40.43 pop g=.4 pan=-.4
+40.87 pop g=.4 pan=.4
+41.30 pop g=.35
+42.28 tok g=.3 f=300
+42.67 kagit g=.55
+42.85 kagit g=.45
+43.16 damga g=.8 pan=.2
+43.70 cizik g=.45
+43.82 cizik g=.42
+43.92 cizik g=.42
+44.03 cizik g=.42
+44.16 damga g=1.0
+45.95 kumas g=.3
+46.52 kir g=1.0
+47.22 vur g=.8 pan=.2
+47.26 tugla g=.6 n=3 ara=.09 pan=.3
+47.48 vur g=.75 pan=.4
+47.52 tugla g=.6 n=3 ara=.1 pan=.3
+47.90 vur g=.8 pan=.2
+47.98 tugla g=.6 n=4 ara=.09 pan=.2
+48.05 gicir g=.3 d=.3 f=230 pan=-.2
+48.38 metal g=.6 pan=.3
+48.42 vur g=.7 pan=.3
+49.05 gicir g=.14 d=.3 f=380
+49.80 parla g=.35 pan=.3
+50.20 tok g=.25 f=700 pan=.1
+50.74 makas g=.5 pan=.2
+51.03 makas g=.5 pan=.2
+51.32 makas g=.5 pan=.2
+51.50 dus g=.25
+# --- parola
+52.02 kavur g=.3 d=.5 pan=-.5
+52.64 yuruyus g=.3 n=4 ara=.21
+53.04 tok g=.2 f=900 pan=.3
+53.12 tok g=.18 f=1050 pan=-.2
+53.51 adim g=.5
+53.85 pop g=.4 pan=-.4
+54.48 pop g=.4 pan=-.3
+54.88 adim g=.45
+54.91 pop g=.42 pan=-.3
+55.33 adim g=.45
+55.36 pop g=.5 pan=-.3
+55.50 kavur g=.3 d=.5
+56.40 perde g=.65 pan=.4
+56.80 citir g=.25 d=1.8 n=10 pan=.3
+57.66 fokur g=.6 d=1.0
+58.74 kaydir g=.2 f=240
+58.84 tok g=.5 f=380
+59.39 pop g=.42 pan=-.4
+59.45 dok g=.16 d=1.2 pan=.3
+59.89 pop g=.42
+60.13 pop g=.46 pan=.3
+61.10 pop g=.35 pan=-.4
+62.42 vur g=.3 pan=.4
+62.55 kumas g=.5
+62.75 kumas g=.4
+63.25 adim g=.4 pan=.1
+63.74 adim g=.42 pan=.1
+64.23 adim g=.4 pan=.1
+63.60 gicir g=.14 d=.3 f=420 pan=.3
+64.32 kumas g=.25 pan=-.2
+64.60 kumas g=.22 pan=-.1
+64.97 kapi g=1.0 n=3 ara=.19 pan=.3
+65.76 gicir g=.5 d=.55 f=135 pan=.3
+66.33 vur g=.6 pan=.3
+67.31 sonme g=.2 pan=-.4
+67.46 tok g=.12 f=1300
+68.28 pop g=.42 pan=.2
+69.58 yutkun g=.55 pan=-.3
+# --- el ve son
+69.97 dok g=.45 d=.45 pan=.1
+70.38 kumas g=.3
+70.95 tok g=.35 f=300 pan=-.1
+71.32 kumas g=.4 pan=.4
+71.85 fincan g=.45 pan=.1
+72.60 citir g=.12 d=1.7 n=5 pan=.2
+75.11 derin g=.35
+76.25 nal g=.22 pan=-.2
+76.65 nal g=.2 pan=.1
+76.45 cizik g=.35
+77.05 nal g=.18
+77.25 ip g=.25
+78.55 kumas g=.3
+79.10 yudum g=.35 n=1
+79.90 yudum g=.35 n=1
+80.55 yutkun g=.45
+81.02 fincan g=.4 pan=-.1
+81.45 adim g=.55 pan=.1
+81.86 kumas g=.35 pan=.1
+82.40 kumas g=.35 pan=.3
+82.55 pop g=.35 pan=-.3
+83.62 pop g=.45 pan=-.3
+85.00 citir g=.12 d=1.4 n=5
+86.53 kapi g=.95 n=3 ara=.20 pan=.3
+86.60 fincan g=.18 pan=-.2
+86.98 fincan g=.16 pan=.2
+87.65 kumas g=.3 pan=.2
+87.94 surgu g=.5 pan=.2
+88.35 tok g=.4 f=260 pan=.2
+88.38 pop g=.35 pan=-.3
+88.70 pop g=.4 pan=-.3
+89.50 adim g=.28 pan=-.2

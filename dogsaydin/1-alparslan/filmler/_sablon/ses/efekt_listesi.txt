@@ -1,0 +1,37 @@
+# zaman  ad  [g=yükseklik]  [pan=−1 sol … 1 sağ]  [efektin kendi ayarları]
+# zaman üç türlü yazılır:  ulak+.06  (plan.js içindeki SOZ adı + saniye)     k6-.10  (6. kelime)     3.25  (saniye)
+# Kural: her efektin görüntüde bir karşılığı olur. Kısa ve tonlu vuruşlar; hışırtı, rüzgâr ve savurma sesi yok.
+# Adların listesi: ses_yap.py içindeki S sözlüğü.
+# BURASI DEĞİŞİR: sizin filminizin olayları. SOZ listesinde olmayan ada bağlı satır atlanır, betik hangisi olduğunu yazar.
+
+# --- güneşin içinden gelen atlı
+0.00        dortnal  g=.55 n=2 ara=.28 pan=-.1
+# --- ad çakılır, mektup kalkar
+ulak+.06    damga    g=1.0
+ulak+.06    derin    g=.35
+ulak+.34    pop      g=.45 pan=-.4
+# --- toz duvarı
+firtina-.09 dortnal  g=.60 n=4 ara=.28 pan=-.2
+tek-.23     pop      g=.45 pan=-.5
+tek+.02     derin    g=.45 pan=.4
+# --- yüz
+dalardin+.10 vur     g=.95
+dalardin+.12 derin   g=.35 pan=-.3
+# --- çantadan mektup
+elindeki+.0 kaydir   g=.45 f=240
+elindeki+.09 pop     g=.45 pan=.4
+mektup+.05  tok      g=.70 f=300
+mektup+.08  parla    g=.40
+# --- iki ordu
+savas-.09   dortnal  g=.55 n=2 ara=.27 pan=-.2
+durdu+.02   pop      g=.45 pan=-.3
+durdu+.06   vur      g=1.1
+durdu+.06   metal    g=.45 pan=.3
+durdu+.09   metal    g=.35 pan=-.4
+# --- sabah: neredeyse sessiz
+ama+.35     tok      g=.20 f=180 pan=.3
+# --- börk kafaya düşer
+bebek+.12   oturt    g=.80
+bebek+.42   pop      g=.45 pan=-.4
+bebek+.67   kaydir   g=.35 f=420
+bebek+1.20  bebek    g=.30

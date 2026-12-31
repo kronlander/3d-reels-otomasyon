@@ -1,0 +1,11 @@
+# 3-kratos (Python ile çizilen stil) ve ses betikleri için.  Kurulum: README, "Kurulum" bölümü
+numpy==2.5.5
+scipy==1.18.1
+numba==0.68.1
+llvmlite==0.50.0
+opencv-python==5.1.0.95
+pycairo==1.29.2
+pillow==13.0.0
+pypdf==7.4.2
+# Yalnız kendi ses kaydınızdan kelime zamanı çıkarmak için gerekir (ses-araclari/README.md); ayrıca kurulur:
+#   python -m pip install faster-whisper

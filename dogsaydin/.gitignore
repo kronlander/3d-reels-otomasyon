@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+out/
+cache/
+qa/
+__pycache__/
+*.pyc
+*.part
+filmler/*/ses/*.wav
+**/ses/*.wav
+.DS_Store
+Thumbs.db

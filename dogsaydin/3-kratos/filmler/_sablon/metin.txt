@@ -1,0 +1,9 @@
+# BURASI DEĞİŞİR: her satır bir cümle ya da cümle parçası. [BÖLÜM] başlıktır, # açıklamadır, ikisi de okunmaz.
+# Bu dosyayı değiştirince önce ses-araclari/zamanla.py, sonra ses/miks.py yeniden çalıştırılır.
+[KANCA]
+Fener bekçisi olarak doğsaydın,
+kırk yıl tek bir ışığı beklerdin.
+Bir gece o ışık sönerdi,
+ve bir gemiyi avucundaki alevle kurtarırdın.
+[BEBEK]
+Ama şimdilik bir bebeksin.

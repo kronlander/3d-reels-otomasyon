@@ -1,0 +1,7 @@
+# Şablon film: uydurma bir gece bekçisi. Tarihî bir kişi ya da olay anlatmaz.
+# BURASI DEĞİŞİR: her satır bir cümle. [BAŞLIK] ve # ile başlayan satırlar okunmaz.
+# Metni değiştirince: python ses-araclari/zamanla.py 2-kahveci/filmler/<film-adi>   (paketin ana klasöründe). Komut her kelimenin sırasını yazar; sıraları plan.js'e işleyin.
+[kanca]
+Osmanlı'da bekçi olarak doğsaydın, koca mahalle fenerinle uyurdu.
+Ve bir gece, boş sokakta biri adını fısıldardı.
+Ama şimdilik, beşikte bir bebeksin.

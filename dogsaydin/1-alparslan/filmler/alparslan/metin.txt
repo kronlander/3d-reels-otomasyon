@@ -1,0 +1,51 @@
+# Alparslan filminin anlatımı. Her satır bir cümle.
+# Bu filmin zaman.js dosyası gerçek ses kaydından ölçüldü. zamanla.py bu klasörde çalıştırılırsa onun yerine tahmini zamanlar yazar;
+# denemek isterseniz önce klasörün bir kopyasını alın.
+
+[KANCA]
+Alparslan olarak doğsaydın, bir Bizans imparatorunu esir alırdın.
+Öldürmez, sofrana oturtur, evine yollardın.
+Bir yıl sonra, başka bir esir seni hançerlerdi.
+Çünkü hayatında ilk kez… ıskalardın.
+Ama şimdilik, bozkırda bir bebeksin.
+
+[ÇOCUKLUK]
+Baban Çağrı Bey, amcan Tuğrul Bey.
+Aile mesleği: devlet kurmak.
+Okun hiç şaşmıyor.
+Bunu aklında tut.
+Daha çocukken baban hastalanıyor, ordunun başına sen geçiyorsun.
+Gazneliler bir çocuğa yeniliyor.
+Amcan ölünce de taht senin.
+
+[MALAZGİRT]
+Yıl bin yetmiş bir.
+İmparator Romen Diyojen geliyor.
+Eski kaynaklara göre iki yüz bin kişiyle.
+Sende on beş bin.
+Bir de çelimsiz bir asker.
+Vezirin dalga geçiyor: "Belki imparatoru bu yakalar."
+Cuma günü beyazlar giyiyorsun: "Ölürsem, kefenim bu olsun."
+Ordun hilal gibi açılıyor, sonra kapanıyor.
+
+[ESİR İMPARATOR]
+Önüne bir esir getiriyorlar: imparator.
+Yakalayan mı?
+O çelimsiz asker.
+"Sen beni yakalasaydın ne yapardın?" diyorsun.
+"Kötülük," diyor.
+Sense onu affediyorsun.
+Bir yıl sonra, dev bir orduyla Ceyhun Nehri'ni geçiyorsun.
+"Bana kimse karşı koyamaz," diyorsun.
+
+[YUSUF]
+Karşına esir bir kale komutanı çıkarıyorlar: Yusuf.
+Sana hakaret ediyor.
+"Çözün onu," diyorsun.
+Yayını geriyorsun.
+Senin okun hiç şaşmaz.
+Şaşıyor.
+Yusuf'un hançeri şaşmıyor.
+Koca bir imparatoru yendin.
+Bir anlık gurura yenildin.
+Peki sen, o ipleri çözdürür müydün?

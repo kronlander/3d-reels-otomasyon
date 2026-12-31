@@ -1,0 +1,167 @@
+[
+ {
+  "sec": "KANCA",
+  "text": "Fener bekçisi olarak doğsaydın,",
+  "start": 0.1,
+  "end": 1.754,
+  "words": [
+   {
+    "w": "Fener",
+    "start": 0.1,
+    "end": 0.401
+   },
+   {
+    "w": "bekçisi",
+    "start": 0.401,
+    "end": 0.852
+   },
+   {
+    "w": "olarak",
+    "start": 0.852,
+    "end": 1.303
+   },
+   {
+    "w": "doğsaydın,",
+    "start": 1.303,
+    "end": 1.754
+   }
+  ]
+ },
+ {
+  "sec": "KANCA",
+  "text": "kırk yıl tek bir ışığı beklerdin.",
+  "start": 1.954,
+  "end": 3.458,
+  "words": [
+   {
+    "w": "kırk",
+    "start": 1.954,
+    "end": 2.105
+   },
+   {
+    "w": "yıl",
+    "start": 2.105,
+    "end": 2.255
+   },
+   {
+    "w": "tek",
+    "start": 2.255,
+    "end": 2.405
+   },
+   {
+    "w": "bir",
+    "start": 2.405,
+    "end": 2.556
+   },
+   {
+    "w": "ışığı",
+    "start": 2.556,
+    "end": 3.007
+   },
+   {
+    "w": "beklerdin.",
+    "start": 3.007,
+    "end": 3.458
+   }
+  ]
+ },
+ {
+  "sec": "KANCA",
+  "text": "Bir gece o ışık sönerdi,",
+  "start": 3.898,
+  "end": 5.251,
+  "words": [
+   {
+    "w": "Bir",
+    "start": 3.898,
+    "end": 4.048
+   },
+   {
+    "w": "gece",
+    "start": 4.048,
+    "end": 4.349
+   },
+   {
+    "w": "o",
+    "start": 4.349,
+    "end": 4.499
+   },
+   {
+    "w": "ışık",
+    "start": 4.499,
+    "end": 4.8
+   },
+   {
+    "w": "sönerdi,",
+    "start": 4.8,
+    "end": 5.251
+   }
+  ]
+ },
+ {
+  "sec": "KANCA",
+  "text": "ve bir gemiyi avucundaki alevle kurtarırdın.",
+  "start": 5.451,
+  "end": 8.008,
+  "words": [
+   {
+    "w": "ve",
+    "start": 5.451,
+    "end": 5.602
+   },
+   {
+    "w": "bir",
+    "start": 5.602,
+    "end": 5.752
+   },
+   {
+    "w": "gemiyi",
+    "start": 5.752,
+    "end": 6.203
+   },
+   {
+    "w": "avucundaki",
+    "start": 6.203,
+    "end": 6.955
+   },
+   {
+    "w": "alevle",
+    "start": 6.955,
+    "end": 7.406
+   },
+   {
+    "w": "kurtarırdın.",
+    "start": 7.406,
+    "end": 8.008
+   }
+  ]
+ },
+ {
+  "sec": "BEBEK",
+  "text": "Ama şimdilik bir bebeksin.",
+  "start": 8.448,
+  "end": 9.801,
+  "words": [
+   {
+    "w": "Ama",
+    "start": 8.448,
+    "end": 8.748
+   },
+   {
+    "w": "şimdilik",
+    "start": 8.748,
+    "end": 9.2
+   },
+   {
+    "w": "bir",
+    "start": 9.2,
+    "end": 9.35
+   },
+   {
+    "w": "bebeksin.",
+    "start": 9.35,
+    "end": 9.801
+   }
+  ]
+ }
+]

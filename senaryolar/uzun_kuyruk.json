@@ -1,0 +1,241 @@
+[
+  {
+    "id": "uzun-evliya-celebi",
+    "baslik": "1630 İstanbul'unda Evliya Çelebi Olarak Doğsaydın Ne Olurdu?",
+    "aciklama": "Yirmi yaşında gördüğün bir rüya seni kırk yıl boyunca üç kıtaya sürükleseydi ne yapardın? 17. yüzyıl İstanbul'undan Viyana kapılarına uzanan o sıra dışı hayat!\n\nSen olsan yola çıkar mıydın, yoksa sarayda kalır mıydın? Yorumlarda yaz!\n\n#tarih #osmanlı #evliyaçelebi #animasyon #hikaye #belgesel",
+    "etiketler": ["tarih", "osmanlı", "evliya çelebi", "doğsaydın", "hikaye", "animasyon"],
+    "kapakYazi": "EVLİYA ÇELEBİ",
+    "kapakAlt": "3 KITA · 40 YIL",
+    "ekran": {
+      "ad": ["EVLİYA", "ÇELEBİ"],
+      "adAlt": "(yani sen)",
+      "vurgu1": "SEYAHAT!",
+      "vurgu2": "ÜÇ KITA",
+      "fisilti": "“gitme…”",
+      "bebek": "SEN",
+      "bebekAlt": "0 yaşında"
+    },
+    "karakter": {
+      "ten": ["#d89f72", "#a87048", "#ecc098"],
+      "sac": "#241610",
+      "biyik": "ince",
+      "sakal": "kirli",
+      "baslikTip": "sarik",
+      "renk": ["#256d6b", "#154544"],
+      "serit": "#e0a93f",
+      "goz": "#3d2514"
+    },
+    "mekan": "istanbul",
+    "metin": "Bin altı yüz otuz yılında İstanbul'da Evliya Çelebi olarak doğsaydın, sarayın en rahat odaları seni beklerdi. Ama yirmi yaşında bir gece rüyanda şefaat yerine seyahat diledin ve bütün kaderin değişti. Sabah kalktığında elinde sadece bir divit, bir defter ve bitmeyen bir merak vardı. Önce Bursa sokaklarına, ardından Erzurum dağlarına, oradan da Viyana önlerine yürüdün. Kimi gece karlı bir handa donmaktan son anda kurtuldun, kimi gece bir paşanın sofrasında en gizli sırları dinledin. Her gördüğün şehri, her duyduğun dili tek tek yazdın. Kırk yıl boyunca durmadan yürüdün, çünkü senin için ev duvarların arası değil, yolun kendisiydi. Ama şimdilik, İstanbul'da beşikte bir bebeksin.",
+    "bolumler": [
+      { "tip": "kanca_portre", "soz": 0, "duygu": "duz" },
+      { "tip": "istanbul_pan", "soz": 12, "duygu": "duz" },
+      { "tip": "yakin_yuz", "soz": 22, "duygu": "saskin", "yaziKey": "vurgu1" },
+      { "tip": "mekan_yuru", "soz": 34, "duygu": "gulus" },
+      { "tip": "istanbul_pan", "soz": 48, "duygu": "duz", "yaziKey": "vurgu2" },
+      { "tip": "tehdit_golge", "soz": 62, "duygu": "uzgun" },
+      { "tip": "saray_taht", "soz": 76, "duygu": "duz" },
+      { "tip": "fisilti_yuz", "soz": 90, "duygu": "sikik" },
+      { "tip": "goz_yakindan", "soz": 102, "duygu": "sikik" },
+      { "tip": "bebek_final", "soz": 112, "duygu": "mutlu" }
+    ]
+  },
+  {
+    "id": "uzun-mimar-sinan",
+    "baslik": "Mimar Sinan Olarak Doğsaydın Süleymaniye'yi Nasıl Yapardın?",
+    "aciklama": "Ağırnas'ta taş ustası olarak başlayıp yüzlerce esere imza atan bir dehanın gözünden 16. yüzyıl!\n\nSence Mimar Sinan'ın en etkileyici eseri hangisi? Yorumlara bırak!\n\n#mimarsinan #osmanlı #tarih #süleymaniye #animasyon #hikaye",
+    "etiketler": ["mimar sinan", "osmanlı", "tarih", "süleymaniye", "selimiye", "doğsaydın"],
+    "kapakYazi": "MİMAR SİNAN",
+    "kapakAlt": "YÜZYILLIK DEHA",
+    "ekran": {
+      "ad": ["MİMAR", "SİNAN"],
+      "adAlt": "(yani sen)",
+      "vurgu1": "KUBBE!",
+      "vurgu2": "DÖRT YÜZ ESER",
+      "fisilti": "“yıkılır…”",
+      "bebek": "SEN",
+      "bebekAlt": "0 yaşında"
+    },
+    "karakter": {
+      "ten": ["#cfa076", "#9f6c46", "#e6bc96"],
+      "sac": "#6e655e",
+      "biyik": "dolgun",
+      "sakal": "uzun",
+      "baslikTip": "sarik",
+      "renk": ["#7a3038", "#4d1a20"],
+      "serit": "#d9a066",
+      "goz": "#3a2415"
+    },
+    "mekan": "sokak",
+    "metin": "Bin dört yüz doksan yılında Kayseri'de Mimar Sinan olarak doğsaydın, çocukluğun taşları ve kemerleri izleyerek geçerdi. Orduyla birlikte köprüler kurdun, kaleler gördün, her taşın yükünü ellerinle tarttın. Elli yaşına geldiğinde herkes senin için artık yaşlandı dedi. Oysa senin asıl hikayen tam o gün başlıyordu. Padişahın karşısına çıkıp İstanbul'un tepesine dev bir kubbe çizeceğini söyledin. Herkes bu kubbe çöker diye fısıldarken sen temelin altına yıllarca bekleyen harcı döktün, sesin yankısı için boş küpler yerleştirdin. Depremler geçti, yüzyıllar geçti ama taşların yerinden oynamadı. Yüz yaşına yaklaşırken bile elinde pergelle yeni bir çizim yapıyordun. Ama şimdilik, beşikte bir bebeksin.",
+    "bolumler": [
+      { "tip": "kanca_portre", "soz": 0, "duygu": "duz" },
+      { "tip": "mekan_yuru", "soz": 12, "duygu": "duz" },
+      { "tip": "dukkan_ic", "soz": 24, "duygu": "duz" },
+      { "tip": "yakin_yuz", "soz": 36, "duygu": "gulus", "yaziKey": "vurgu1" },
+      { "tip": "saray_taht", "soz": 48, "duygu": "duz" },
+      { "tip": "tehdit_golge", "soz": 62, "duygu": "sikik" },
+      { "tip": "fisilti_yuz", "soz": 74, "duygu": "sikik" },
+      { "tip": "istanbul_pan", "soz": 88, "duygu": "gulus", "yaziKey": "vurgu2" },
+      { "tip": "goz_yakindan", "soz": 100, "duygu": "duz" },
+      { "tip": "bebek_final", "soz": 110, "duygu": "mutlu" }
+    ]
+  },
+  {
+    "id": "uzun-takiyuddin",
+    "baslik": "1577'de Takiyüddin Olarak Doğsaydın Yıldızlara Nasıl Bakardın?",
+    "aciklama": "İstanbul'un ilk büyük rasathanesini kuran astronom Takiyüddin'in sıra dışı hikayesi!\n\nTarihte hangi bilim insanının yerinde olmak isterdin? Yorumda buluşalım!\n\n#takiyüddin #astronomi #osmanlı #tarih #bilim #animasyon",
+    "etiketler": ["takiyüddin", "rasathane", "osmanlı", "bilim tarihi", "doğsaydın", "animasyon"],
+    "kapakYazi": "TAKİYÜDDİN",
+    "kapakAlt": "İSTANBUL 1577",
+    "ekran": {
+      "ad": ["TAKİYÜDDİN"],
+      "adAlt": "(yani sen)",
+      "vurgu1": "KUYRUKLU YILDIZ",
+      "vurgu2": "GÖKYÜZÜ",
+      "fisilti": "“yasak…”",
+      "bebek": "SEN",
+      "bebekAlt": "0 yaşında"
+    },
+    "karakter": {
+      "ten": ["#d69e74", "#a66f48", "#eab994"],
+      "sac": "#2b2019",
+      "biyik": "dolgun",
+      "sakal": "dolgun",
+      "baslikTip": "sarik",
+      "renk": ["#2a3f6e", "#182545"],
+      "serit": "#e8c468",
+      "goz": "#332211"
+    },
+    "mekan": "gizliOda",
+    "metin": "Bin beş yüz yetmiş yedi yılında İstanbul'da Takiyüddin olarak doğsaydın, geceleri herkes uyurken sen Tophane sırtlarında gökyüzünü ölçerdin. Kendi ellerinle mekanik saatler, dev usturlaplar ve pirinç halkalar yaptın. Bir gece gökyüzünde upuzun bir kuyruklu yıldız belirdi. Bütün şehir korkuyla pencerelere koşarken sen defterine yıldızın hızını ve açısını yazdın. Padişah senden geleceği okumanı bekliyordu ama senin derdin göğün matematiğini çözmekti. Karanlıkta dedikodular büyüdü, rasathanenin uğursuzluk getirdiği fısıldandı. Bir sabah topların gürültüsüyle kulelerin yıkıldığını gördün ama hesapların çoktan kitaplara geçmişti. Ama şimdilik, göğe bakan beşikte bir bebeksin.",
+    "bolumler": [
+      { "tip": "kanca_portre", "soz": 0, "duygu": "duz" },
+      { "tip": "gizli_oda", "soz": 14, "duygu": "duz" },
+      { "tip": "istanbul_pan", "soz": 28, "duygu": "saskin", "yaziKey": "vurgu1" },
+      { "tip": "yakin_yuz", "soz": 42, "duygu": "duz", "yaziKey": "vurgu2" },
+      { "tip": "saray_taht", "soz": 56, "duygu": "duz" },
+      { "tip": "tehdit_golge", "soz": 68, "duygu": "sikik" },
+      { "tip": "fisilti_yuz", "soz": 80, "duygu": "sikik" },
+      { "tip": "goz_yakindan", "soz": 92, "duygu": "uzgun" },
+      { "tip": "bebek_final", "soz": 104, "duygu": "mutlu" }
+    ]
+  },
+  {
+    "id": "uzun-galata-fenercisi",
+    "baslik": "1650 İstanbul'unda Galata Fenercisi Olarak Doğsaydın?",
+    "aciklama": "Boğaz'ın en fırtınalı gecelerinde gemilere yol gösteren yalnız bir fenercinin gözünden eski İstanbul!\n\nBöyle bir görevde gece yarısı tek başına kalabilir miydin? Yorumlarda yaz!\n\n#galata #istanbul #tarih #hikaye #doğsaydın #animasyon",
+    "etiketler": ["galata", "fenerci", "eski istanbul", "osmanlı", "doğsaydın", "hikaye"],
+    "kapakYazi": "GALATA FENERCİSİ",
+    "kapakAlt": "BOĞAZ'IN GÖZÜ",
+    "ekran": {
+      "ad": ["GALATA", "FENERCİSİ"],
+      "adAlt": "(yani sen)",
+      "vurgu1": "FIRTINA!",
+      "vurgu2": "KARANLIK",
+      "fisilti": "“söndür…”",
+      "bebek": "SEN",
+      "bebekAlt": "0 yaşında"
+    },
+    "karakter": {
+      "ten": ["#cb9062", "#9b643c", "#e0ad82"],
+      "sac": "#302118",
+      "biyik": "pala",
+      "sakal": "kirli",
+      "baslikTip": "bekci",
+      "renk": ["#5e5a34", "#3b381e"],
+      "serit": "#e0a236",
+      "goz": "#4a2c18"
+    },
+    "mekan": "sokak",
+    "metin": "Bin altı yüz elli yılında Galata'da fenerci olarak doğsaydın, her akşam güneş batarken yüzlerce basamağı tek başına çıkardın. Aşağıda Karadeniz'den gelen dev gemiler karanlıkta yol ararken, bütün Boğaz'ın kaderi senin elindeki tek bir aleve bağlı olurdu. Rüzgar camları döver, yağmur taş merdivenlerden süzülürdü ama o fitil sabaha kadar sönmemeliydi. Bir gece limana yaklaşan gizemli bir kadırga ışığı söndürmeni işaret etti. Karşılığında kese dolusu altın teklif edildi. Eğer alevi kısarsan gemiler kayalara çarpacaktı, yakarsan karanlıktaki adamlar kapına dayanacaktı. Ama şimdilik, fenerin dibinde beşikte bir bebeksin.",
+    "bolumler": [
+      { "tip": "kanca_portre", "soz": 0, "duygu": "duz" },
+      { "tip": "istanbul_pan", "soz": 14, "duygu": "duz" },
+      { "tip": "yakin_yuz", "soz": 28, "duygu": "duz", "yaziKey": "vurgu1" },
+      { "tip": "mekan_yuru", "soz": 42, "duygu": "sikik" },
+      { "tip": "tehdit_golge", "soz": 58, "duygu": "sikik", "yaziKey": "vurgu2" },
+      { "tip": "fisilti_yuz", "soz": 72, "duygu": "sikik" },
+      { "tip": "goz_yakindan", "soz": 86, "duygu": "saskin" },
+      { "tip": "bebek_final", "soz": 98, "duygu": "mutlu" }
+    ]
+  },
+  {
+    "id": "uzun-kapalicarsi-kuyumcu",
+    "baslik": "1680'de Kapalıçarşı Kuyumcusu Olarak Doğsaydın?",
+    "aciklama": "Altınların, gizli kasaların ve saray siparişlerinin arasında geçen tehlikeli bir zanaat hayatı!\n\nBöyle bir sırrı saklayabilir miydin? Yorumlarda tartışalım!\n\n#kapalıçarşı #osmanlı #tarih #hikaye #doğsaydın #animasyon",
+    "etiketler": ["kapalıçarşı", "kuyumcu", "osmanlı", "tarih", "doğsaydın", "animasyon"],
+    "kapakYazi": "KAPALIÇARŞI USTASI",
+    "kapakAlt": "ALTIN VE SIR",
+    "ekran": {
+      "ad": ["KUYUMCU", "USTASI"],
+      "adAlt": "(yani sen)",
+      "vurgu1": "SAF ALTIN",
+      "vurgu2": "SAHTE MÜHÜR",
+      "fisilti": "“kimseye…”",
+      "bebek": "SEN",
+      "bebekAlt": "0 yaşında"
+    },
+    "karakter": {
+      "ten": ["#d8a076", "#ae754c", "#eab98d"],
+      "sac": "#3a2a20",
+      "biyik": "dolgun",
+      "sakal": "kisa",
+      "baslikTip": "takke",
+      "renk": ["#5a4a86", "#3c3060"],
+      "serit": "#f0c55c",
+      "goz": "#4a3018"
+    },
+    "mekan": "dukkan",
+    "metin": "Bin altı yüz seksen yılında Kapalıçarşı'da kuyumcu olarak doğsaydın, bütün günün körük ateşi ve altın terazisi başında geçerdi. Çarşıdaki herkes senin elinden çıkan yüzükleri konuşurdu ama asıl işin karanlık çöktükten sonra başlardı. Bir akşam kepenkler kapandıktan sonra içeriye yüzü örtülü bir ulak girdi ve masaya kırık bir mühür bıraktı. Aynısını sabaha kadar yapmanı istedi. Eğer yaparsan saraydaki büyük bir oyuna ortak olacaktın, reddedersen dükkanın sabahı görmeyecekti. Terazinin bir kefesinde altın, diğer kefesinde ise kendi hayatın duruyordu. Ama şimdilik, beşikte bir bebeksin.",
+    "bolumler": [
+      { "tip": "kanca_portre", "soz": 0, "duygu": "duz" },
+      { "tip": "dukkan_ic", "soz": 14, "duygu": "gulus" },
+      { "tip": "yakin_yuz", "soz": 28, "duygu": "duz", "yaziKey": "vurgu1" },
+      { "tip": "gizli_oda", "soz": 42, "duygu": "sikik" },
+      { "tip": "tehdit_golge", "soz": 56, "duygu": "sikik", "yaziKey": "vurgu2" },
+      { "tip": "fisilti_yuz", "soz": 70, "duygu": "sikik" },
+      { "tip": "goz_yakindan", "soz": 84, "duygu": "uzgun" },
+      { "tip": "bebek_final", "soz": 96, "duygu": "mutlu" }
+    ]
+  },
+  {
+    "id": "uzun-matrakci-nasuh",
+    "baslik": "Matrakçı Nasuh Olarak Doğsaydın Savaşları Nasıl Çizerdin?",
+    "aciklama": "Hem kılıç ustası hem de şehirlerin kuş bakışı haritasını çizen büyük nakkaş Matrakçı Nasuh'un hikayesi!\n\nTarihin en ilginç çok yönlü karakteri kim sence? Yorumlara yaz!\n\n#matrakçınasuh #osmanlı #tarih #harita #animasyon #doğsaydın",
+    "etiketler": ["matrakçı nasuh", "osmanlı", "tarih", "harita", "doğsaydın", "animasyon"],
+    "kapakYazi": "MATRAKÇI NASUH",
+    "kapakAlt": "KILIÇ VE KALEM",
+    "ekran": {
+      "ad": ["MATRAKÇI", "NASUH"],
+      "adAlt": "(yani sen)",
+      "vurgu1": "KUŞ BAKIŞI",
+      "vurgu2": "HARİTA!",
+      "fisilti": "“dikkat…”",
+      "bebek": "SEN",
+      "bebekAlt": "0 yaşında"
+    },
+    "karakter": {
+      "ten": ["#d39a6e", "#a86d45", "#e8b588"],
+      "sac": "#1c130f",
+      "biyik": "pala",
+      "sakal": "kirli",
+      "baslikTip": "sorguc",
+      "renk": ["#8f2d1e", "#5f1b12"],
+      "serit": "#e4b14a",
+      "goz": "#3a2415"
+    },
+    "mekan": "saray",
+    "metin": "Bin beş yüz otuz yılında Matrakçı Nasuh olarak doğsaydın, bir elinde tahta kılıç diğer elinde ince fırça taşırdın. Seferlere orduyla birlikte gider, akşam çadırda bütün kaleleri sanki gökyüzünden bakıyormuş gibi tek tek kağıda çizerdin. Kimse uçmadan bir şehrin nasıl böyle çizildiğine akıl erdiremezdi. Sen sadece şehirleri değil, matematik kitaplarını ve yeni dövüş oyunlarını da yazardın. Padişahın önünde kılıç gösterisi yaptıktan sonra gece boyunca mum ışığında İstanbul'un her sokağını, her gemisini boyardın. Yüzyıllar sonra bile insanlar senin çizimlerine bakıp o günleri görecekti. Ama şimdilik, beşikte bir bebeksin.",
+    "bolumler": [
+      { "tip": "kanca_portre", "soz": 0, "duygu": "duz" },
+      { "tip": "saray_taht", "soz": 14, "duygu": "duz" },
+      { "tip": "yakin_yuz", "soz": 28, "duygu": "gulus", "yaziKey": "vurgu1" },
+      { "tip": "istanbul_pan", "soz": 42, "duygu": "duz", "yaziKey": "vurgu2" },
+      { "tip": "gizli_oda", "soz": 58, "duygu": "duz" },
+      { "tip": "tehdit_golge", "soz": 72, "duygu": "sikik" },
+      { "tip": "goz_yakindan", "soz": 86, "duygu": "saskin" },
+      { "tip": "bebek_final", "soz": 96, "duygu": "mutlu" }
+    ]
+  }
+]

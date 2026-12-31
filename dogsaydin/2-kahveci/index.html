@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,"><title>doğsaydın filmi</title>
+<style>
+  @font-face { font-family: Slab; font-weight: 800; src: url(fonts/roboto-slab-latin-ext-800-normal.woff2) format('woff2'); unicode-range: U+0100-024F, U+1E00-1EFF; }
+  @font-face { font-family: Slab; font-weight: 800; src: url(fonts/roboto-slab-latin-800-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+2000-206F; }
+  @font-face { font-family: Slab; font-weight: 900; src: url(fonts/roboto-slab-latin-ext-900-normal.woff2) format('woff2'); unicode-range: U+0100-024F, U+1E00-1EFF; }
+  @font-face { font-family: Slab; font-weight: 900; src: url(fonts/roboto-slab-latin-900-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+2000-206F; }
+  @font-face { font-family: Ital; font-weight: 600; font-style: italic; src: url(fonts/playfair-display-latin-ext-600-italic.woff2) format('woff2'); unicode-range: U+0100-024F, U+1E00-1EFF; }
+  @font-face { font-family: Ital; font-weight: 600; font-style: italic; src: url(fonts/playfair-display-latin-600-italic.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+2000-206F; }
+  @font-face { font-family: Round; font-weight: 800; src: url(fonts/nunito-latin-ext-800-normal.woff2) format('woff2'); unicode-range: U+0100-024F, U+1E00-1EFF; }
+  @font-face { font-family: Round; font-weight: 800; src: url(fonts/nunito-latin-800-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+2000-206F; }
+  @font-face { font-family: Round; font-weight: 900; src: url(fonts/nunito-latin-ext-900-normal.woff2) format('woff2'); unicode-range: U+0100-024F, U+1E00-1EFF; }
+  @font-face { font-family: Round; font-weight: 900; src: url(fonts/nunito-latin-900-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+2000-206F; }
+  @font-face { font-family: Hand; font-weight: 700; src: url(fonts/caveat-latin-ext-700-normal.woff2) format('woff2'); unicode-range: U+0100-024F; }
+  @font-face { font-family: Hand; font-weight: 700; src: url(fonts/caveat-latin-700-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+2000-206F; }
+  @font-face { font-family: Inter; font-weight: 500; src: url(fonts/inter-latin-ext-500-normal.woff2) format('woff2'); unicode-range: U+0100-024F; }
+  @font-face { font-family: Inter; font-weight: 500; src: url(fonts/inter-latin-500-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+2000-206F; }
+  html, body { margin: 0; background: #111; }
+  canvas { display: block; width: 100vw; max-height: 94vh; object-fit: contain; height: auto; margin: auto; }
+  #bilgi { color: #bbb; font: 500 14px/1.6 Inter, sans-serif; padding: 6px 14px; }
+</style>
+</head>
+<body>
+<canvas id="cv"></canvas><div id="bilgi"></div>
+<script>
+// Hangi film? ?film=ad (yoksa paket.json'daki). Sıra önemli: kelime zamanları → çizim araçları → çekim listesi → çekimler → main.js
+(async () => {
+  const oku = async u => { const r = await fetch(u); if (!r.ok) throw new Error(u + ' bulunamadı'); return r.json(); };
+  try {
+    const paket = await oku('paket.json'), film = new URLSearchParams(location.search).get('film') || paket.film, K = 'filmler/' + film + '/', F = await oku(K + 'film.json');
+    window.FILM = { ad: film, klasor: K, ...F }; document.title = F.ad || film;
+    for (const src of [K + 'zaman.js', ...paket.kaynak.map(f => 'src/' + f), K + 'plan.js', ...F.cekimler.map(f => K + 'cekimler/' + f), 'src/main.js'])
+      await new Promise((ok, bad) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => bad(new Error(src + ' yüklenemedi')); document.body.append(s); });
+  } catch (e) { window.hata = String(e.message || e); document.getElementById('bilgi').textContent = 'HATA: ' + window.hata; }
+})();
+</script>
+</body>
+</html>

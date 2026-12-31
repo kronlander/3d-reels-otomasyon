@@ -1,4 +1,4 @@
-name: Gece Önceden Üretim (3 Shorts + 1 Video)
+name: Gece Önceden Üretim (3 Shorts + 2 Uzun Video)
 
 on:
   schedule:
@@ -48,7 +48,9 @@ jobs:
           sudo apt-get update && sudo apt-get install -y ffmpeg
 
       - name: Paketleri kur
-        run: npm ci
+        run: |
+          npm ci
+          cd dogsaydin && npm ci && cd ..
 
       - name: Videoları önceden üret (paylaşmadan)
         env:
@@ -79,5 +81,5 @@ jobs:
         run: |
           git config user.name "otomasyon-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add senaryolar/gecmis.json senaryolar/kuyruk.json 2>/dev/null || true
+          git add senaryolar/gecmis.json senaryolar/kuyruk.json senaryolar/uzun_gecmis.json senaryolar/uzun_kuyruk.json 2>/dev/null || true
           git diff --staged --quiet || (git commit -m "chore: gece üretimi konu geçmişi" && git push)

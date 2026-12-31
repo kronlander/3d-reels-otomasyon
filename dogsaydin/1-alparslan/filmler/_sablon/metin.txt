@@ -1,0 +1,10 @@
+# BURASI DEĞİŞİR: filmin anlatımı. Her satır bir cümle. # ile başlayan satırlar ve [KÖŞELİ] başlıklar okunmaz.
+# Kısa cümle kurun: bir cümle 1–2 çekim eder. "…" bilinçli bir duraktır.
+# Metni değiştirince:  python ../ses-araclari/zamanla.py filmler/benim-filmim
+# Komut her kelimenin numarasını yazar. O numaraları plan.js içindeki SOZ listesine geçirin.
+
+[KANCA]
+Bozkırda bir ulak olarak doğsaydın,
+fırtınaya tek başına dalardın.
+Elindeki mektup bir savaşı durdururdu.
+Ama şimdilik, bir bebeksin.

@@ -1,0 +1,696 @@
+[
+ {
+  "sec": "KANCA",
+  "text": "Kratos olarak doğsaydın,",
+  "start": 0.133,
+  "end": 1.544,
+  "words": [
+   {
+    "w": "Kratos",
+    "start": 0.133,
+    "end": 0.59
+   },
+   {
+    "w": "olarak",
+    "start": 0.648,
+    "end": 0.952
+   },
+   {
+    "w": "doğsaydın,",
+    "start": 0.99,
+    "end": 1.544
+   }
+  ]
+ },
+ {
+  "sec": "KANCA",
+  "text": "kardeşinin izlerini kendi derine kazırdın.",
+  "start": 1.944,
+  "end": 4.25,
+  "words": [
+   {
+    "w": "kardeşinin",
+    "start": 1.944,
+    "end": 2.591
+   },
+   {
+    "w": "izlerini",
+    "start": 2.63,
+    "end": 2.991
+   },
+   {
+    "w": "kendi",
+    "start": 3.068,
+    "end": 3.411
+   },
+   {
+    "w": "derine",
+    "start": 3.45,
+    "end": 3.735
+   },
+   {
+    "w": "kazırdın.",
+    "start": 3.792,
+    "end": 4.25
+   }
+  ]
+ },
+ {
+  "sec": "KANCA",
+  "text": "Sonra karının ve kızının külünü teninde taşırdın.",
+  "start": 4.611,
+  "end": 7.68,
+  "words": [
+   {
+    "w": "Sonra",
+    "start": 4.611,
+    "end": 4.897
+   },
+   {
+    "w": "karının",
+    "start": 5.259,
+    "end": 5.698
+   },
+   {
+    "w": "ve",
+    "start": 5.755,
+    "end": 5.812
+   },
+   {
+    "w": "kızının",
+    "start": 5.889,
+    "end": 6.27
+   },
+   {
+    "w": "külünü",
+    "start": 6.346,
+    "end": 6.65
+   },
+   {
+    "w": "teninde",
+    "start": 6.784,
+    "end": 7.184
+   },
+   {
+    "w": "taşırdın.",
+    "start": 7.241,
+    "end": 7.68
+   }
+  ]
+ },
+ {
+  "sec": "KANCA",
+  "text": "Sonra tanrıları tek tek öldürürdün.",
+  "start": 8.175,
+  "end": 10.652,
+  "words": [
+   {
+    "w": "Sonra",
+    "start": 8.175,
+    "end": 8.499
+   },
+   {
+    "w": "tanrıları",
+    "start": 8.67,
+    "end": 9.223
+   },
+   {
+    "w": "tek",
+    "start": 9.432,
+    "end": 9.699
+   },
+   {
+    "w": "tek",
+    "start": 9.833,
+    "end": 10.024
+   },
+   {
+    "w": "öldürürdün.",
+    "start": 10.1,
+    "end": 10.652
+   }
+  ]
+ },
+ {
+  "sec": "KANCA",
+  "text": "Ve bir gün, avucunda yine kül olacak.",
+  "start": 11.186,
+  "end": 13.91,
+  "words": [
+   {
+    "w": "Ve",
+    "start": 11.186,
+    "end": 11.262
+   },
+   {
+    "w": "bir",
+    "start": 11.376,
+    "end": 11.51
+   },
+   {
+    "w": "gün,",
+    "start": 11.529,
+    "end": 11.719
+   },
+   {
+    "w": "avucunda",
+    "start": 12.291,
+    "end": 12.806
+   },
+   {
+    "w": "yine",
+    "start": 12.977,
+    "end": 13.244
+   },
+   {
+    "w": "kül",
+    "start": 13.339,
+    "end": 13.491
+   },
+   {
+    "w": "olacak.",
+    "start": 13.549,
+    "end": 13.91
+   }
+  ]
+ },
+ {
+  "sec": "KANCA",
+  "text": "Bu kez… katil sen değilsin.",
+  "start": 14.426,
+  "end": 16.35,
+  "words": [
+   {
+    "w": "Bu",
+    "start": 14.426,
+    "end": 14.502
+   },
+   {
+    "w": "kez",
+    "start": 14.559,
+    "end": 14.807
+   },
+   {
+    "w": "katil",
+    "start": 15.359,
+    "end": 15.702
+   },
+   {
+    "w": "sen",
+    "start": 15.74,
+    "end": 15.911
+   },
+   {
+    "w": "değilsin.",
+    "start": 15.95,
+    "end": 16.35
+   }
+  ]
+ },
+ {
+  "sec": "KANCA",
+  "text": "Ama şimdilik, Sparta'da bir bebeksin.",
+  "start": 17.15,
+  "end": 19.399,
+  "words": [
+   {
+    "w": "Ama",
+    "start": 17.15,
+    "end": 17.265
+   },
+   {
+    "w": "şimdilik,",
+    "start": 17.341,
+    "end": 17.798
+   },
+   {
+    "w": "Sparta'da",
+    "start": 18.179,
+    "end": 18.713
+   },
+   {
+    "w": "bir",
+    "start": 18.77,
+    "end": 18.885
+   },
+   {
+    "w": "bebeksin.",
+    "start": 18.904,
+    "end": 19.399
+   }
+  ]
+ },
+ {
+  "sec": "SİMGELER",
+  "text": "Ne zincir var, ne balta. Sakal bile yok.",
+  "start": 19.932,
+  "end": 22.81,
+  "words": [
+   {
+    "w": "Ne",
+    "start": 19.932,
+    "end": 20.009
+   },
+   {
+    "w": "zincir",
+    "start": 20.085,
+    "end": 20.485
+   },
+   {
+    "w": "var,",
+    "start": 20.523,
+    "end": 20.848
+   },
+   {
+    "w": "ne",
+    "start": 20.962,
+    "end": 21.038
+   },
+   {
+    "w": "balta.",
+    "start": 21.152,
+    "end": 21.533
+   },
+   {
+    "w": "Sakal",
+    "start": 21.971,
+    "end": 22.372
+   },
+   {
+    "w": "bile",
+    "start": 22.43,
+    "end": 22.601
+   },
+   {
+    "w": "yok.",
+    "start": 22.639,
+    "end": 22.81
+   }
+  ]
+ },
+ {
+  "sec": "ÇOCUKLUK",
+  "text": "Kardeşin Deimos'u iki tanrı götürüyor.",
+  "start": 23.592,
+  "end": 26.032,
+  "words": [
+   {
+    "w": "Kardeşin",
+    "start": 23.592,
+    "end": 24.088
+   },
+   {
+    "w": "Deimos'u",
+    "start": 24.183,
+    "end": 24.679
+   },
+   {
+    "w": "iki",
+    "start": 24.908,
+    "end": 25.098
+   },
+   {
+    "w": "tanrı",
+    "start": 25.174,
+    "end": 25.536
+   },
+   {
+    "w": "götürüyor.",
+    "start": 25.575,
+    "end": 26.032
+   }
+  ]
+ },
+ {
+  "sec": "ÇOCUKLUK",
+  "text": "Onun kırmızı lekelerini kendi tenine işletiyorsun.",
+  "start": 26.509,
+  "end": 29.121,
+  "words": [
+   {
+    "w": "Onun",
+    "start": 26.509,
+    "end": 26.7
+   },
+   {
+    "w": "kırmızı",
+    "start": 26.757,
+    "end": 27.138
+   },
+   {
+    "w": "lekelerini",
+    "start": 27.176,
+    "end": 27.652
+   },
+   {
+    "w": "kendi",
+    "start": 27.748,
+    "end": 28.091
+   },
+   {
+    "w": "tenine",
+    "start": 28.149,
+    "end": 28.453
+   },
+   {
+    "w": "işletiyorsun.",
+    "start": 28.51,
+    "end": 29.121
+   }
+  ]
+ },
+ {
+  "sec": "YETİŞKİN",
+  "text": "Bir savaşta, hayatını savaş tanrısına adıyorsun.",
+  "start": 29.864,
+  "end": 32.724,
+  "words": [
+   {
+    "w": "Bir",
+    "start": 29.864,
+    "end": 29.979
+   },
+   {
+    "w": "savaşta,",
+    "start": 29.998,
+    "end": 30.474
+   },
+   {
+    "w": "hayatını",
+    "start": 30.855,
+    "end": 31.37
+   },
+   {
+    "w": "savaş",
+    "start": 31.466,
+    "end": 31.79
+   },
+   {
+    "w": "tanrısına",
+    "start": 31.847,
+    "end": 32.286
+   },
+   {
+    "w": "adıyorsun.",
+    "start": 32.324,
+    "end": 32.724
+   }
+  ]
+ },
+ {
+  "sec": "YETİŞKİN",
+  "text": "Bir baskında gözün dönüyor. Yerdekiler: karın ve kızın.",
+  "start": 33.124,
+  "end": 37.776,
+  "words": [
+   {
+    "w": "Bir",
+    "start": 33.124,
+    "end": 33.239
+   },
+   {
+    "w": "baskında",
+    "start": 33.277,
+    "end": 33.734
+   },
+   {
+    "w": "gözün",
+    "start": 33.906,
+    "end": 34.249
+   },
+   {
+    "w": "dönüyor.",
+    "start": 34.325,
+    "end": 34.707
+   },
+   {
+    "w": "Yerdekiler:",
+    "start": 35.24,
+    "end": 35.908
+   },
+   {
+    "w": "karın",
+    "start": 36.441,
+    "end": 36.785
+   },
+   {
+    "w": "ve",
+    "start": 37.28,
+    "end": 37.356
+   },
+   {
+    "w": "kızın.",
+    "start": 37.47,
+    "end": 37.776
+   }
+  ]
+ },
+ {
+  "sec": "YETİŞKİN",
+  "text": "Külleri tenine yapışıyor: artık Sparta'nın Hayaletisin.",
+  "start": 38.386,
+  "end": 41.97,
+  "words": [
+   {
+    "w": "Külleri",
+    "start": 38.386,
+    "end": 38.806
+   },
+   {
+    "w": "tenine",
+    "start": 38.863,
+    "end": 39.168
+   },
+   {
+    "w": "yapışıyor:",
+    "start": 39.225,
+    "end": 39.72
+   },
+   {
+    "w": "artık",
+    "start": 40.273,
+    "end": 40.521
+   },
+   {
+    "w": "Sparta'nın",
+    "start": 40.616,
+    "end": 41.189
+   },
+   {
+    "w": "Hayaletisin.",
+    "start": 41.246,
+    "end": 41.97
+   }
+  ]
+ },
+ {
+  "sec": "YETİŞKİN",
+  "text": "Ares'i öldürüyorsun. Sonra babanı: Zeus'u.",
+  "start": 42.542,
+  "end": 45.383,
+  "words": [
+   {
+    "w": "Ares'i",
+    "start": 42.542,
+    "end": 42.866
+   },
+   {
+    "w": "öldürüyorsun.",
+    "start": 42.923,
+    "end": 43.514
+   },
+   {
+    "w": "Sonra",
+    "start": 43.8,
+    "end": 44.049
+   },
+   {
+    "w": "babanı:",
+    "start": 44.125,
+    "end": 44.43
+   },
+   {
+    "w": "Zeus'u.",
+    "start": 45.002,
+    "end": 45.383
+   }
+  ]
+ },
+ {
+  "sec": "KUZEY",
+  "text": "Kuzeye kaçıp yeni bir aile kuruyorsun.",
+  "start": 46.146,
+  "end": 48.149,
+  "words": [
+   {
+    "w": "Kuzeye",
+    "start": 46.146,
+    "end": 46.47
+   },
+   {
+    "w": "kaçıp",
+    "start": 46.509,
+    "end": 46.775
+   },
+   {
+    "w": "yeni",
+    "start": 47.023,
+    "end": 47.214
+   },
+   {
+    "w": "bir",
+    "start": 47.271,
+    "end": 47.348
+   },
+   {
+    "w": "aile",
+    "start": 47.405,
+    "end": 47.652
+   },
+   {
+    "w": "kuruyorsun.",
+    "start": 47.69,
+    "end": 48.149
+   }
+  ]
+ },
+ {
+  "sec": "KUZEY",
+  "text": "O kadın ölünce, avucunda yine kül var.",
+  "start": 48.701,
+  "end": 51.352,
+  "words": [
+   {
+    "w": "O",
+    "start": 48.701,
+    "end": 48.721
+   },
+   {
+    "w": "kadın",
+    "start": 48.835,
+    "end": 49.083
+   },
+   {
+    "w": "ölünce,",
+    "start": 49.254,
+    "end": 49.579
+   },
+   {
+    "w": "avucunda",
+    "start": 50.074,
+    "end": 50.532
+   },
+   {
+    "w": "yine",
+    "start": 50.647,
+    "end": 50.875
+   },
+   {
+    "w": "kül",
+    "start": 50.951,
+    "end": 51.124
+   },
+   {
+    "w": "var.",
+    "start": 51.181,
+    "end": 51.352
+   }
+  ]
+ },
+ {
+  "sec": "KUZEY",
+  "text": "Bu kez katil sen değilsin. Oğlunla onu en yüksek dağa taşıyorsun.",
+  "start": 51.849,
+  "end": 56.425,
+  "words": [
+   {
+    "w": "Bu",
+    "start": 51.849,
+    "end": 51.925
+   },
+   {
+    "w": "kez",
+    "start": 52.001,
+    "end": 52.21
+   },
+   {
+    "w": "katil",
+    "start": 52.268,
+    "end": 52.669
+   },
+   {
+    "w": "sen",
+    "start": 52.726,
+    "end": 52.897
+   },
+   {
+    "w": "değilsin.",
+    "start": 52.954,
+    "end": 53.393
+   },
+   {
+    "w": "Oğlunla",
+    "start": 53.927,
+    "end": 54.404
+   },
+   {
+    "w": "onu",
+    "start": 54.556,
+    "end": 54.709
+   },
+   {
+    "w": "en",
+    "start": 54.918,
+    "end": 55.09
+   },
+   {
+    "w": "yüksek",
+    "start": 55.224,
+    "end": 55.586
+   },
+   {
+    "w": "dağa",
+    "start": 55.662,
+    "end": 55.872
+   },
+   {
+    "w": "taşıyorsun.",
+    "start": 55.91,
+    "end": 56.425
+   }
+  ]
+ },
+ {
+  "sec": "KAPANIŞ",
+  "text": "Sırada kim doğsun? Yorumlara yaz.",
+  "start": 57.398,
+  "end": 59.19,
+  "words": [
+   {
+    "w": "Sırada",
+    "start": 57.398,
+    "end": 57.646
+   },
+   {
+    "w": "kim",
+    "start": 57.703,
+    "end": 57.836
+   },
+   {
+    "w": "doğsun?",
+    "start": 57.893,
+    "end": 58.218
+   },
+   {
+    "w": "Yorumlara",
+    "start": 58.561,
+    "end": 58.962
+   },
+   {
+    "w": "yaz.",
+    "start": 59.0,
+    "end": 59.19
+   }
+  ]
+ }
+]

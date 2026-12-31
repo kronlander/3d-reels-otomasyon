@@ -1,0 +1,9 @@
+{
+  "name": "dogsaydin-stili",
+  "version": "1.0.0",
+  "private": true,
+  "description": "\"… olarak doğsaydın\" filmleri: iki stil JavaScript (Canvas 2D), bir stil Python",
+  "type": "module",
+  "engines": { "node": ">=22.12.0" },
+  "dependencies": { "puppeteer-core": "25.17.0" }
+}

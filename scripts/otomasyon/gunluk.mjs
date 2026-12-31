@@ -70,12 +70,20 @@ const gorevListesi =
           { kod: "short1", tip: "short", kategori: "Psikoloji, Para ve İnsan Davranışı (merak + şaşırtıcı gerçek)" },
           { kod: "short2", tip: "short", kategori: "Günlük Hayat, Esnaf & Ofis Absürtlükleri (komik, paylaşılabilir)" },
           { kod: "short3", tip: "short", kategori: "Ters Köşe Mini Gizem ('Meğer...' ile son saniye sürprizi)" },
-          { kod: "video1", tip: "video", kategori: "Shorts'tan tamamen farklı, uzun soluklu (60-80 sn) sürükleyici 3D hikaye" },
+          { kod: "video1", tip: "video", kategori: "Doğsaydın Stili Uzun Video (Sabah 10:00 TR)" },
+          { kod: "video2", tip: "video", kategori: "Doğsaydın Stili Uzun Video (Akşam 21:00 TR)" },
         ];
 
 for (const gorev of gorevListesi) {
   for (const dil of DILLER) {
     const ad = `auto-${bugun}-${gorev.kod}-${dil}`.toLowerCase();
+    if (gorev.tip === "video") {
+      calistir("node", ["scripts/otomasyon/uzun-dogsaydin.mjs", `--cikti-ad=${ad}`]);
+      if (!SADECE_URET) {
+        calistir("node", ["scripts/otomasyon/yukle.mjs", ad, `cikti/${ad}_meta.json`]);
+      }
+      continue;
+    }
     const dilAdi = dil === "en" ? "İngilizce (Natural US English)" : "Türkçe (doğal konuşma dili)";
     const hedefKelime = gorev.tip === "video" ? "110-140 kelime, 8-10 çekim" : "50-75 kelime, 5-6 çekim";
 

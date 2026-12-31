@@ -1,14 +1,16 @@
-name: Tam Saatinde Paylaş (09:00 / 13:00 / 19:00 / 21:00)
+name: Tam Saatinde Paylaş (09:00 / 10:00 / 13:00 / 19:00 / 21:00)
 
 on:
   schedule:
     # 09:00 TR (Short)
     - cron: "0 6 * * *"
+    # 10:00 TR (Sabah Uzun Video - Doğsaydın stili)
+    - cron: "0 7 * * *"
     # 13:00 TR (Short)
     - cron: "0 10 * * *"
     # 19:00 TR (Short)
     - cron: "0 16 * * *"
-    # 21:00 TR (Uzun Video)
+    # 21:00 TR (Akşam Uzun Video - Doğsaydın stili)
     - cron: "0 18 * * *"
   workflow_dispatch:
     inputs:
@@ -44,7 +46,7 @@ jobs:
       - name: Hazır videoyu indir ve YT + IG + TikTok'a at
         env:
           GH_TOKEN: ${{ github.token }}
-          HEDEF_TIP: ${{ inputs.tip || (github.event.schedule == '0 18 * * *' && 'video' || 'short') }}
+          HEDEF_TIP: ${{ inputs.tip || ((github.event.schedule == '0 7 * * *' || github.event.schedule == '0 18 * * *') && 'video' || 'short') }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}

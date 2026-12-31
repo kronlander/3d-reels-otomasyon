@@ -1,0 +1,38 @@
+# Boş film metni. Bu dosyayı film klasörünüze metin.txt adıyla kopyalayın ve {süslü parantezleri} doldurun.
+# Her satır bir cümle ya da cümle parçası. # ile başlayan satırlar ve [KÖŞELİ PARANTEZ] başlıklar okunmaz.
+# Sayıları yazıyla yazın (bin yetmiş bir). "…" bilinçli bir duraktır.
+# Kelime hedefi: 30 sn için 58, 50 sn için 97, 90 sn için 180 (tablo: metin-iskeleti/ISKELET.md, bölüm 4).
+
+[FRAGMAN]
+{Kahraman} olarak doğsaydın, {birinci büyük olay}.
+{Beklenmedik devamı}.
+{Zaman} sonra, {ikinci olay}.
+Çünkü {ters köşe}.
+
+[AMA ŞİMDİLİK]
+Ama şimdilik, {yer} bir bebeksin.
+
+[AİLE VE AYRINTI]
+{Baban ya da annen ne yapıyor}.
+{Taşıyıcı eşya ya da söz}.
+Bunu unutma.
+
+[KIRILMA]
+{Yaş} yaşındasın.
+{Tek bir olay başlıyor}.
+{Sonucu}.
+
+[YÜKSELİŞ]
+{Yeni hâlin}.
+{Fragmandaki vaat gerçekleşiyor}.
+
+[BEDEL]
+{En güçlü hâlin}.
+{Karar anı}.
+
+[AYRINTININ DÖNÜŞÜ]
+{Çocukluktaki söz ya da eşya}.
+{Bu kez başka}.
+
+[SORU]
+Peki sen, {karar} mıydın?
