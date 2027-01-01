@@ -296,6 +296,12 @@ async function tiktokYukle() {
   console.log(`[TikTok] Yüklendi (publish_id: ${initData?.data?.publish_id})`);
 }
 
+const sadeceYoutube = meta.tur === "uzun" || meta.tip === "video" || /-video[0-9]*-/.test(ad);
+
 try { await youtubeYukle(); } catch (e) { console.error("[YouTube HATA]", e.message); }
-try { await webhookGonder(); } catch (e) { console.error("[Webhook HATA]", e.message); }
-try { await tiktokYukle(); } catch (e) { console.error("[TikTok HATA]", e.message); }
+if (sadeceYoutube) {
+  console.log("[Uzun Video] Yalnızca YouTube'a yüklendi (Instagram/TikTok atlandı).");
+} else {
+  try { await webhookGonder(); } catch (e) { console.error("[Webhook HATA]", e.message); }
+  try { await tiktokYukle(); } catch (e) { console.error("[TikTok HATA]", e.message); }
+}
