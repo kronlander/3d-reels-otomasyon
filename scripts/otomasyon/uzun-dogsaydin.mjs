@@ -17,10 +17,17 @@ const DOGSAYDIN_DIR = path.join(KOK, "dogsaydin", "2-kahveci");
 const KUYRUK_YOL = path.join(KOK, "senaryolar", "uzun_kuyruk.json");
 const GECMIS_YOL = path.join(KOK, "senaryolar", "uzun_gecmis.json");
 
+const TEST_SAHNE = args["test-sahne"] === "true";
+
 function siradakiSenaryo() {
   if (!fs.existsSync(KUYRUK_YOL)) hata(`uzun_kuyruk.json bulunamadı: ${KUYRUK_YOL}`);
   const kuyruk = JSON.parse(fs.readFileSync(KUYRUK_YOL, "utf8"));
   if (!kuyruk.length) hata("uzun_kuyruk.json boş!");
+  if (TEST_SAHNE) {
+    const s = JSON.parse(JSON.stringify(kuyruk[0]));
+    s.bolumler = s.bolumler.slice(0, 4);
+    return s;
+  }
   let gecmis = fs.existsSync(GECMIS_YOL) ? JSON.parse(fs.readFileSync(GECMIS_YOL, "utf8")) : [];
   let secilen = kuyruk.find((s) => !gecmis.includes(s.id));
   if (!secilen) {
@@ -93,7 +100,7 @@ async function sesVeZamanUret(text, outMp3) {
           text,
           model_id: process.env.ELEVEN_MODEL || "eleven_turbo_v2_5",
           language_code: "tr",
-          voice_settings: { stability: 0.45, similarity_boost: 0.8, style: 0.4, speed: 1.04, use_speaker_boost: true },
+          voice_settings: { stability: 0.48, similarity_boost: 0.8, style: 0.35, speed: 0.95, use_speaker_boost: true },
         }),
       });
       if (!res.ok) throw new Error(`ElevenLabs HTTP ${res.status}: ${await res.text()}`);
@@ -128,7 +135,7 @@ const B_RENK = ${renk}, B_SERIT = ${JSON.stringify(serit)}, B_POST = ['#f2e8d2',
 PORTRE.bekci = { ten: ${ten}, sac: ${JSON.stringify(k.sac || "#241610")}, biyik: ${JSON.stringify(k.biyik || "ince")}, sakal: ${JSON.stringify(k.sakal || "kirli")}, basi: ${JSON.stringify(baslikTip)}, giy: 'cepken', renk: B_RENK, goz: ${JSON.stringify(k.goz || "#3d2514")}, kas: 17, iri: 1.04 };
 TEN.bekci = PORTRE.bekci.ten;
 YEN.bekci = B_RENK;
-KISI.bekci = { ten: [${JSON.stringify(k.ten[0])}, ${JSON.stringify(k.ten[1])}], sac: ${JSON.stringify(k.sac || "#241610")}, sacHi: '#4b362a', biyik: ${JSON.stringify(k.biyik || "ince")}, sakal: ${JSON.stringify(k.sakal === "kirli" ? "yok" : (k.sakal || "yok"))}, giy: 'esnaf', renk: B_RENK, kask: ${JSON.stringify(baslikTip)}, gen: 1.04 };
+KISI.bekci = { ten: [${JSON.stringify(k.ten[0])}, ${JSON.stringify(k.ten[1])}], sac: ${JSON.stringify(k.sac || "#241610")}, sacHi: '#4b362a', biyik: ${JSON.stringify(k.biyik || "ince")}, sakal: ${JSON.stringify(k.sakal === "kirli" ? "yok" : (k.sakal || "yok"))}, giy: 'kaftan', renk: B_RENK, kask: ${JSON.stringify(baslikTip)}, gen: 1.04 };
 
 function b_fener(x, y, s, t, o = {}) {
   ctx.save(); ctx.translate(x, y); ctx.rotate(o.sal || 0); olcek(s, () => {
@@ -157,7 +164,7 @@ function sahnelerJsUret(senaryo) {
   const fnList = bolumler.map((b, idx) => {
     const cNo = `c${String(idx + 1).padStart(2, "0")}`;
     const duygu = b.duygu || "duz";
-    const yaziKod = b.yaziKey ? `yazi(EKRAN[${JSON.stringify(b.yaziKey)}] || '', 1380, 250, pop(lt, .25), { size: 88, rest: -4, fill: '#ffe9b8' });` : "";
+    const yaziKod = b.yazi ? `yazi(${JSON.stringify(b.yazi)}, 1380, 240, pop(lt, .25), { size: 84, rest: -4, fill: '#ffe9b8' });` : (b.yaziKey ? `yazi(EKRAN[${JSON.stringify(b.yaziKey)}] || '', 1380, 250, pop(lt, .25), { size: 88, rest: -4, fill: '#ffe9b8' });` : "");
 
     switch (b.tip) {
       case "kanca_portre":
@@ -183,6 +190,8 @@ function sahnelerJsUret(senaryo) {
   cam(c, () => {
     istanbul(c, t, 'gece', {});
     kayik(lerp(1300, 980, lt / dur), 760, .72, t, -1);
+    cel(P_rr(-400, 900, 2800, 340, 0), '#282c52', '#141734', 0, -24);
+    for (let i = -3; i < 20; i++) cel(P_rr(i * 140, 900, 132, 32, 6), '#3a3f70', '#1e2246', 0, -8);
     const B = { kim: 'bekci', x: X, y: 1010, s: .56, t, yuru: lt * 9, fx: .8, bak: [.7, -.1], agiz: '${duygu}' };
     golge(X, 1010, 90, .5);
     isik2({ ton: '#b8a0b8', a: .48, rim: '#ffa63c', yon: [1, -.1], w: 8, hale: .6, rim2: '#a9bbff', yon2: [-1, -.4], w2: 4 }, () => kisi(B));
@@ -339,6 +348,66 @@ function sahnelerJsUret(senaryo) {
   ${yaziKod}
   specks(7, 26, t, 'dust', { col: '#ffe0b0' }); finish(t, { vig: .46 });
 }`;
+      case "dukkan_musteri":
+        return `function ${cNo}(lt, dur, t) {
+  const c = camGlide(lt / dur, { x: 940, y: 540, s: 1.02, r: -.004 }, { x: 980, y: 535, s: 1.12, r: .004 });
+  cam(c, () => {
+    dukkan(c, t, {});
+    isik2({ ton: '#d4a892', a: .36, rim: '#ffb860', yon: [1, -.2], w: 10, hale: .75 }, () => {
+      portre({ kim: 'bekci', x: 640, y: 900, s: 1.40, t, fx: .4, kas: .1, agiz: '${duygu}' });
+      portre({ kim: 'esnaf1', x: 1320, y: 890, s: 1.42, t, yon: -1, fx: .3, kas: .2, agiz: 'gulus' });
+    });
+  });
+  ${yaziKod}
+  specks(6, 24, t, 'ember', { box: [800, 200, 900, 800] }); finish(t, { vig: .46 });
+}`;
+      case "gizli_calisma":
+        return `function ${cNo}(lt, dur, t) {
+  const c = camGlide(lt / dur, { x: 960, y: 540, s: 1.04, r: .006 }, { x: 940, y: 530, s: 1.14, r: -.006 });
+  cam(c, () => {
+    gizliOda(c, t, {});
+    mangal2(1380, 960, .9, t);
+    isik2({ ton: '#d4a088', a: .42, rim: '#ff9a3a', yon: [1, -.15], w: 14, hale: .85 }, () => {
+      elTut({ x: 840, y: 640 + Math.sin(t * 2.4) * 7, s: 1.16, t, kim: 'sen', nesne: 'topuz', don: -.08 });
+    });
+  });
+  ${yaziKod}
+  specks(9, 28, t, 'ember', { box: [800, 250, 950, 750] }); finish(t, { vig: .52 });
+}`;
+      case "istanbul_gece_yangin":
+        return `function ${cNo}(lt, dur, t) {
+  const c = camGlide(lt / dur, { x: 900, y: 550, s: 1.04, r: -.008 }, { x: 1020, y: 540, s: 1.15, r: .008 });
+  cam(c, () => {
+    istanbul(c, t, 'gece', {});
+    glow(960, 720, 1400, '#ff4518', .55 + .15 * Math.sin(t * 6));
+    glow(560, 680, 900, '#ff8a2a', .45);
+    isik2({ ton: '#c98878', a: .48, rim: '#ff6020', yon: [1, -.1], w: 14, hale: .9 }, () =>
+      kisi({ kim: 'bekci', x: 760, y: 1012, s: .72, t, fx: .6, kas: -.6, agiz: '${duygu}' }));
+  });
+  ${yaziKod}
+  specks(16, 42, t, 'ember', { speed: -160, box: [200, 150, 1500, 900] }); finish(t, { vig: .58 });
+}`;
+      case "sokak_yagmur":
+        return `function ${cNo}(lt, dur, t) {
+  const c = camGlide(lt / dur, { x: 880, y: 555, s: 1.06, r: -.008 }, { x: 1040, y: 565, s: 1.16, r: .006 });
+  const X = lerp(520, 1300, lt / dur);
+  cam(c, () => {
+    sokak(c, t, 'gece', { kacis: [640, 700], ay: [1460, 180, 90], fener: true });
+    ctx.fillStyle = 'rgba(10,14,36,.32)'; ctx.fillRect(-400, -300, 2800, 1800);
+    const B = { kim: 'bekci', x: X, y: 1012, s: .58, t, yuru: lt * 10, fx: .8, kas: -.4, agiz: '${duygu}' };
+    golge(X, 1012, 95, .5);
+    isik2({ ton: '#98a6c8', a: .52, rim: '#ffa63c', yon: [1, -.1], w: 8, hale: .65, rim2: '#a9bbff', yon2: [-1, -.4], w2: 5 }, () => kisi(B));
+    b_fener(X + 90, 760, .38, t, { sal: .12 * Math.sin(lt * 10), hale: .85 });
+    ctx.strokeStyle = 'rgba(180,205,255,.35)'; ctx.lineWidth = 2.4;
+    for (let i = 0; i < 48; i++) {
+      const rx = ((hash(i) * 2200 + t * 420) % 2200) - 140;
+      const ry = ((hash(i + 31) * 1200 + t * 1450) % 1200) - 60;
+      ctx.beginPath(); ctx.moveTo(rx, ry); ctx.lineTo(rx - 18, ry + 54); ctx.stroke();
+    }
+  });
+  ${yaziKod}
+  finish(t, { vig: .56 });
+}`;
       case "bebek_final":
         return `function ${cNo}(lt, dur, t) {
   const D = lt - .35, M = lt - .85;
@@ -392,11 +461,19 @@ ${fnList.join("\n\n")}
 }
 
 function planJsUret(senaryo, words, dur) {
-  const n = senaryo.bolumler.length;
   const maxIdx = words.length - 1;
+  const cumleKelimeSayilari = senaryo.bolumler.map((b) =>
+    b.cumle ? b.cumle.trim().split(/\s+/).filter(Boolean).length : Math.max(1, Math.round(words.length / senaryo.bolumler.length))
+  );
+  const toplamHamKelime = cumleKelimeSayilari.reduce((a, b) => a + b, 0) || 1;
+  let kumu = 0;
   const cuts = senaryo.bolumler.map((b, i) => {
-    if (i === 0) return [1, "'t:0'"];
-    const wIdx = Math.min(maxIdx, Math.max(i, Math.round((i / n) * words.length)));
+    if (i === 0) {
+      kumu += cumleKelimeSayilari[i];
+      return [1, "'t:0'"];
+    }
+    const wIdx = Math.min(maxIdx, Math.max(i, Math.round((kumu / toplamHamKelime) * words.length)));
+    kumu += cumleKelimeSayilari[i];
     return [i + 1, wIdx];
   });
 
@@ -472,11 +549,15 @@ async function main() {
   fs.mkdirSync(path.join(filmDir, "cekimler"), { recursive: true });
   fs.mkdirSync(path.join(filmDir, "ses"), { recursive: true });
 
+  const tamMetin = senaryo.bolumler.some((b) => b.cumle)
+    ? senaryo.bolumler.map((b) => b.cumle).filter(Boolean).join(" ")
+    : senaryo.metin;
+
   console.log(`\n=== DOĞSAYDIN UZUN VİDEO ÜRETİMİ: ${senaryo.baslik} ===`);
 
   const mp3Yol = path.join(filmDir, "ses", "miks.mp3");
   const mp3Ham = path.join(filmDir, "ses", "miks_ham.mp3");
-  const { dur, words } = await sesVeZamanUret(senaryo.metin, mp3Ham);
+  const { dur, words } = await sesVeZamanUret(tamMetin, mp3Ham);
   // Anlatımın altına yumuşak sinematik atmosfer (drone/ambiyans) ekle
   const ambiansRes = spawnSync(
     "ffmpeg",
@@ -519,13 +600,38 @@ async function main() {
 
   const chrome = chromeBul();
   const workers = process.env.FAST_CLOUD === "1" ? "2" : "4";
-  console.log(`Render başlıyor (film=${filmId}, workers=${workers}, süre=${dur}s)...`);
-  const renderRes = spawnSync("node", ["render.mjs", `--film=${filmId}`, `--workers=${workers}`, "--crf=22", "--preset=veryfast"], {
+  const renderArgs = ["render.mjs", `--film=${filmId}`, `--workers=${workers}`, "--crf=23", "--preset=veryfast"];
+  if (TEST_SAHNE) {
+    renderArgs.push("--from=0", `--to=${Math.min(16, Math.floor(dur))}`, "--height=720");
+  } else if (dur > 140) {
+    renderArgs.push("--height=720");
+  }
+  console.log(`Render başlıyor (film=${filmId}, workers=${workers}, süre=${dur}s${TEST_SAHNE ? ", TEST 16s" : ""})...`);
+  const renderRes = spawnSync("node", renderArgs, {
     cwd: DOGSAYDIN_DIR,
     stdio: "inherit",
     env: { ...process.env, ...(chrome ? { CHROME_PATH: chrome } : {}) },
   });
   if (renderRes.status !== 0) hata(`dogsaydin render.mjs başarısız (${renderRes.status})`);
+
+  if (TEST_SAHNE) {
+    const toSec = Math.min(16, Math.floor(dur));
+    spawnSync("node", ["render.mjs", `--film=${filmId}`, "--check=0.8,5,10,14"], {
+      cwd: DOGSAYDIN_DIR,
+      stdio: "inherit",
+      env: { ...process.env, ...(chrome ? { CHROME_PATH: chrome } : {}) },
+    });
+    const testMp4 = ciktiYolu("test_sahne.mp4");
+    fs.mkdirSync(path.dirname(testMp4), { recursive: true });
+    const srcTestMp4 = path.join(DOGSAYDIN_DIR, "out", `${filmId}_0-${toSec}.mp4`);
+    fs.copyFileSync(fs.existsSync(srcTestMp4) ? srcTestMp4 : path.join(DOGSAYDIN_DIR, "out", `${filmId}.mp4`), testMp4);
+    const checkSrc = path.join(DOGSAYDIN_DIR, "out", "check", `${filmId}_0.8-14_4kare.jpg`);
+    const checkDst = ciktiYolu("test_kareler.jpg");
+    if (fs.existsSync(checkSrc)) fs.copyFileSync(checkSrc, checkDst);
+    fs.rmSync(filmDir, { recursive: true, force: true });
+    console.log(`TEST SAHNE HAZIR: ${testMp4} | Kareler: ${checkDst}`);
+    return;
+  }
 
   const srcMp4 = path.join(DOGSAYDIN_DIR, "out", `${filmId}.mp4`);
   if (!fs.existsSync(srcMp4)) hata(`Render çıktısı bulunamadı: ${srcMp4}`);
