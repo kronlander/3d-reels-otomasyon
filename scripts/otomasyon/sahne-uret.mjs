@@ -82,7 +82,8 @@ export const { front, side } = kadro({
 
 // 3. zaman.ts
 const totalDurationSec = kelimeler.length ? (kelimeler[kelimeler.length - 1].e ?? kelimeler[kelimeler.length - 1].end ?? 25) : 25;
-const totalFrames = Math.max(120, Math.round(totalDurationSec * 30) + 30);
+// Ölü boşluğu kes: son kelimeden hemen 0.25 sn sonra bitir (replay/loop oranını artırır)
+const totalFrames = Math.max(90, Math.round(totalDurationSec * 30) + 8);
 
 const cekimler = plan.cekimler || [];
 const n = cekimler.length;
@@ -146,19 +147,27 @@ const zDist = mekan === "dukkan" ? 4.8 : 2.35; // iç mekanlarda duvar içinde k
 const kameraSatirlari = cekimler
   .map((c, i) => {
     const idx = i + 1;
-    const kam = c.kamera || "genis";
+    // İlk çekim her zaman yakın/vurucu kanca olsun (ilk 1.5 sn swipe-away önleme)
+    const kam = idx === 1 ? "yakin" : (c.kamera || "genis");
     const startF = idx === 1 ? "0" : `B(${idx})`;
+    const endF = `BITIS[${i}]`;
     const aciYon = i % 2 === 0 ? camYan : -camYan;
     if (kam === "yakin") {
-      return `  ${idx}: [{ f: ${startF}, s: (f) => push(at(${mx + aciYon * 0.45}, 1.48, ${mz + (mekan === "dukkan" ? 3.0 : 1.85)}), at(${mx - 0.3}, 1.28, ${mz}), f, ${startF}, 0.004, { fov: 44, roll: 0.004 }) }],`;
+      return `  ${idx}: [
+    { f: ${startF}, s: (f) => push(at(${mx + aciYon * 0.4}, 1.46, ${mz + (mekan === "dukkan" ? 2.75 : 1.72)}), at(${mx - 0.18}, 1.30, ${mz}), f, ${startF}, 0.006, { fov: 41, roll: 0.005 }) },
+    { f: Math.round(((${startF}) + ${endF}) / 2), s: (f) => push(at(${mx - aciYon * 0.35}, 1.50, ${mz + (mekan === "dukkan" ? 2.45 : 1.58)}), at(${mx + 0.15}, 1.32, ${mz}), f, Math.round(((${startF}) + ${endF}) / 2), 0.006, { fov: 37, roll: -0.004 }) },
+  ],`;
     }
     if (kam === "kaydir") {
-      return `  ${idx}: [{ f: ${startF}, s: (f) => move({ pos: at(${mx + 1.5}, 1.6, ${mz + zDist}), look: at(${mx + 0.3}, 1.2, ${mz - 0.4}), fov: 50 }, { pos: at(${mx - 1.5}, 1.55, ${mz + zDist}), look: at(${mx - 0.3}, 1.2, ${mz - 0.4}), fov: 50 }, f, ${startF}, BITIS[${i}]) }],`;
+      return `  ${idx}: [{ f: ${startF}, s: (f) => move({ pos: at(${mx + 1.5}, 1.6, ${mz + zDist}), look: at(${mx + 0.3}, 1.2, ${mz - 0.4}), fov: 48 }, { pos: at(${mx - 1.5}, 1.55, ${mz + zDist}), look: at(${mx - 0.3}, 1.2, ${mz - 0.4}), fov: 46 }, f, ${startF}, ${endF}) }],`;
     }
     if (kam === "yukari") {
-      return `  ${idx}: [{ f: ${startF}, s: (f) => { const k = glide((f - ${startF}) / 60); return { pos: at(lerp(${mx + aciYon * 0.4}, ${mx + aciYon * 0.8}, k), lerp(1.65, ${mekan === "dukkan" ? 3.4 : 2.35}, k), lerp(${mz + zDist}, ${mz + zDist + (mekan === "dukkan" ? 2.0 : 0.35)}, k)), look: at(${mx}, 1.2, ${mz - 0.4}), fov: 56 }; } }],`;
+      return `  ${idx}: [{ f: ${startF}, s: (f) => { const k = glide((f - ${startF}) / 45); return { pos: at(lerp(${mx + aciYon * 0.4}, ${mx + aciYon * 0.8}, k), lerp(1.62, ${mekan === "dukkan" ? 3.2 : 2.25}, k), lerp(${mz + zDist}, ${mz + zDist + (mekan === "dukkan" ? 1.8 : 0.35)}, k)), look: at(${mx}, 1.22, ${mz - 0.4}), fov: 54 }; } }],`;
     }
-    return `  ${idx}: [{ f: ${startF}, s: (f) => push(at(${mx + aciYon}, 1.58, ${mz + zDist}), at(${mx}, 1.22, ${mz - 0.5}), f, ${startF}, 0.003, { fov: 54, roll: -0.003 }) }],`;
+    return `  ${idx}: [
+    { f: ${startF}, s: (f) => push(at(${mx + aciYon}, 1.58, ${mz + zDist}), at(${mx}, 1.22, ${mz - 0.5}), f, ${startF}, 0.005, { fov: 52, roll: -0.004 }) },
+    { f: Math.round(((${startF}) + ${endF}) / 2), s: (f) => push(at(${mx - aciYon * 0.65}, 1.48, ${mz + zDist * 0.82}), at(${mx}, 1.28, ${mz - 0.3}), f, Math.round(((${startF}) + ${endF}) / 2), 0.005, { fov: 45, roll: 0.004 }) },
+  ],`;
   })
   .join("\n");
 
@@ -194,7 +203,7 @@ export const VIDEO: Video = {
   kameralar: K,
   odak: () => ({ cInf: 10, focus: [${mx}, 1.3, ${mz}] }),
   golge: () => ({ target: [${mx}, 0, ${mz}], half: 9 }),
-  altyaziY: () => 0.80,
+  altyaziY: () => 0.72,
   setler: ${setlerConfig},
 ${ozelSetSatiri}  sahne,
 };

@@ -3,7 +3,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
-import { KOK, ciktiYolu, hata } from "../ortak.mjs";
+import { KOK, hata } from "../ortak.mjs";
+const ciktiYolu = (ad) => path.join(KOK, "cikti", ad);
 
 const args = Object.fromEntries(
   process.argv.slice(2).map((a) => {

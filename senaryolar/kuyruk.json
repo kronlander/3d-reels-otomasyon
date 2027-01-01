@@ -3,6 +3,380 @@
     "tip": "short",
     "dil": "tr",
     "kullanildi": false,
+    "konu": "Her yalan söylediğinde hesabından bin lira siliniyor",
+    "set": "ofis",
+    "tabelalar": [
+      "BANKA",
+      "YASAK",
+      "BORÇ"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#2b6cb0",
+        "pants": "#1a202c",
+        "hat": "cap",
+        "cap": "#e53e3e"
+      },
+      {
+        "jacket": "#dd6b20",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Her yalanında hesabından bin lira siliniyor!",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "shock",
+        "expr2": "grin",
+        "prop1": "phone",
+        "balon": "-1000 TL!",
+        "efekt": "pat",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Patronun o gün seni erken çağırdı.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "genis",
+        "aksiyon": "yuru",
+        "expr1": "nervous",
+        "expr2": "stern",
+        "prop1": null,
+        "balon": "NEDEN?",
+        "efekt": "hop",
+        "hava": "merak"
+      },
+      {
+        "metin": "Bu projeyi tek başına sen mi bitirdin?",
+        "ses": "char2",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "nervous",
+        "expr2": "stern",
+        "prop1": "shrug",
+        "balon": "EVET DE!",
+        "efekt": "zil",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Telefonun titredi, arkadaşın yalan söyleyip sıfırlandı.",
+        "ses": "narrator",
+        "isik": "ic_soguk",
+        "kamera": "kaydir",
+        "aksiyon": "karsilikli",
+        "expr1": "dazed",
+        "expr2": "shock",
+        "prop1": "phone",
+        "balon": "0 TL KALDI",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Ben sadece başkasının hatasını düzelttim dedin.",
+        "ses": "char1",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "smile",
+        "expr2": "awe",
+        "prop1": "hip",
+        "balon": "DOĞRU SÖZ",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Dürüstlükten maaşın iki katına çıktı!",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yukari",
+        "aksiyon": "kalabalik",
+        "expr1": "grin",
+        "expr2": "awe",
+        "prop1": "dance",
+        "balon": "+2X MAAŞ!",
+        "efekt": "damga",
+        "hava": "neseli"
+      },
+      {
+        "metin": "Yalan mı söylerdin, sıfırlanır mıydın? Yoruma yaz!",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "grin",
+        "expr2": "smile",
+        "prop1": null,
+        "balon": "HANGİSİ?",
+        "efekt": "zil",
+        "hava": "merak"
+      }
+    ],
+    "kapakSatir": "~HER YALAN -1000 TL / #SEN NE YAPARDIN?",
+    "meta": {
+      "baslik": "Her Yalanında 1000 TL Silinse Ne Yapardın? 😱💸 #shorts",
+      "aciklama": "Tek bir beyaz yalan bile seni iflas ettirebilirdi! Sen olsan patronuna gerçeği söyler miydin? Yorumlara yaz!\n\n#shorts #psikoloji #animasyon #hikaye #para",
+      "etiketler": [
+        "shorts",
+        "3d animasyon",
+        "psikoloji",
+        "para",
+        "yalan"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "İnsanların kafasında kalan ömür süresi yerine kalan sabrı yazıyor",
+    "set": "dukkan",
+    "tabelalar": [
+      "SABIR",
+      "KAFE",
+      "SIRA"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#38a169",
+        "pants": "#1a202c",
+        "hat": "none"
+      },
+      {
+        "jacket": "#e53e3e",
+        "pants": "#2d3748",
+        "hat": "cap",
+        "cap": "#2b6cb0"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Herkesin kafasında kalan sabır yüzdesi yazıyor!",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "shock",
+        "expr2": "stern",
+        "prop1": null,
+        "balon": "%1 SABIR!",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Kafedeki adamın sayacı yüzde bire düştü.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "kaydir",
+        "aksiyon": "yuru",
+        "expr1": "nervous",
+        "expr2": "stern",
+        "prop1": null,
+        "balon": "PATLAYACAK",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Sıra sana geldi, herkes geri çekildi.",
+        "ses": "narrator",
+        "isik": "gunbatimi",
+        "kamera": "genis",
+        "aksiyon": "kalabalik",
+        "expr1": "dazed",
+        "expr2": "shock",
+        "prop1": "shrug",
+        "balon": "KAÇIN!",
+        "efekt": "hop",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Kahveni ona uzatıp benimkini al dedin.",
+        "ses": "char1",
+        "isik": "gunduz",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "smile",
+        "expr2": "awe",
+        "prop1": null,
+        "balon": "BUYUR ABİ",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Sayaç bir anda yüzde yüze fırladı!",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yukari",
+        "aksiyon": "karsilikli",
+        "expr1": "grin",
+        "expr2": "grin",
+        "prop1": "dance",
+        "balon": "%100 OLDU!",
+        "efekt": "damga",
+        "hava": "neseli"
+      },
+      {
+        "metin": "Meğer o kişi dükkanın gizli sahibiymiş.",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "awe",
+        "expr2": "smile",
+        "prop1": "hip",
+        "balon": "PATRONMUŞ!",
+        "efekt": "zil",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Bugün senin sabrın yüzde kaç? Yoruma yaz!",
+        "ses": "narrator",
+        "isik": "gunduz",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "grin",
+        "expr2": "smile",
+        "prop1": null,
+        "balon": "YÜZDE KAÇ?",
+        "efekt": "pat",
+        "hava": "neseli"
+      }
+    ],
+    "kapakSatir": "~KAFANDA SABIR YAZSA / #YÜZDE KAÇ?",
+    "meta": {
+      "baslik": "Kafanda Kalan Sabrın Yazsaydı Yüzde Kaç Olurdu? 🤯⏳ #shorts",
+      "aciklama": "En sinirli anında sayacın kaça düşerdi? Küçük bir iyilik her şeyi değiştirebilir! Yorumda yaz!\n\n#shorts #animasyon #sabır #hikaye #keşfet",
+      "etiketler": [
+        "shorts",
+        "animasyon",
+        "sabır",
+        "hikaye",
+        "keşfet"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
+    "konu": "Evde bulduğun eski kumanda gerçek zamanı beş saniye geri alıyor",
+    "set": "ev_ic",
+    "tabelalar": [
+      "EV",
+      "SAAT",
+      "KUMANDA"
+    ],
+    "karakterler": [
+      {
+        "jacket": "#805ad5",
+        "pants": "#1a202c",
+        "hat": "none"
+      },
+      {
+        "jacket": "#dd6b20",
+        "pants": "#2d3748"
+      }
+    ],
+    "cekimler": [
+      {
+        "metin": "Bu kumanda hayatı beş saniye geri alıyor!",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "awe",
+        "expr2": "neutral",
+        "prop1": "phone",
+        "balon": "-5 SANİYE",
+        "efekt": "pat",
+        "hava": "merak"
+      },
+      {
+        "metin": "Elindeki sıcak kahve halıya döküldü.",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "genis",
+        "aksiyon": "yuru",
+        "expr1": "shock",
+        "expr2": "shock",
+        "prop1": null,
+        "balon": "EYVAH!",
+        "efekt": "bozul",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Tuşa bastın ve fincan havada geri döndü!",
+        "ses": "narrator",
+        "isik": "ic_soguk",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "grin",
+        "expr2": "awe",
+        "prop1": null,
+        "balon": "GERİ SAR!",
+        "efekt": "parilti",
+        "hava": "parlak"
+      },
+      {
+        "metin": "Sonra her şeyin bedeli olduğunu fark ettin.",
+        "ses": "narrator",
+        "isik": "ic_soguk",
+        "kamera": "kaydir",
+        "aksiyon": "karsilikli",
+        "expr1": "nervous",
+        "expr2": "stern",
+        "prop1": "shrug",
+        "balon": "DİKKAT!",
+        "efekt": "zil",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Her basışta ömründen bir gün siliniyordu.",
+        "ses": "narrator",
+        "isik": "ic_soguk",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "dazed",
+        "expr2": "shock",
+        "prop1": null,
+        "balon": "-1 GÜN!",
+        "efekt": "pat",
+        "hava": "gergin"
+      },
+      {
+        "metin": "Bir gün için beş saniye harcar mıydın? Yaz!",
+        "ses": "narrator",
+        "isik": "ic_sicak",
+        "kamera": "yakin",
+        "aksiyon": "karsilikli",
+        "expr1": "smile",
+        "expr2": "neutral",
+        "prop1": null,
+        "balon": "BASAR MIYDIN?",
+        "efekt": "damga",
+        "hava": "merak"
+      }
+    ],
+    "kapakSatir": "~5 SANİYE GERİ AL / #-1 GÜN ÖMÜR",
+    "meta": {
+      "baslik": "5 Saniye Geri Almak İçin 1 Gününü Verir Miydin? ⏪😱 #shorts",
+      "aciklama": "Küçük bir hatayı düzeltmek için ömründen bir gün feda eder miydin? Kararını yoruma yaz!\n\n#shorts #zamanyolculuğu #animasyon #ikilem",
+      "etiketler": [
+        "shorts",
+        "zaman",
+        "ikilem",
+        "animasyon",
+        "hikaye"
+      ]
+    }
+  },
+  {
+    "tip": "short",
+    "dil": "tr",
+    "kullanildi": false,
     "konu": "2027 yeni yılına girerken saat tam on ikide herkesin dileği",
     "set": "dukkan",
     "tabelalar": [

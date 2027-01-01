@@ -85,11 +85,11 @@ for (const gorev of gorevListesi) {
       continue;
     }
     const dilAdi = dil === "en" ? "İngilizce (Natural US English)" : "Türkçe (doğal konuşma dili)";
-    const hedefKelime = gorev.tip === "video" ? "110-140 kelime, 8-10 çekim" : "50-75 kelime, 5-6 çekim";
+    const hedefKelime = "50-68 kelime, 7-9 kısa ve tempolu çekim (her çekim max 7-9 kelime)";
 
     const sonGecmis = gecmis.slice(-15).map((g) => g.konu).join(" | ") || "yok";
 
-    const prompt = `Sen viral 3D çizgi film Shorts/Reels/TikTok senaristi ve yönetmenisin ("Alternatif Evren / Sen Hikayesi" formatı).
+    const prompt = `Sen milyar izlenen viral 3D Shorts senaristisin (Zack D. Films & "Ya Şöyle Olsaydı" temposu).
 Aşağıdaki kurallara göre TEK BİR JSON üret:
 - Tip: ${gorev.tip}
 - Kategori: ${gorev.kategori}
@@ -97,13 +97,11 @@ Aşağıdaki kurallara göre TEK BİR JSON üret:
 - Uzunluk: ${hedefKelime}
 - Daha önce işlenen konular (TEKRAR ETME): ${sonGecmis}
 
-Viral Yapı Kuralları:
-1. "Sen" diliyle başla: garip bir dünya/şehir kuralı koy (ör: "Herkesin kafasının üstünde şans puanı yazan bir şehirde doğuyorsun...").
-2. Ana karakter (sen) en düşük/en garip/en işe yaramaz görünen özelliği seçsin ya da kuralın kurbanı olsun; etraftakiler gülsün.
-3. Tam sonunda o "işe yaramaz" özelliğin aslında en güçlü şey olduğu ortaya çıksın (ters köşe!).
-4. Son cümlede herkesi tartışmaya çekecek net bir seçim sorusu sor ve "Yoruma yaz!" de (ör: "Sen olsan bir milyon lirayı mı seçerdin yoksa zamanı geri almayı mı? Yoruma yaz!").
-5. Her çekimde 3 farklı ses rolünden biri kullanılabilir: "narrator" (anlatıcı), "char1" (ana karakter), "char2" (rakip/kalabalık).
-6. Sayıları okunuşuyla yaz (ör: "yüz kelime", "sıfır puan"). Set olarak "ofis", "ev_ic" veya "dukkan" seç.
+Viral Retention Kuralları (ÇOK ÖNEMLİ):
+1. İLK 1.5 SANİYE KANCASI: "Merhaba" veya yavaş giriş YOK. İlk cümle şok edici, merak uyandıran tek bir soru/gerçek olsun (max 7 kelime! Ör: "Kafanda sıfır yazıyorsa kimse sana bakmaz!"). İlk çekim kamera: "yakin", efekt: "pat".
+2. HIZLI TEMPO (7-9 çekim): Her çekim 1.5-2.5 saniye sürecek kadar kısa ve net olsun. Her çekimde olay bir adım tırmansın (neden -> sonuç -> şok).
+3. TERS KÖŞE & DÖNGÜ: Sondan bir önceki çekimde büyük ters köşe gelsin. Son cümlede izleyiciyi yoruma kilitleyecek kısa bir soru sor ("Sen hangisini seçerdin? Yoruma yaz!").
+4. 3 SES & NET EKRAN: "narrator" (anlatıcı), "char1" (sen), "char2" (rakip). Sayıları yazıyla yaz. Başlık max 55 karakter + #shorts olsun.
 
 JSON Şeması (kesinlikle bu alanları döndür):
 {
