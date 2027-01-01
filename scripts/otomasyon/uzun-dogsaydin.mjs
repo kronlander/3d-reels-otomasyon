@@ -149,6 +149,8 @@ function sahnelerJsUret(senaryo) {
     `[0.18, 12, .42, .30, '#ffd28a']`,
     `[adAn(), 34, .36, .42, '#ffe6bd']`,
     `[cekimBas(Math.min(3, PLAN.length)), 18, .25, .28, '#ffdca0']`,
+    `[cekimBas(Math.max(2, Math.floor(PLAN.length * 0.45))), 22, .22, .30, '#ffd28a']`,
+    `[cekimBas(Math.max(2, Math.floor(PLAN.length * 0.72))), 26, .18, .32, '#cfd8ff']`,
     `[cekimBas(Math.max(1, PLAN.length - 1)), 0, .50, .38, '#ffe0a8']`,
   ];
 
@@ -279,6 +281,63 @@ function sahnelerJsUret(senaryo) {
       portre({ kim: 'bekci', x: 860, y: 1400, s: 3.5, t, fx: .1, kas: -1, bak: [-.2, 0], agiz: '${duygu}' }));
   });
   karart(.5 * son, '#070818'); specks(4, 18, t, 'ember', { box: [1100, 200, 800, 800] }); finish(t, { vig: .62 });
+}`;
+      case "el_esya":
+        return `function ${cNo}(lt, dur, t) {
+  const c = camGlide(lt / dur, { x: 960, y: 540, s: 1.0, r: -.008 }, { x: 950, y: 530, s: 1.12, r: .006 });
+  cam(c, () => {
+    gizliOda(c, t, {});
+    glow(1080, 560, 900, '#ff9a3a', .55);
+    isik2({ ton: '#d4a68e', a: .40, rim: '#ffb860', yon: [1, -.2], w: 12, hale: .85 }, () => {
+      elTut({ x: 860, y: 620 + Math.sin(t * 2) * 8, s: 1.18, t, kim: 'sen', nesne: 'fincan', dolu: .85, don: -.06 });
+    });
+    b_fener(1460, 220, .82, t, { sal: .04 * Math.sin(t * 2.2), hale: .8 });
+  });
+  ${yaziKod}
+  specks(6, 26, t, 'ember', { box: [700, 200, 1000, 800] }); finish(t, { vig: .5 });
+}`;
+      case "kalabalik_carsi":
+        return `function ${cNo}(lt, dur, t) {
+  const c = camGlide(lt / dur, { x: 900, y: 550, s: 1.04, r: -.006 }, { x: 1020, y: 555, s: 1.14, r: .005 });
+  const X = lerp(580, 1180, lt / dur);
+  cam(c, () => {
+    sokak(c, t, 'gunduz', { kacis: [960, 620] });
+    isik2({ ton: '#d9b89c', a: .25, rim: '#ffe0a0', yon: [1, -.3], w: 7, hale: .5 }, () => {
+      kisi({ kim: 'esnaf1', x: 420, y: 980, s: .58, t, fx: .6, agiz: 'gulus' });
+      kisi({ kim: 'esnaf2', x: 1460, y: 990, s: .56, t, yon: -1, fx: .5, agiz: 'duz' });
+      kisi({ kim: 'esnaf3', x: 1640, y: 975, s: .54, t, yon: -1, fx: .4, agiz: 'acik' });
+      kisi({ kim: 'bekci', x: X, y: 1012, s: .62, t, yuru: lt * 9, fx: .7, agiz: '${duygu}' });
+    });
+  });
+  ${yaziKod}
+  specks(5, 28, t, 'dust', { col: '#ffe8b8' }); finish(t, { vig: .42 });
+}`;
+      case "muhafiz_karsi":
+        return `function ${cNo}(lt, dur, t) {
+  const c = camGlide(lt / dur, { x: 940, y: 545, s: 1.02, r: .006 }, { x: 980, y: 540, s: 1.13, r: -.005 });
+  cam(c, () => {
+    sokak(c, t, 'gece', { kacis: [720, 680], ay: [1480, 180, 100], fener: true });
+    glow(960, 640, 1000, '#ff8a3a', .48);
+    isik2({ ton: '#b89ea8', a: .45, rim: '#ff9840', yon: [1, -.15], w: 10, hale: .75, rim2: '#8fa4ff', yon2: [-1, -.4], w2: 5 }, () => {
+      kisi({ kim: 'bekci', x: 640, y: 1010, s: .72, t, fx: .8, kas: -.4, agiz: '${duygu}' });
+      kisi({ kim: 'yeniceri', x: 1320, y: 1015, s: .76, t, yon: -1, fx: .7, kas: .8, agiz: 'stern', kolSag: { ab: .7, bend: .8, esya: kilicEl(310) } });
+    });
+  });
+  ${yaziKod}
+  specks(8, 28, t, 'ember', { box: [900, 300, 900, 700] }); finish(t, { vig: .56 });
+}`;
+      case "saray_konusma":
+        return `function ${cNo}(lt, dur, t) {
+  const c = camGlide(lt / dur, { x: 950, y: 540, s: 1.02, r: -.004 }, { x: 970, y: 530, s: 1.12, r: .004 });
+  cam(c, () => {
+    saray(c, t, {});
+    isik2({ ton: '#d8b090', a: .36, rim: '#ffc060', yon: [1, -.2], w: 12, hale: .7 }, () => {
+      portre({ kim: 'murad', x: 1300, y: 890, s: 1.48, t, yon: -1, fx: .4, kas: .3, agiz: 'duz' });
+      portre({ kim: 'bekci', x: 620, y: 920, s: 1.38, t, fx: .5, kas: -.1, agiz: '${duygu}' });
+    });
+  });
+  ${yaziKod}
+  specks(7, 26, t, 'dust', { col: '#ffe0b0' }); finish(t, { vig: .46 });
 }`;
       case "bebek_final":
         return `function ${cNo}(lt, dur, t) {
@@ -416,7 +475,41 @@ async function main() {
   console.log(`\n=== DOĞSAYDIN UZUN VİDEO ÜRETİMİ: ${senaryo.baslik} ===`);
 
   const mp3Yol = path.join(filmDir, "ses", "miks.mp3");
-  const { dur, words } = await sesVeZamanUret(senaryo.metin, mp3Yol);
+  const mp3Ham = path.join(filmDir, "ses", "miks_ham.mp3");
+  const { dur, words } = await sesVeZamanUret(senaryo.metin, mp3Ham);
+  // Anlatımın altına yumuşak sinematik atmosfer (drone/ambiyans) ekle
+  const ambiansRes = spawnSync(
+    "ffmpeg",
+    [
+      "-y",
+      "-i",
+      mp3Ham,
+      "-f",
+      "lavfi",
+      "-t",
+      String(dur),
+      "-i",
+      "sine=frequency=65:sample_rate=44100",
+      "-f",
+      "lavfi",
+      "-t",
+      String(dur),
+      "-i",
+      "anoisesrc=color=brown:sample_rate=44100:amplitude=0.018",
+      "-filter_complex",
+      "[1:a]volume=0.045,lowpass=f=180[d];[2:a]lowpass=f=320[n];[0:a][d][n]amix=inputs=3:duration=first:normalize=0,afade=t=out:st=" + Math.max(1, dur - 1.2) + ":d=1.2[out]",
+      "-map",
+      "[out]",
+      "-b:a",
+      "192k",
+      mp3Yol,
+    ],
+    { encoding: "utf8" }
+  );
+  if (ambiansRes.status !== 0 || !fs.existsSync(mp3Yol)) {
+    fs.copyFileSync(mp3Ham, mp3Yol);
+  }
+  fs.rmSync(mp3Ham, { force: true });
 
   fs.writeFileSync(path.join(filmDir, "film.json"), JSON.stringify({ ad: senaryo.baslik, cekimler: ["b0_kahraman.js", "b1_sahneler.js"] }, null, 2));
   fs.writeFileSync(path.join(filmDir, "zaman.js"), `const DUR = ${dur};\nconst WORDS = ${JSON.stringify(words, null, 2)};\n`);
