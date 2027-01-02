@@ -2,7 +2,7 @@
   {
     "tip": "short",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Her yalan söylediğinde hesabından bin lira siliniyor",
     "set": "ofis",
     "tabelalar": [
@@ -131,7 +131,7 @@
   {
     "tip": "short",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "İnsanların kafasında kalan ömür süresi yerine kalan sabrı yazıyor",
     "set": "dukkan",
     "tabelalar": [
@@ -261,7 +261,7 @@
   {
     "tip": "short",
     "dil": "tr",
-    "kullanildi": false,
+    "kullanildi": true,
     "konu": "Evde bulduğun eski kumanda gerçek zamanı beş saniye geri alıyor",
     "set": "ev_ic",
     "tabelalar": [
